@@ -1,0 +1,82 @@
+admin, 2019-02-04, 09:44:16, Attendance Early Out Permit, Update, 201901211419545
+admin, 2019-02-04, 09:44:16, Attendance Early Out Permit, Update, 201901211317171
+admin, 2019-02-04, 09:44:17, Attendance Early Out Permit, Update, 201901181139106
+admin, 2019-02-04, 09:47:50, Attendance Late Permit, Update, 201901290854446
+admin, 2019-02-04, 10:00:48, Attendance Early Out Permit, Update, 201901211419545
+admin, 2019-02-04, 10:00:51, Attendance Early Out Permit, Update, 201901211317171
+admin, 2019-02-04, 10:00:55, Attendance Early Out Permit, Update, 201901181139106
+admin, 2019-02-04, 10:01:00, Attendance Early Out Permit, Update, 201901180924048
+admin, 2019-02-04, 10:01:05, Attendance Early Out Permit, Update, 201901161311289
+admin, 2019-02-04, 10:01:07, Attendance Early Out Permit, Update, 201901160847193
+admin, 2019-02-04, 10:01:10, Attendance Early Out Permit, Update, 201901160845373
+admin, 2019-02-04, 10:01:16, Attendance Early Out Permit, Update, 201901151144147
+admin, 2019-02-04, 10:01:19, Attendance Early Out Permit, Update, 201901100837594
+admin, 2019-02-04, 10:01:22, Attendance Early Out Permit, Update, 201901071333532
+admin, 2019-02-04, 10:01:26, Attendance Early Out Permit, Update, 201812261627066
+admin, 2019-02-04, 10:01:31, Attendance Early Out Permit, Update, 201812210955330
+admin, 2019-02-04, 10:01:34, Attendance Early Out Permit, Update, 201812181239091
+admin, 2019-02-04, 10:01:38, Attendance Early Out Permit, Update, 201812171652510
+admin, 2019-02-04, 10:01:42, Attendance Early Out Permit, Update, 201811301704402
+admin, 2019-02-04, 10:01:46, Attendance Early Out Permit, Update, 201811281533143
+admin, 2019-02-04, 10:01:49, Attendance Early Out Permit, Update, 201811261325113
+admin, 2019-02-04, 10:01:52, Attendance Early Out Permit, Update, 201811261322003
+admin, 2019-02-04, 10:01:55, Attendance Early Out Permit, Update, 201811261321503
+admin, 2019-02-04, 10:01:58, Attendance Early Out Permit, Update, 201811231037254
+admin, 2019-02-04, 10:02:01, Attendance Early Out Permit, Update, 201811221105209
+admin, 2019-02-04, 10:02:06, Attendance Early Out Permit, Update, 201811150951260
+admin, 2019-02-04, 10:02:10, Attendance Early Out Permit, Update, 201811091526081
+admin, 2019-02-04, 10:02:16, Attendance Early Out Permit, Update, 201811091034224
+admin, 2019-02-04, 10:02:20, Attendance Early Out Permit, Update, 201811091025323
+admin, 2019-02-04, 10:05:08, Attendance Late Permit, Update, 201901291039263
+admin, 2019-02-04, 10:05:12, Attendance Late Permit, Update, 201901290854446
+admin, 2019-02-04, 10:05:19, Attendance Late Permit, Update, 201901281054477
+admin, 2019-02-04, 10:05:27, Attendance Late Permit, Update, 201901281053357
+admin, 2019-02-04, 10:05:31, Attendance Late Permit, Update, 201901250950364
+admin, 2019-02-04, 10:05:35, Attendance Late Permit, Update, 201901250950234
+admin, 2019-02-04, 10:05:38, Attendance Late Permit, Update, 201901250949264
+admin, 2019-02-04, 10:05:46, Attendance Late Permit, Update, 201901250944464
+admin, 2019-02-04, 10:05:52, Attendance Late Permit, Update, 201901250937043
+admin, 2019-02-04, 10:05:56, Attendance Late Permit, Update, 201901250934073
+admin, 2019-02-04, 10:05:59, Attendance Late Permit, Update, 201901250853441
+admin, 2019-02-04, 10:06:02, Attendance Late Permit, Update, 201901250851111
+admin, 2019-02-04, 10:06:06, Attendance Late Permit, Update, 201901231502200
+admin, 2019-02-04, 10:06:10, Attendance Late Permit, Update, 201901231457000
+admin, 2019-02-04, 10:06:15, Attendance Late Permit, Update, 201901230940411
+admin, 2019-02-04, 10:06:20, Attendance Late Permit, Update, 201901221607418
+admin, 2019-02-04, 10:06:24, Attendance Late Permit, Update, 201901221606508
+admin, 2019-02-04, 10:06:28, Attendance Late Permit, Update, 201901221454593
+admin, 2019-02-04, 10:06:32, Attendance Late Permit, Update, 201901221130291
+admin, 2019-02-04, 10:06:35, Attendance Late Permit, Update, 201901220844471
+admin, 2019-02-04, 10:06:39, Attendance Late Permit, Update, 201901211601391
+admin, 2019-02-04, 10:06:43, Attendance Late Permit, Update, 201901211559121
+admin, 2019-02-04, 10:06:46, Attendance Late Permit, Update, 201901211424275
+admin, 2019-02-04, 10:06:50, Attendance Late Permit, Update, 201901211422585
+admin, 2019-02-04, 10:06:53, Attendance Late Permit, Update, 201901211035531
+admin, 2019-02-04, 10:11:44, Attendance Leave Permit, Update, 201901290844036
+admin, 2019-02-04, 10:11:45, Attendance Leave Permit, Update, 201901280849080
+admin, 2019-02-04, 10:11:45, Attendance Leave Permit, Update, 201901280820198
+admin, 2019-02-04, 10:11:45, Attendance Leave Permit, Update, 201901280750056
+admin, 2019-02-04, 10:11:45, Attendance Leave Permit, Update, 201901251435251
+admin, 2019-02-04, 10:11:45, Attendance Leave Permit, Update, 201901251145441
+admin, 2019-02-04, 10:11:45, Attendance Leave Permit, Update, 201901250939223
+admin, 2019-02-04, 10:11:46, Attendance Leave Permit, Update, 201901250936093
+admin, 2019-02-04, 10:11:46, Attendance Leave Permit, Update, 201901250934403
+admin, 2019-02-04, 10:11:46, Attendance Leave Permit, Update, 201901250932223
+admin, 2019-02-04, 10:11:46, Attendance Leave Permit, Update, 201901221454513
+admin, 2019-02-04, 10:11:46, Attendance Leave Permit, Update, 201901211159076
+admin, 2019-02-04, 10:11:47, Attendance Leave Permit, Update, 201901180920568
+admin, 2019-02-04, 10:11:47, Attendance Leave Permit, Update, 201901180836135
+admin, 2019-02-04, 10:11:47, Attendance Leave Permit, Update, 201901161625460
+admin, 2019-02-04, 10:11:47, Attendance Leave Permit, Update, 201901161315499
+admin, 2019-02-04, 10:11:47, Attendance Leave Permit, Update, 201901151642125
+admin, 2019-02-04, 10:11:47, Attendance Leave Permit, Update, 201901150924439
+admin, 2019-02-04, 10:11:48, Attendance Leave Permit, Update, 201901142201388
+admin, 2019-02-04, 10:11:48, Attendance Leave Permit, Update, 201901141142330
+admin, 2019-02-04, 10:11:48, Attendance Leave Permit, Update, 201901141058268
+admin, 2019-02-04, 10:11:48, Attendance Leave Permit, Update, 201901101325491
+admin, 2019-02-04, 10:11:48, Attendance Leave Permit, Update, 201901101235488
+admin, 2019-02-04, 10:11:49, Attendance Leave Permit, Update, 201901091622285
+admin, 2019-02-04, 10:11:49, Attendance Leave Permit, Update, 201901071442256
+admin, 2019-02-04, 10:33:58, Attendance Late Permit, Update, 201902011722006
+admin, 2019-02-04, 10:34:01, Attendance Late Permit, Update, 201902010932168
+admin, 2019-02-04, 13:33:34, Bonus Payment, Add, staff

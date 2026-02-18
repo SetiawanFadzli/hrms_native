@@ -1,0 +1,39 @@
+irma, 2015-03-27, 09:10:37, Table Department, Add, test
+irma, 2015-03-27, 09:10:46, Table Department, Delete, test
+irma, 2015-03-27, 09:48:48, Import Data Master Employee, -----, -----
+irma, 2015-03-27, 09:50:18, Import Data Master Employee, -----, -----
+irma, 2015-03-27, 10:47:52, Master Employee, Update, 12006
+bon, 2015-03-27, 11:13:32, Payroll Overtime, Update, Staff | holiday |  
+bon, 2015-03-27, 11:26:24, Payroll THR, Add, Idul Fitri
+bon, 2015-03-27, 11:27:13, Payroll THR, Add, Natal
+bon, 2015-03-27, 11:27:27, Payroll THR, Update, Idul Fitri | 2015-08-10
+bon, 2015-03-27, 11:27:54, Payroll THR, Add, Natal
+bon, 2015-03-27, 11:28:42, Payroll THR, Add, Nyepi
+bon, 2015-03-27, 11:29:18, Payroll THR, Add, Waisak
+bon, 2015-03-27, 11:30:10, Payroll THR, Add, Nyepi
+bon, 2015-03-27, 11:30:18, Payroll THR, Delete, Nyepi | 2015-06-02
+irma, 2015-03-27, 13:34:29, Import Data Master Employee, -----, -----
+irma, 2015-03-27, 13:35:13, Import Data Master Employee, -----, -----
+admin, 2015-03-27, 14:57:44, Log Salary Employee, Update, 12006
+admin, 2015-03-27, 15:02:20, Log Salary Employee, Update, 12006
+admin, 2015-03-27, 15:03:25, Log Salary Employee, Update, 12006
+admin, 2015-03-27, 15:41:42, Import Data Master Employee, -----, -----
+admin, 2015-03-27, 15:43:08, Import Data Master Employee, -----, -----
+admin, 2015-03-27, 15:51:15, Import Data Master Employee, -----, -----
+admin, 2015-03-27, 15:52:33, Import Data Master Employee, -----, -----
+admin, 2015-03-27, 15:53:19, Import Data Master Employee, -----, -----
+admin, 2015-03-27, 15:55:08, Import Data Master Employee, -----, -----
+admin, 2015-03-27, 15:56:31, Import Data Master Employee, -----, -----
+admin, 2015-03-27, 15:59:25, Import Data Master Employee, -----, -----
+admin, 2015-03-27, 16:11:29, Import Data Master Employee, -----, -----
+admin, 2015-03-27, 16:14:22, Import Data Master Employee, -----, -----
+admin, 2015-03-27, 16:16:12, Import Data Master Employee, -----, -----
+irma, 2015-03-27, 16:19:01, Import Data Master Employee, -----, -----
+irma, 2015-03-27, 16:21:23, Import Data Master Employee, -----, -----
+irma, 2015-03-27, 16:23:09, Import Data Master Employee, -----, -----
+irma, 2015-03-27, 16:24:27, Import Data Master Employee, -----, -----
+irma, 2015-03-27, 16:40:44, Import Data Master Employee, -----, -----
+irma, 2015-03-27, 16:45:20, Import Data Master Employee, -----, -----
+irma, 2015-03-27, 16:53:36, Import Data Master Employee, -----, -----
+irma, 2015-03-27, 16:54:12, Import Data Master Employee, -----, -----
+irma, 2015-03-27, 16:54:59, Import Data Master Employee, -----, -----

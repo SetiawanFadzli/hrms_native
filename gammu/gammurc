@@ -1,0 +1,12 @@
+[gammu]
+port = com10:
+connection = at115200
+[gammu1]
+port = :
+connection = 
+[gammu2]
+port = :
+connection = 
+[gammu3]
+port = :
+connection = 

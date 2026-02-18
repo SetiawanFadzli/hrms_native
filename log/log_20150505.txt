@@ -1,0 +1,4 @@
+irma, 2015-05-05, 09:49:49, Equipment, -----, -----
+irma, 2015-05-05, 09:52:21, Equipment, -----, -----
+irma, 2015-05-05, 09:52:44, Equipment, -----, -----
+bon, 2015-05-05, 15:19:19, Table Standard Working, Add, EMI,PT. Energy Management Indonesia - 2015

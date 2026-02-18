@@ -1,0 +1,13 @@
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [citizenAddress] TEXT
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [citizenHomeHp] TEXT
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [citizenFax] TEXT
+ALTER TABLE [dbo].[tbrcttraininga] ADD [certificate] VARCHAR(10)
+CREATE TABLE [dbo].[tbrctorganizna] ([empid] VARCHAR(30) NULL , [organizationName] VARCHAR(100) NULL , [year] VARCHAR(30) NULL , [position] VARCHAR(30) NULL , [organizationType] VARCHAR(30) NULL )
+ALTER TABLE [dbo].[tbrctlanguagea] ADD [speaking] VARCHAR(10)
+ALTER TABLE [dbo].[tbrctlanguagea] ADD [writing] VARCHAR(10)
+ALTER TABLE [dbo].[tbrctlanguagea] ADD [reading] VARCHAR(10)
+ALTER TABLE [dbo].[tbrctskillsa] ADD [level] VARCHAR(10)
+ALTER TABLE [dbo].[tbrctskillsa] ADD [level] VARCHAR(30)
+ALTER TABLE [dbo].[tbrctfamilya] ADD [position] VARCHAR(30)
+ALTER TABLE [dbo].[tbrctfamilya] ADD [statusInfo] VARCHAR(30)
+ALTER TABLE [dbo].[tbrctexprhista] ADD [firstposition] VARCHAR(30)

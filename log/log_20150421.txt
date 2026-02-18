@@ -1,0 +1,43 @@
+Admin, 2015-04-21, 08:24:11, Log Training Request, Add, TRA20150421082224
+Admin, 2015-04-21, 08:27:23, Log Training Request, Add, TRA20150421082653
+everyone, 2015-04-21, 08:28:16, Log Training Request, Update, TRA20150421082653
+everyone, 2015-04-21, 08:53:39, Log Training Attendance, Add, 
+everyone, 2015-04-21, 08:53:48, Log Training Attendance, Add, 
+everyone, 2015-04-21, 08:54:09, Log Training Attendance, Add, 
+everyone, 2015-04-21, 08:54:20, Log Training Attendance, Add, 
+everyone, 2015-04-21, 08:54:51, Log Training Attendance, Add, 
+everyone, 2015-04-21, 08:54:58, Log Training Attendance, Add, 
+everyone, 2015-04-21, 08:55:07, Log Training Attendance, Add, 
+everyone, 2015-04-21, 08:55:13, Log Training Attendance, Add, 
+irma, 2015-04-21, 09:29:47, Log Contracts Employee, Add, 15001
+irma, 2015-04-21, 09:30:59, Log Contracts Employee, Update, 15001
+irma, 2015-04-21, 09:31:33, Master Employee, Update, 15001
+irma, 2015-04-21, 09:32:02, Log Contracts Employee, Add, 15001
+irma, 2015-04-21, 09:35:24, Log Contracts Employee, Add, 15001
+everyone, 2015-04-21, 09:43:47, Log Training Request, Add, TRA20150421094325
+everyone, 2015-04-21, 09:44:04, Log Training Request, Update, TRA20150421094325
+Admin, 2015-04-21, 09:44:26, Log Training Request, Update, TRA20150421094325
+everyone, 2015-04-21, 10:24:18, Log Training Request, Add, TRA20150421101731
+everyone, 2015-04-21, 10:24:48, Log Training Request, Update, TRA20150421101731
+admin, 2015-04-21, 10:27:14, Log Training Request, Update, TRA20150421101731
+everyone, 2015-04-21, 10:33:05, Log Training Attendance, Add, 
+everyone, 2015-04-21, 10:33:13, Log Training Attendance, Add, 
+everyone, 2015-04-21, 10:33:22, Log Training Attendance, Add, 
+everyone, 2015-04-21, 10:33:29, Log Training Attendance, Add, 
+everyone, 2015-04-21, 10:37:45, Log Training Attendee, Add, TRA20150421101731 | 06009
+everyone, 2015-04-21, 11:23:34, Log Training Request, Add, TRA20150421112301
+everyone, 2015-04-21, 11:23:51, Log Training Request, Update, TRA20150421112301
+admin, 2015-04-21, 11:24:03, Log Training Request, Update, TRA20150421112301
+everyone, 2015-04-21, 11:35:51, Log Training Attendance, Add, 
+everyone, 2015-04-21, 11:38:20, Log Courses/Training/Seminar Employee, Update, 06009
+everyone, 2015-04-21, 11:40:27, Log Training Attendance, Add, 
+everyone, 2015-04-21, 13:17:36, Log Training Request, Add, TRA20150421131706
+Admin, 2015-04-21, 13:18:47, Log Training Request, Update, TRA20150421131706
+everyone, 2015-04-21, 13:19:03, Log Training Request, Update, TRA20150421131706
+everyone, 2015-04-21, 13:19:54, Log Training Attendance, Add, 
+everyone, 2015-04-21, 13:21:38, Log Training Attendance, Add, 
+everyone, 2015-04-21, 13:24:55, Log Courses/Training/Seminar Employee, Update, 06009
+everyone, 2015-04-21, 13:25:08, Log Courses/Training/Seminar Employee, Update, 06009
+everyone, 2015-04-21, 13:31:59, Log Courses/Training/Seminar Employee, Update, 06009
+everyone, 2015-04-21, 13:34:44, Log Courses/Training/Seminar Employee, Update, 06009
+everyone, 2015-04-21, 14:59:39, Log Training Request, Add, TRA20150421145917

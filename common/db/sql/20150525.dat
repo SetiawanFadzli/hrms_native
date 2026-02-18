@@ -1,0 +1,1 @@
+CREATE TABLE [dbo].[tbapr_quisacomp] ([empid] VARCHAR(20) NULL , [aprid] VARCHAR(20) NULL , [numberapr] VARCHAR(20) NULL , [subweightapr] SMALLINT(6) NULL , [indicatorapr] VARCHAR(150) NULL , [score] VARCHAR(150) NULL , [evaluator] VARCHAR(25) NULL , [assessmentdate] DATE NULL , [updated] DATE NULL , [username] VARCHAR(16) NULL )

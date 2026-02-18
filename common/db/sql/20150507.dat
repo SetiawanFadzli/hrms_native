@@ -1,0 +1,2 @@
+ALTER TABLE [dbo].[tbrctinterviewa] ALTER COLUMN [company_dest] VARCHAR(20)
+ALTER TABLE [dbo].[tbrctinterviewa] ALTER COLUMN [company_dest] VARCHAR(100)

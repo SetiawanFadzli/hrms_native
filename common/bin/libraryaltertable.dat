@@ -1,0 +1,39 @@
+	/* ======================================================================================================
+	ANOTHER LIBRABRY
+	========================================================================================================
+	1. Untuk Menambahkan Table
+		create_table($tableName, $dbName, $scriptField, $primaryField)
+	
+	KETERANGAN:
+		-$tableName diisikan nama table yang ingin ditambahkan kedalam database
+		-$dbName diisikan nama table yang ingin ditambahkan kedalam database
+		-$scriptField berupa array field yang ingin dimasukan pada table
+			CONTOH:
+				$field1=array("NAME" => "empid", "TYPE" => "VARCHAR(20)", "NULL" => true, "AUTO" => false);
+				$field2=array("NAME" => "firstname", "TYPE" => "VARCHAR(35)", "NULL" => true, "AUTO" => false);
+				$scriptField=array($field1, $field2);
+		-$primaryField (OPTIONAL) diisikan nama field yang ingin dijadikan PRIMARY KEY
+			Apabila lebih dari satu yang akan dijadikan PRIMARY KEY maka diseparate dengan `,`
+			CONTOH:
+				"field1, field2"
+
+	CONTOH:
+		$tableName="tbempinfa";
+		$dbName="hr_emp";
+		$scriptField=array(array("NAME" => "empid", "TYPE" => "VARCHAR(20)", "NULL" => true, "AUTO" => false), 
+				   array("NAME" => "firstname", "TYPE" => "VARCHAR(35)", "NULL" => true, "AUTO" => false);
+		$primaryField="empid";
+		create_table($tableName, $dbName, $scriptField, $primaryField);
+
+	2. Untuk Menghapus Table
+		drop_table($tableName, $dbName)
+
+	KETERANGAN:
+		-$tableName diisikan nama table yang ingin ditambahkan kedalam database
+		-$dbName diisikan nama table yang ingin ditambahkan kedalam database
+
+	CONTOH:
+		$tableName="tbempinfa";
+		$dbName="hr_emp";
+		drop_table($tableName, $dbName);
+	====================================================================================================== */

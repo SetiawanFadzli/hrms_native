@@ -1,0 +1,2 @@
+admin, 2018-03-05, 10:00:51, Table Currency, Add, --
+admin, 2018-03-05, 11:36:23, Log Salary Employee, Update, 06009

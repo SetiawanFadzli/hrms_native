@@ -1,0 +1,5 @@
+irma, 2015-03-16, 08:45:45, Log Contracts Employee, Add, 1010
+irma, 2015-03-16, 08:52:59, Log Contracts Employee, Add, 1010
+irma, 2015-03-16, 08:56:35, Log Contracts Employee, Add, 1010
+irma, 2015-03-16, 08:57:28, Log Contracts Employee, Update, 1010
+irma, 2015-03-16, 09:58:51, Log Others Employee, Add, 1010

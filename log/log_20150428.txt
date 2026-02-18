@@ -1,0 +1,100 @@
+azzli, 2015-04-28, 09:06:03, Table Nation, Add, 
+azzli, 2015-04-28, 09:06:41, Table Nation, Add, 
+irma, 2015-04-28, 09:08:33, Log Language Employee, Add, 12006
+irma, 2015-04-28, 09:31:26, Import Data Language, -----, -----
+irma, 2015-04-28, 09:32:04, Import Data Language, -----, -----
+irma, 2015-04-28, 09:32:30, Import Data Language, -----, -----
+irma, 2015-04-28, 09:54:33, Log Courses/Training/Seminar Employee, Add, 12006
+irma, 2015-04-28, 09:58:14, Log Courses/Training/Seminar Employee, Update, 12006
+irma, 2015-04-28, 10:09:34, Import Data Training, -----, -----
+irma, 2015-04-28, 10:10:14, Import Data Training, -----, -----
+irma, 2015-04-28, 10:42:42, Import Data Skill, -----, -----
+irma, 2015-04-28, 10:43:51, Import Data Skill, -----, -----
+irma, 2015-04-28, 10:44:54, Import Data Skill, -----, -----
+irma, 2015-04-28, 10:47:02, Import Data Skill, -----, -----
+irma, 2015-04-28, 10:48:02, Import Data Skill, -----, -----
+irma, 2015-04-28, 10:51:02, Import Data Skill, -----, -----
+irma, 2015-04-28, 10:51:33, Import Data Skill, -----, -----
+irma, 2015-04-28, 10:52:25, Import Data Skill, -----, -----
+irma, 2015-04-28, 10:53:11, Import Data Skill, -----, -----
+irma, 2015-04-28, 10:55:40, Import Data Skill, -----, -----
+irma, 2015-04-28, 10:57:27, Import Data Skill, -----, -----
+irma, 2015-04-28, 10:59:17, Import Data Skill, -----, -----
+irma, 2015-04-28, 10:59:39, Import Data Skill, -----, -----
+irma, 2015-04-28, 11:00:44, Import Data Skill, -----, -----
+irma, 2015-04-28, 11:01:45, Import Data Skill, -----, -----
+irma, 2015-04-28, 11:01:59, Import Data Skill, -----, -----
+irma, 2015-04-28, 11:02:34, Import Data Skill, -----, -----
+irma, 2015-04-28, 11:06:08, Import Data Skill, -----, -----
+irma, 2015-04-28, 11:08:35, Import Data Skill, -----, -----
+irma, 2015-04-28, 11:10:12, Import Data Skill, -----, -----
+admin, 2015-04-28, 11:44:54, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:46:34, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:46:59, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:49:40, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:51:45, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:52:40, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:52:52, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:53:31, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:54:57, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:55:18, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:55:56, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:56:16, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:57:00, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:58:07, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:58:35, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 11:59:17, Applicant Form, Add, 201504281133388494
+admin, 2015-04-28, 12:00:26, Applicant Form, Add, 201504281159342174
+admin, 2015-04-28, 12:00:58, Applicant Form, Add, 201504281159342174
+admin, 2015-04-28, 12:07:10, Applicant Form, Add, 201504281159342174
+admin, 2015-04-28, 12:07:33, Applicant Form, Add, 201504281159342174
+admin, 2015-04-28, 13:31:43, Log Education Applicant, Add, 201504281312380974
+admin, 2015-04-28, 13:33:26, Log Education Applicant, Add, 201504281333002654
+admin, 2015-04-28, 13:34:28, Log Education Applicant, Add, 201504281333002654
+admin, 2015-04-28, 14:50:59, Log Work Experience Employee, Add, 201504281449499894
+admin, 2015-04-28, 14:53:28, Log Work Experience Employee, Add, 201504281449499894
+guest, 2015-04-28, 14:53:34, Applicant Form, Add, 201504281447436989
+admin, 2015-04-28, 14:59:16, Log Work Experience Employee, Add, 201504281449499894
+irma, 2015-04-28, 15:08:20, Import Data Test Result, -----, -----
+irma, 2015-04-28, 15:08:46, Import Data Test Result, -----, -----
+admin, 2015-04-28, 15:39:48, Log Courses/Training/Seminar Employee, Add, 201504281520079174
+irma, 2015-04-28, 15:42:33, Import Data Contract, -----, -----
+irma, 2015-04-28, 15:44:12, Import Data Contract, -----, -----
+irma, 2015-04-28, 15:44:44, Import Data Contract, -----, -----
+irma, 2015-04-28, 15:45:14, Import Data Contract, -----, -----
+irma, 2015-04-28, 15:49:31, Import Data Contract, -----, -----
+irma, 2015-04-28, 15:49:53, Import Data Contract, -----, -----
+admin, 2015-04-28, 15:59:30, Log Education Applicant, Add, 201504281520079174
+admin, 2015-04-28, 16:00:36, Log Education Applicant, Add, 201504281520079174
+admin, 2015-04-28, 16:01:41, Log Education Applicant, Update, 201504281520079174 | SMP,Sekolah Menengah Pertama
+admin, 2015-04-28, 16:02:41, Log Education Applicant, Add, 201504281601574374
+admin, 2015-04-28, 16:05:26, Log Education Applicant, Update, 201504281601574374 | SMP,Sekolah Menengah Pertama
+admin, 2015-04-28, 16:06:18, Log Education Applicant, Update, 201504281601574374 | SMP,Sekolah Menengah Pertama
+admin, 2015-04-28, 16:08:53, Log Education Applicant, Update, 201504281601574374 | SMP,Sekolah Menengah Pertama
+admin, 2015-04-28, 16:10:09, Log Education Applicant, Update, 201504281601574374 | SMP,Sekolah Menengah Pertama
+admin, 2015-04-28, 16:10:27, Log Education Applicant, Update, 201504281601574374 | SMP,Sekolah Menengah Pertama
+admin, 2015-04-28, 16:10:35, Log Education Applicant, Update, 201504281601574374 | SMP,Sekolah Menengah Pertama
+admin, 2015-04-28, 16:11:04, Log Courses/Training/Seminar Employee, Add, 201504281601574374
+admin, 2015-04-28, 16:17:34, Log Courses/Training/Seminar Employee, Add, 201504281601574374
+admin, 2015-04-28, 16:18:35, Log Courses/Training/Seminar Employee, Add, 201504281601574374
+admin, 2015-04-28, 16:23:04, Log Courses/Training/Seminar Employee, Update, 201504281601574374
+admin, 2015-04-28, 16:25:09, Log Courses/Training/Seminar Employee, Add, 201504281601574374
+admin, 2015-04-28, 16:25:34, Log Courses/Training/Seminar Employee, Update, 201504281601574374
+admin, 2015-04-28, 16:26:07, Log Courses/Training/Seminar Employee, Update, 201504281601574374
+admin, 2015-04-28, 16:27:24, Log Courses/Training/Seminar Employee, Update, 201504281601574374
+admin, 2015-04-28, 16:29:00, Log Courses/Training/Seminar Employee, Update, 201504281601574374
+admin, 2015-04-28, 16:31:10, Log Work Experience Employee, Add, 201504281601574374
+admin, 2015-04-28, 16:32:39, Log Work Experience Employee, Update, 201504281601574374
+admin, 2015-04-28, 16:37:21, Log Work Experience Employee, Update, 201504281601574374
+admin, 2015-04-28, 16:37:48, Log Work Experience Employee, Update, 201504281601574374
+irma, 2015-04-28, 16:38:10, Import Data Other, -----, -----
+irma, 2015-04-28, 16:38:50, Import Data Other, -----, -----
+irma, 2015-04-28, 16:39:47, Import Data Other, -----, -----
+irma, 2015-04-28, 16:40:21, Import Data Other, -----, -----
+admin, 2015-04-28, 16:41:39, Log Work Experience Employee, Update, 201504281601574374
+admin, 2015-04-28, 16:43:33, Log Work Experience Employee, Update, 201504281601574374
+admin, 2015-04-28, 16:43:52, Log Work Experience Employee, Update, 201504281601574374
+admin, 2015-04-28, 16:49:42, Log Language Employee, Add, 201504281649251094
+admin, 2015-04-28, 16:50:00, Log Language Employee, Update, 201504281649251094 | Eng,English
+admin, 2015-04-28, 16:50:50, Log Language Employee, Add, 201504281649251094
+admin, 2015-04-28, 16:52:50, Log Language Employee, Add, 201504281649251094

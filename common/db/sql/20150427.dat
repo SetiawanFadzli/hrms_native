@@ -1,0 +1,7 @@
+ALTER TABLE [dbo].[tbrctrequesta] ADD [education] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctrequesta] ADD [education] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctrequesta] ADD [jobPlace] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctrequesta] ADD [gender] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctrequesta] ADD [gender_YearsMin] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctrequesta] ADD [sectorExp] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctrequesta] ADD [sectorExp_YearsMin] VARCHAR(50)

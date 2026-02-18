@@ -1,0 +1,18 @@
+admin, 2015-05-20, 11:00:18, Master Employee, Update, 870010
+admin, 2015-05-20, 11:09:28, Master Employee, Update, 870010
+Admin, 2015-05-20, 13:30:17, Log Employee Transfer, Delete, 2015052013205831880050
+Admin, 2015-05-20, 13:30:17, Log Employee Transfer, Delete, 2015052013205831870010
+Admin, 2015-05-20, 13:30:17, Log Employee Transfer, Delete, 201505201320583115003
+Admin, 2015-05-20, 13:30:17, Log Employee Transfer, Delete, 201505201320583114004
+Admin, 2015-05-20, 13:30:17, Log Employee Transfer, Delete, 201505201320583113008
+Admin, 2015-05-20, 13:30:17, Log Employee Transfer, Delete, 201505201320583112006
+Admin, 2015-05-20, 13:30:17, Log Employee Transfer, Delete, 201505201320583111010
+Admin, 2015-05-20, 13:30:17, Log Employee Transfer, Delete, 201505201320583110026
+Admin, 2015-05-20, 13:30:17, Log Employee Transfer, Delete, 201505201320583107041
+Admin, 2015-05-20, 13:30:17, Log Employee Transfer, Delete, 201505201320583105019
+Admin, 2015-05-20, 13:30:17, Log Employee Transfer, Delete, 201505201320583105013
+bon, 2015-05-20, 14:04:38, Master Employee, Update, 870010
+bon, 2015-05-20, 14:07:24, Master Employee, Update, 870010
+Admin, 2015-05-20, 14:18:21, , Add, 12006
+bon, 2015-05-20, 15:58:37, Log Salary Employee, Update, 15003
+bon, 2015-05-20, 15:58:47, Log Salary Employee, Update, 15003

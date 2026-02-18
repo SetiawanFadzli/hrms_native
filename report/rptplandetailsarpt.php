@@ -1,0 +1,332 @@
+<?php
+	include "../function_file/function_cookies.php";
+    
+	$myFile = "../syshrms.dat";
+	$fh = @fopen($myFile, 'r');
+	$data = @explode("^=^", @fread($fh, @filesize($myFile)));
+	@fclose($fh);
+		
+	$server=$data[0];
+	$user=$data[1];
+	$pass=$data[2];
+	
+	$koneksi=@mysql_connect($server, $user, $pass);
+	$pilih_db=@mysql_select_db("hr_sec", $koneksi);
+	require_once ("fpdf16/fpdf.php");
+	
+	$query="select * from `hr_atts`.`tbtcompanya` where `branchfr`='1,top level'";
+	$exe=mysql_query($query);
+	$row=mysql_fetch_array($exe);
+	if(!$row){
+		$query="select * from `hr_atts`.`tbtcompanya` ORDER BY `branchfr` ASC LIMIT 1";
+		$exe=mysql_query($query);
+		$row=mysql_fetch_array($exe);
+	}
+	$companyid=$row['companyid'];
+	$company=$row['companyname'];
+	
+	$temp="";
+	if(!empty($row['imagedir'])){
+	$image = ImageCreateFromString($row['imagedir']); 
+		$temp = 'tra.jpg'; 
+		ImageJPEG($image,$temp,75); 
+	}
+	
+	$query="select * from `hr_plan`.`tbplanjobplana`".getMyCookies("queryplan")." order by `empid` desc";
+	$mysql=mysql_query($query);
+	$num=mysql_num_rows($mysql);
+	if(empty($num)){
+		echo "<strong>No Record's Found !!</strong>";
+	}else{
+		$pdf = new FPDF('P','mm','A4');
+		
+		$w=190;
+		
+		while($r=mysql_fetch_array($mysql)){
+			
+			$pdf->AddPage();
+			$pdf->SetFont('Times','B','12');
+			if(!empty($temp)){$pdf->Image($temp,95,5,20,20); $pdf->Cell(0, 18, "", 0, 1,'C');}
+			$pdf->Cell(0, 5, $company, 0, 0,'C');
+			$pdf->Ln();
+			$pdf->SetFont('Times','B','11');
+			$pdf->Cell(0, 5, "Job Planning Details", 0, 0,'C');
+			$pdf->Ln();
+			$pdf->Ln();
+			$pdf->Cell($w, 0.3, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->SetFont('Times','B','10');
+			$pdf->Cell(0.3, 6, "", 1, 0, 'L', true);
+			$pdf->SetFillColor(245,245,245);
+			$pdf->Cell(189.5, 6, "Position", 0, 0, 'C', true);
+			$pdf->SetFillColor(0,0,0);
+			$pdf->Cell(0.2, 6, "", 1, 0, 'L', true);
+			$pdf->SetFillColor(255,255,255);
+			$pdf->Ln();
+			$pdf->Cell($w, 0.1, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell(0.1, 3, "", 1, 0, 'L', true);
+			$pdf->Cell(189.8, 3, "", 0, 0, 'C', false);
+			$pdf->Cell(0.1, 3, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->SetFont('Times','','10');
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Cell(5, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(30, 6, "Employee ID", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, ":", 0, 0, 'C', false);
+			$pdf->SetFont('Times','B','10');
+			$pdf->Cell(75, 6, $r['empid'], 0, 0, 'L', false);
+			$pdf->SetFont('Times','','10');
+			$pdf->Cell(23, 6, "Name", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, ":", 0, 0, 'C', false);
+			$pdf->SetFont('Times','B','10');
+			$pdf->Cell(50.8, 6, $r['name'], 0, 0, 'L', false);
+			$pdf->SetFont('Times','','10');
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Cell(5, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(30, 6, "Company", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, ":", 0, 0, 'C', false);
+			$pdf->Cell(80, 6, $r['companyid'], 0, 0, 'L', false);
+			$pdf->Cell(23, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, "", 0, 0, 'C', false);
+			$pdf->Cell(45.8, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Cell(5, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(30, 6, "Division", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, ":", 0, 0, 'C', false);
+			$pdf->Cell(80, 6, $r['divisionid'], 0, 0, 'L', false);
+			$pdf->Cell(23, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, "", 0, 0, 'C', false);
+			$pdf->Cell(45.8, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Cell(5, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(30, 6, "Department", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, ":", 0, 0, 'C', false);
+			$pdf->Cell(80, 6, $r['deptid'], 0, 0, 'L', false);
+			$pdf->Cell(23, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, "", 0, 0, 'C', false);
+			$pdf->Cell(45.8, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Cell(5, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(30, 6, "Title", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, ":", 0, 0, 'C', false);
+			$pdf->Cell(80, 6, $r['titleid'], 0, 0, 'L', false);
+			$pdf->Cell(23, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, "", 0, 0, 'C', false);
+			$pdf->Cell(45.8, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell(0.1, 3, "", 1, 0, 'L', true);
+			$pdf->Cell(189.8, 3, "", 0, 0, 'C', false);
+			$pdf->Cell(0.1, 3, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell($w, 0.1, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell($w, 0.3, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->SetFont('Times','B','10');
+			$pdf->Cell(0.3, 6, "", 1, 0, 'L', true);
+			$pdf->SetFillColor(245,245,245);
+			$pdf->Cell(189.5, 6, "Description Planning", 0, 0, 'C', true);
+			$pdf->SetFillColor(0,0,0);
+			$pdf->Cell(0.2, 6, "", 1, 0, 'L', true);
+			$pdf->SetFillColor(255,255,255);
+			$pdf->Ln();
+			$pdf->Cell($w, 0.1, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell(0.1, 3, "", 1, 0, 'L', true);
+			$pdf->Cell(189.8, 3, "", 0, 0, 'C', false);
+			$pdf->Cell(0.1, 3, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->SetFont('Times','','10');
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Cell(5, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(30, 6, "Job Title", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, ":", 0, 0, 'C', false);
+			$pdf->Cell(75, 6, $r['job_title'], 0, 0, 'L', false);
+			$pdf->Cell(23, 6, "Job Category", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, ":", 0, 0, 'C', false);
+			$pdf->Cell(50.8, 6, $r['job_category'], 0, 0, 'L', false);
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Cell(5, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(30, 6, "Duration", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, ":", 0, 0, 'C', false);
+			$pdf->Cell(75, 6, intval($r['duration'])." Hours", 0, 0, 'L', false);
+			$pdf->Cell(23, 6, "Date", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, ":", 0, 0, 'C', false);
+			$pdf->Cell(50.8, 6, date("d M Y", strtotime($r['datefr']))."  To  ".date("d M Y", strtotime($r['datetl'])), 0, 0, 'L', false);
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Cell(5, 6, "", 0, 0, 'L', false);
+			$pdf->Cell(30, 6, "Immediate", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, ":", 0, 0, 'C', false);
+			$pdf->Cell(75, 6, $r['immediate'], 0, 0, 'L', false);
+			$pdf->Cell(23, 6, "Report To", 0, 0, 'L', false);
+			$pdf->Cell(3, 6, ":", 0, 0, 'C', false);
+			$pdf->Cell(50.8, 6, $r['reportto'], 0, 0, 'L', false);
+			$pdf->Cell(0.1, 6, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell(0.1, 3, "", 1, 0, 'L', true);
+			$pdf->Cell(189.8, 3, "", 0, 0, 'C', false);
+			$pdf->Cell(0.1, 3, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell($w, 0.1, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell($w, 0.3, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->SetFont('Times','B','10');
+			$pdf->Cell(0.3, 6, "", 1, 0, 'L', true);
+			$pdf->SetFillColor(245,245,245);
+			$pdf->Cell(189.5, 6, "Progress & Evaluation", 0, 0, 'C', true);
+			$pdf->SetFillColor(0,0,0);
+			$pdf->Cell(0.2, 6, "", 1, 0, 'L', true);
+			$pdf->SetFillColor(255,255,255);
+			$pdf->Ln();
+			$pdf->Cell($w, 0.1, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell(0.1, 2, "", 1, 0, 'L', true);
+			$pdf->Cell(189.8, 2, "", 0, 0, 'C', false);
+			$pdf->Cell(0.1, 2, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			
+			$w2=185.8;
+			$w3=175.6;
+			$query="select * from `hr_plan`.`tbplandetailsa` where `datefr`='".$r['datefr']."' and `datetl`='".$r['datetl']."' and ";
+			$query.="`empid`='".$r['empid']."'";
+			$exec=@mysql_query($query);
+			$mynum=mysql_num_rows($exec);
+			if($mynum>0){
+				$pdf->Cell(0.1, 0.1, "", 1, 0, 'L', true);
+				$pdf->Cell(2, 0.1, "", 0, 0, 'L', false);
+				$pdf->Cell($w2, 0.1, "", 1, 0, 'L', true);
+				$pdf->Cell(2, 0.1, "", 0, 0, 'L', false);
+				$pdf->Cell(0.1, 0.1, "", 1, 0, 'L', true);
+				$pdf->Ln();
+				$pdf->SetFont('Times','B','8');
+				$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+				$pdf->Cell(2, 5, "", 0, 0, 'L', false);
+				$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+				$pdf->Cell(10.1, 5, "No .", 0, 0, 'C', false);
+				$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+				$pdf->Cell(35, 5, "Date", 0, 0, 'C', false);
+				$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+				$pdf->Cell(20, 5, "Time", 0, 0, 'C', false);
+				$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+				$pdf->Cell(40, 5, "Problem", 0, 0, 'C', false);
+				$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+				$pdf->Cell(40, 5, "Solution", 0, 0, 'C', false);
+				$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+				$pdf->Cell(20, 5, "Progress (%)", 0, 0, 'C', false);
+				$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+				$pdf->Cell(20, 5, "Valuation", 0, 0, 'C', false);
+				$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+				$pdf->Cell(1.9, 5, "", 0, 0, 'L', false);
+				$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+				$pdf->Ln();	
+				$pdf->Cell(0.1, 0.1, "", 1, 0, 'L', true);
+				$pdf->Cell(2, 0.1, "", 0, 0, 'L', false);
+				$pdf->Cell($w2, 0.1, "", 1, 0, 'L', true);
+				$pdf->Cell(2, 0.1, "", 0, 0, 'L', false);
+				$pdf->Cell(0.1, 0.1, "", 1, 0, 'L', true);
+				$pdf->Ln();
+				$pdf->SetFont('Times','','8');
+				
+				$n=0;
+				while($row=mysql_fetch_array($exec)){
+					$n++;
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(2, 5, "", 0, 0, 'L', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(1, 5, "", 0, 0, 'L', false);
+					$pdf->Cell(9.1, 5, $n, 0, 0, 'L', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(35, 5, date("d F Y", strtotime($row['prgrs_date'])), 0, 0, 'C', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(20, 5, substr($row['prgrs_time'], 0, 5), 0, 0, 'C', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(40, 5, $row['prgrs_problem'], 0, 0, 'L', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(40, 5, $row['prgrs_solution'], 0, 0, 'L', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(20, 5, $row['prgrs_percentase'], 0, 0, 'C', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(20, 5, $row['prgrs_valuation'], 0, 0, 'C', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(1.9, 5, "", 0, 0, 'L', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Ln();				
+					$pdf->Cell(0.1, 0.1, "", 1, 0, 'L', true);
+					$pdf->Cell(12.2, 0.1, "", 0, 0, 'L', false);
+					$pdf->Cell($w3, 0.1, "", 1, 0, 'L', true);
+					$pdf->Cell(2, 0.1, "", 0, 0, 'L', false);
+					$pdf->Cell(0.1, 0.1, "", 1, 0, 'L', true);
+					$pdf->Ln();
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(2, 5, "", 0, 0, 'L', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(10.1, 5, "", 0, 0, 'L', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->SetFont('Times','B','8');
+					$pdf->Cell(35, 5, "Progress Description", 0, 0, 'L', false);
+					$pdf->SetFont('Times','','8');
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(140.4, 5, $row['prgrs_desc'], 0, 0, 'L', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(1.9, 5, "", 0, 0, 'L', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Ln();	
+					$pdf->Cell(0.1, 0.1, "", 1, 0, 'L', true);
+					$pdf->Cell(12.2, 0.1, "", 0, 0, 'L', false);
+					$pdf->Cell($w3, 0.1, "", 1, 0, 'L', true);
+					$pdf->Cell(2, 0.1, "", 0, 0, 'L', false);
+					$pdf->Cell(0.1, 0.1, "", 1, 0, 'L', true);
+					$pdf->Ln();
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(2, 5, "", 0, 0, 'L', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(10.1, 5, "", 0, 0, 'L', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->SetFont('Times','B','8');
+					$pdf->Cell(35, 5, "Evaluation Description", 0, 0, 'L', false);
+					$pdf->SetFont('Times','','8');
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(140.4, 5, $row['prgrs_valdesc'], 0, 0, 'L', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Cell(1.9, 5, "", 0, 0, 'L', false);
+					$pdf->Cell(0.1, 5, "", 1, 0, 'L', true);
+					$pdf->Ln();	
+				}
+				
+				$pdf->Cell(0.1, 0.1, "", 1, 0, 'L', true);
+				$pdf->Cell(2, 0.1, "", 0, 0, 'L', false);
+				$pdf->Cell($w2, 0.1, "", 1, 0, 'L', true);
+				$pdf->Cell(2, 0.1, "", 0, 0, 'L', false);
+				$pdf->Cell(0.1, 0.1, "", 1, 0, 'L', true);
+				$pdf->Ln();
+			}
+						
+			$pdf->Cell(0.1, 3, "", 1, 0, 'L', true);
+			$pdf->Cell(189.8, 3, "", 0, 0, 'C', false);
+			$pdf->Cell(0.1, 3, "", 1, 0, 'L', true);
+			$pdf->Ln();
+			$pdf->Cell($w, 0.1, "", 1, 0, 'L', true);
+			$pdf->Ln();
+		}
+		
+		unlink($temp); // Delete temporary image
+		
+		$pdf->Output();
+		$pdf->Close();
+	}
+?>

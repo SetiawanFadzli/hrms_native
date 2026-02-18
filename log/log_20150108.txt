@@ -1,0 +1,23 @@
+bon, 2015-01-08, 11:45:22, Table Shift, Add / Update, Staff
+admin, 2015-01-08, 14:25:48, Master Employee, Update, 95120045
+admin, 2015-01-08, 14:26:23, Master Employee, Update, 09080447
+admin, 2015-01-08, 14:26:46, Master Employee, Update, 1202006
+admin, 2015-01-08, 14:27:48, Master Employee, Update, 1306099
+admin, 2015-01-08, 14:28:29, Master Employee, Update, 13030498
+admin, 2015-01-08, 14:29:39, Master Employee, Update, 1307118
+admin, 2015-01-08, 14:30:06, Master Employee, Update, 1203010
+admin, 2015-01-08, 14:31:05, Master Employee, Update, 02100388
+admin, 2015-01-08, 14:32:06, Master Employee, Update, 05050406
+admin, 2015-01-08, 14:32:38, Master Employee, Update, 09030440
+admin, 2015-01-08, 14:33:15, Master Employee, Update, 09030440
+admin, 2015-01-08, 14:33:49, Master Employee, Update, 1112001
+admin, 2015-01-08, 14:34:19, Master Employee, Update, 12110491
+admin, 2015-01-08, 14:35:16, Master Employee, Update, 1204035
+admin, 2015-01-08, 14:38:20, Master Employee, Update, 02060354
+admin, 2015-01-08, 14:39:24, Master Employee, Update, 1306099
+admin, 2015-01-08, 14:40:03, Master Employee, Update, 96090116
+admin, 2015-01-08, 14:40:58, Master Employee, Update, 02090385
+admin, 2015-01-08, 14:42:35, Master Employee, Update, 1212062
+admin, 2015-01-08, 14:44:15, Master Employee, Update, 1306100
+admin, 2015-01-08, 14:45:39, Master Employee, Update, 1305083
+admin, 2015-01-08, 16:31:52, Master Employee, Update, 02080375

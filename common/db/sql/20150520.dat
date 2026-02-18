@@ -1,0 +1,4 @@
+ALTER TABLE [dbo].[tbempmemorandum] ADD [date] TEXT
+ALTER TABLE [dbo].[tbempmemorandum] ADD [flag2] TEXT
+ALTER TABLE [dbo].[ttbempmistakea] ADD [flag2] TEXT
+ALTER TABLE [dbo].[tbempmistakea] ADD [flag2] TEXT

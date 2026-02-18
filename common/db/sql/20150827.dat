@@ -1,0 +1,2 @@
+CREATE TABLE [dbo].[tbtgrdivisiona] ([grdivisionid] VARCHAR(20) NULL , [grdivisionname] VARCHAR(100) NULL , [branch] VARCHAR(75) NULL , [updated] DATE NULL , [username] VARCHAR(35) NULL )
+ALTER TABLE [dbo].[tbtdivisiona] ADD [branchposition] TEXT

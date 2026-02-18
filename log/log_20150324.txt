@@ -1,0 +1,12 @@
+admin, 2015-03-24, 09:20:31, Log Training Request, Add, TRA20150324091650
+admin, 2015-03-24, 09:25:17, Log Training Request, Add, TRA20150324092344
+admin, 2015-03-24, 09:58:11, Log Training Request, Add, TRA20150324094117
+admin, 2015-03-24, 10:32:01, Log Training Request, Add, TRA20150324103111
+admin, 2015-03-24, 11:41:16, Log Training Attendance, Add, 
+admin, 2015-03-24, 11:41:35, Log Training Attendance, Add, 
+admin, 2015-03-24, 11:42:00, Log Training Attendance, Add, 
+admin, 2015-03-24, 11:42:54, Log Training Attendance, Add, 
+admin, 2015-03-24, 13:17:25, Log Training Attendee, Add, TRA20150324094117 | 05050403
+admin, 2015-03-24, 13:18:29, Log Training Attendee, Add, TRA20150324094117 | 05050403
+admin, 2015-03-24, 13:25:22, Log Training Attendee, Add, TRA20150324094117 | 96090120
+admin, 2015-03-24, 13:37:17, Log Training Attendee, Add, TRA20150324094117 | 96090120

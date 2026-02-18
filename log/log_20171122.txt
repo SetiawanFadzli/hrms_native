@@ -1,0 +1,2 @@
+admin, 2017-11-22, 09:05:43, Table Department, Add, 1
+admin, 2017-11-22, 09:06:44, Master Employee, Update, KOM23

@@ -1,0 +1,2 @@
+admin, 2017-12-12, 09:51:51, Attendance Early Out Permit, Add, 10024
+admin, 2017-12-12, 10:00:15, Attendance Early Out Permit, Add, 12006

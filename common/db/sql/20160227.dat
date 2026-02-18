@@ -1,0 +1,2 @@
+ALTER TABLE [dbo].[tbempinfa] ADD [tunjangan_jabatan] TEXT
+ALTER TABLE [dbo].[tbempinfa] ADD [tunjangan_komunikasi] TEXT

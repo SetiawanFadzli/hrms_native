@@ -1,0 +1,9 @@
+admin, 2015-06-30, 14:44:53, Attendance ReEntry Permit, Add, 10024
+admin, 2015-06-30, 14:45:58, Attendance Manual Input, Add, 08020
+admin, 2015-06-30, 14:45:58, Attendance Manual Input, Add, 08020
+admin, 2015-06-30, 14:45:58, Attendance Manual Input, Add, 15005
+admin, 2015-06-30, 14:45:58, Attendance Manual Input, Add, 15005
+admin, 2015-06-30, 14:46:42, Attendance Manual Input, Add, 15005
+admin, 2015-06-30, 14:46:42, Attendance Manual Input, Add, 15005
+admin, 2015-06-30, 14:47:20, Attendance Manual Input, Add, 12006
+admin, 2015-06-30, 14:47:20, Attendance Manual Input, Add, 12006

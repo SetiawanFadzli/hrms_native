@@ -1,0 +1,7 @@
+admin, 2022-08-10, 08:41:26, Log Certificate Employee, Add, 19012
+admin, 2022-08-10, 08:44:14, Log Certificate Employee, Add, 11008
+admin, 2022-08-10, 08:51:06, Log Others Employee, Add, 19012
+admin, 2022-08-10, 09:02:27, Log Others Employee, Add, 11008
+admin, 2022-08-10, 09:05:12, Log Others Employee, Update, 11008 | 2015-08-10
+admin, 2022-08-10, 09:29:18, Log Others Employee, Add, 19012
+admin, 2022-08-10, 09:35:12, Log Others Employee, Add, 11008

@@ -1,0 +1,2 @@
+admin, 2020-01-06, 09:40:32, Log Salary Employee, Update, 10024
+admin, 2020-01-06, 09:40:42, Log Salary Employee, Update, 10024

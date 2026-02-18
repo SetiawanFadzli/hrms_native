@@ -1,0 +1,121 @@
+.table {
+	margin:0px;
+	padding:0px;
+	width:100%;
+	box-shadow: 10px 10px 5px #888888;
+	border:1px solid #000000;
+	
+	-moz-border-radius-bottomleft:24px;
+	-webkit-border-bottom-left-radius:24px;
+	border-bottom-left-radius:24px;
+	
+	-moz-border-radius-bottomright:24px;
+	-webkit-border-bottom-right-radius:24px;
+	border-bottom-right-radius:24px;
+	
+	-moz-border-radius-topright:24px;
+	-webkit-border-top-right-radius:24px;
+	border-top-right-radius:24px;
+	
+	-moz-border-radius-topleft:24px;
+	-webkit-border-top-left-radius:24px;
+	border-top-left-radius:24px;
+}
+
+.table table{
+	width:100%;
+	/*height:100%;*/
+	margin:0px;
+	padding:0px;
+}
+
+.table tr:last-child td:last-child {
+	-moz-border-radius-bottomright:24px;
+	-webkit-border-bottom-right-radius:24px;
+	border-bottom-right-radius:24px;
+}
+
+.table table tr:first-child td:first-child {
+	-moz-border-radius-topleft:24px;
+	-webkit-border-top-left-radius:24px;
+	border-top-left-radius:24px;
+}
+
+.table table tr:first-child td:last-child {
+	-moz-border-radius-topright:24px;
+	-webkit-border-top-right-radius:24px;
+	border-top-right-radius:24px;
+}
+
+.table tr:last-child td:first-child{
+	-moz-border-radius-bottomleft:24px;
+	-webkit-border-bottom-left-radius:24px;
+	border-bottom-left-radius:24px;
+}
+
+.table tr:hover td{
+	background-color:#ffffff;
+}
+
+.table td{
+	vertical-align:middle;
+	background:-o-linear-gradient(bottom, #dbf2f9 5%, #ffffff 100%);
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #dbf2f9), color-stop(1, #ffffff) ); 
+	background:-moz-linear-gradient( center top, #dbf2f9 5%, #ffffff 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr="#dbf2f9", endColorstr="#ffffff");
+	background: -o-linear-gradient(top,#dbf2f9,ffffff);
+	background-color:#dbf2f9;
+	/*border:1px solid #000000;*/
+	border-width:0px 1px 1px 0px;
+	text-align:left;
+	padding:6px;
+	font-size:10px;
+	font-family:Arial;
+	font-weight:bold;
+	color:#000000;
+}
+
+.table tr:last-child td{
+	border-width:0px 1px 0px 0px;
+}
+
+.table tr td:last-child{
+	border-width:0px 0px 1px 0px;
+}
+
+.table tr:last-child td:last-child{
+	border-width:0px 0px 0px 0px;
+}
+
+.table tr:first-child td{
+	background:-o-linear-gradient(bottom, #0057af 5%, #007fff 100%);
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #0057af), color-stop(1, #007fff) );
+	background:-moz-linear-gradient( center top, #0057af 5%, #007fff 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr="#0057af", endColorstr="#007fff");
+	background: -o-linear-gradient(top,#0057af,007fff);
+	background-color:#0057af;
+	border:0px solid #000000;
+	text-align:center;
+	border-width:0px 0px 1px 1px;
+	font-size:12px;
+	font-family:Arial Black;
+	font-weight:normal;
+	color:#f7f7f7;
+}
+
+.table tr:first-child:hover td{
+	background:-o-linear-gradient(bottom, #0057af 5%, #007fff 100%);
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #0057af), color-stop(1, #007fff) );
+	background:-moz-linear-gradient( center top, #0057af 5%, #007fff 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr="#0057af", endColorstr="#007fff");
+	background: -o-linear-gradient(top,#0057af,007fff);
+	background-color:#0057af;
+}
+
+.table tr:first-child td:first-child{
+	border-width:0px 0px 1px 0px;
+}
+
+.table tr:first-child td:last-child{
+	border-width:0px 0px 1px 1px;
+}

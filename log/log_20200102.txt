@@ -1,0 +1,6 @@
+admin, 2020-01-02, 11:48:20, Payroll THR, Add, Natal
+admin, 2020-01-02, 13:09:08, Payroll THR, Add, Natal
+admin, 2020-01-02, 13:09:15, Payroll THR, Delete, Natal | 2019-12-25
+admin, 2020-01-02, 15:22:27, Payroll THR, Add, Natal
+admin, 2020-01-02, 15:22:33, Payroll THR, Delete, Natal | 2019-12-01
+admin, 2020-01-02, 15:30:31, Log Salary Employee, Update, 19007

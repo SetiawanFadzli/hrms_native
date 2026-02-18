@@ -1,0 +1,16 @@
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [firstTitle] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [lastTitle] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [homeHp2] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [education_Q1] TEXT
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [education_Q2] TEXT
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [add_Q1] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [add_Q2] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [add_Q3] TEXT
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [add_Q4] TEXT
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [add_Q5] TEXT
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [add_Q6] TEXT
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [add_Q7] TEXT
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [add_Q8] TEXT
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [add_Q9] TEXT
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [add_Q10] TEXT
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [add_Q11] TEXT

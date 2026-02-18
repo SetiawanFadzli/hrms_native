@@ -1,0 +1,52 @@
+Azzli, 2015-04-09, 08:54:57, Log Training Attendee, Add, TRA20150408113317 | 05012
+Azzli, 2015-04-09, 09:00:21, Table Training, Add, 
+Azzli, 2015-04-09, 09:00:26, Table Training, Add, 
+Azzli, 2015-04-09, 09:04:34, Table Training, Add, 
+Azzli, 2015-04-09, 09:04:49, Table Training, Add, 
+Azzli, 2015-04-09, 09:05:09, Table Training, Add, 
+Azzli, 2015-04-09, 09:09:39, Table Training, Add, 231312
+Azzli, 2015-04-09, 09:09:43, Training Type, Delete, 231312
+Azzli, 2015-04-09, 09:14:18, Table Training, Add, 
+Azzli, 2015-04-09, 09:14:43, Table Training, Add, 
+Azzli, 2015-04-09, 09:15:13, Table Training, Add, 
+Azzli, 2015-04-09, 09:59:15, Log Training Request, Add, TRA20150409095808
+Azzli, 2015-04-09, 10:05:37, Log Training Attendance, Add, 
+Azzli, 2015-04-09, 10:10:59, Log Training Request, Add, TRA20150409101011
+Azzli, 2015-04-09, 10:11:10, Log Training Request, Update, TRA20150409101011
+everyone, 2015-04-09, 10:12:20, Log Training Request, Delete, TRA20150409101011
+everyone, 2015-04-09, 10:14:09, Log Training Request, Add, TRA20150409101335
+toto, 2015-04-09, 10:15:30, Table Unit, Add, tttt
+toto, 2015-04-09, 10:15:35, Table Unit, Delete, tttt
+everyone, 2015-04-09, 10:16:51, Log Training Request, Update, TRA20150409101335
+everyone, 2015-04-09, 10:17:02, Attendance Leave Permit, Add, 880050
+everyone, 2015-04-09, 10:18:22, Attendance Leave Permit, Delete, 201504091017029
+everyone, 2015-04-09, 10:18:41, Attendance Leave Permit, Add, 11007
+Azzli, 2015-04-09, 10:51:14, Table Title, Delete, bjuser02
+Azzli, 2015-04-09, 10:51:14, Table Title, Delete, bjuser01
+Azzli, 2015-04-09, 10:51:28, Table Title, Delete, pen01
+Azzli, 2015-04-09, 10:51:28, Table Title, Delete, ofctbl01
+Azzli, 2015-04-09, 10:51:28, Table Title, Delete, komsrv
+Azzli, 2015-04-09, 10:51:28, Table Title, Delete, komlt
+Azzli, 2015-04-09, 10:51:28, Table Title, Delete, knd03
+Azzli, 2015-04-09, 10:51:28, Table Title, Delete, knd02
+Azzli, 2015-04-09, 10:51:28, Table Title, Delete, knd01
+Azzli, 2015-04-09, 10:51:28, Table Title, Delete, helm01
+Azzli, 2015-04-09, 10:51:28, Table Title, Delete, chrstf
+Azzli, 2015-04-09, 10:51:28, Table Title, Delete, bjuser03
+Azzli, 2015-04-09, 10:53:46, Log Training Attendance, Add, 
+everyone, 2015-04-09, 11:19:48, Log Training Request, Update, TRA20150408112345
+everyone, 2015-04-09, 14:01:06, Log Employee Request For Job Request, Update, 20150409130820
+everyone, 2015-04-09, 14:05:53, Log Employee Request For Job Request, Update, 20150409130820
+everyone, 2015-04-09, 14:20:04, Log Employee Request For Job Request, Update, 20150409130820
+everyone, 2015-04-09, 14:20:09, Log Employee Request For Job Request, Update, 20150409130820
+everyone, 2015-04-09, 14:28:05, Log Employee Request For Job Request, Update, 20150409130820
+everyone, 2015-04-09, 14:28:54, Log Employee Request For Job Request, Update, 20150409130820
+everyone, 2015-04-09, 14:29:18, Log Employee Request For Job Request, Update, 20150409130820
+everyone, 2015-04-09, 14:30:43, Log Employee Request For Job Request, Update, 20150409130820
+everyone, 2015-04-09, 14:31:11, Log Employee Request For Job Request, Update, 20150409130820
+everyone, 2015-04-09, 14:34:07, Log Employee Request For Job Request, Update, 20150409130820
+everyone, 2015-04-09, 14:34:50, Log Employee Request For Job Request, Update, 20150409130820
+everyone, 2015-04-09, 14:46:19, Log Employee Request For Job Request, Update, 20150409130820
+everyone, 2015-04-09, 14:48:27, Log Employee Request For Job Request, Update, 20150409130820
+everyone, 2015-04-09, 15:09:12, Log Employee Request For Job Request, Delete, 20150409145542
+everyone, 2015-04-09, 15:14:39, Log Employee Request For Job Request, Update, 20150409151330

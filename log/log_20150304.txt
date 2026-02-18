@@ -1,0 +1,17 @@
+admin, 2015-03-04, 11:19:46, Import Data Master Employee, -----, -----
+admin, 2015-03-04, 11:20:05, Master Employee AND Master Personal, Delete, 6666666
+admin, 2015-03-04, 11:36:50, Import Data Master Employee, -----, -----
+admin, 2015-03-04, 11:38:42, Import Data Master Employee, -----, -----
+admin, 2015-03-04, 11:39:37, Import Data Master Employee, -----, -----
+admin, 2015-03-04, 11:39:51, Master Employee AND Master Personal, Delete, 6666666
+admin, 2015-03-04, 13:37:00, Export Recruitment To Employee, -----, -----
+admin, 2015-03-04, 13:37:28, Export Recruitment To Employee, -----, -----
+admin, 2015-03-04, 13:38:24, Master Employee AND Master Personal, Delete, 66620150303
+admin, 2015-03-04, 13:41:26, Export Recruitment To Employee, -----, -----
+Faizal, 2015-03-04, 13:52:57, Log Training Request, Add, TRA20150304135146
+Faizal, 2015-03-04, 14:14:02, Log Training Attendance, Add, 
+Faizal, 2015-03-04, 14:39:21, Log Training Attendee, Add, TRA20150304135146 | 1204040
+Faizal, 2015-03-04, 14:42:19, Log Training Attendee, Add, TRA20150304135146 | 1204040
+Faizal, 2015-03-04, 15:01:05, Master Employee, Update, 66620150303
+Faizal, 2015-03-04, 15:10:26, Log Training Attendee, Add, TRA20150304135146 | 66620150303
+Faizal, 2015-03-04, 15:12:04, Log Training Attendee, Add, TRA20150304135146 | 66620150303

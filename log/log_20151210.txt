@@ -1,0 +1,8 @@
+admin, 2015-12-10, 09:09:44, Attendance Leave Permit, Add, 11010
+admin, 2015-12-10, 09:10:10, Master Employee, Update, 950020
+everyone, 2015-12-10, 09:10:50, Attendance Leave Permit, Update, 201512100909443
+admin, 2015-12-10, 09:13:00, Master Employee, Update, 11010
+everyone, 2015-12-10, 09:59:48, Attendance Leave Permit, Add, 11010
+everyone, 2015-12-10, 10:01:33, Attendance Leave Permit, Update, 201512100959486
+admin, 2015-12-10, 10:02:37, Attendance Leave Permit, Update, 201512100959486
+admin, 2015-12-10, 16:14:24, Log Emeregency Employee, Add, 10024

@@ -1,0 +1,89 @@
+irma, 2015-03-12, 08:51:01, Master Employee, Add, 101
+irma, 2015-03-12, 08:51:17, Master Employee, Update, 101
+irma, 2015-03-12, 08:51:45, Master Employee, Update, 101
+irma, 2015-03-12, 08:51:57, Master Employee, Update, 101
+irma, 2015-03-12, 08:55:43, Master Employee, Update, 101
+irma, 2015-03-12, 08:55:53, Master Employee, Update, 101
+irma, 2015-03-12, 08:56:29, Master Employee, Update, 101
+irma, 2015-03-12, 08:56:58, Master Employee, Update, 1010
+irma, 2015-03-12, 08:56:58, Change ID, Update, 101 To 1010
+irma, 2015-03-12, 08:57:27, Master Employee, Update, 1010
+irma, 2015-03-12, 09:02:07, Master Employee, Update, 1010
+irma, 2015-03-12, 09:02:39, Master Employee, Update, 1010
+irma, 2015-03-12, 09:02:54, Master Employee, Update, 1010
+irma, 2015-03-12, 09:04:51, Master Employee, Update, 1010
+irma, 2015-03-12, 09:05:06, Master Employee, Update, 1010
+irma, 2015-03-12, 09:05:32, Master Employee, Update, 1010
+irma, 2015-03-12, 09:05:43, Master Employee, Update, 1010
+irma, 2015-03-12, 09:06:29, Master Employee, Update, 1010
+irma, 2015-03-12, 09:06:56, Master Employee, Update, 1010
+irma, 2015-03-12, 09:07:21, Master Employee, Update, 1010
+irma, 2015-03-12, 09:07:52, Master Employee, Update, 1010
+irma, 2015-03-12, 09:08:14, Master Employee, Update, 1010
+irma, 2015-03-12, 09:11:52, Master Employee, Update, 1010
+irma, 2015-03-12, 09:21:01, Log Salary Employee, Update, 1010
+irma, 2015-03-12, 09:22:00, Log Salary Employee, Update, 1010
+irma, 2015-03-12, 09:29:03, Log Salary Employee, Update, 1010
+irma, 2015-03-12, 09:29:19, Log Salary Employee, Update, 1010
+irma, 2015-03-12, 09:36:31, Log Salary Employee, Update, 1010
+irma, 2015-03-12, 09:48:17, Log Salary Employee, Update, 1010
+irma, 2015-03-12, 09:48:26, Log Salary Employee, Update, 1010
+irma, 2015-03-12, 09:58:30, Log Salary Employee, Update, 1010
+irma, 2015-03-12, 11:21:16, Log Salary Employee, Update, 1010
+irma, 2015-03-12, 13:15:17, Log Salary Employee, Update, 1010
+irma, 2015-03-12, 13:19:42, Log Salary Employee, Update, 1010
+irma, 2015-03-12, 13:26:58, Log Salary Employee, Update, 1010
+admin, 2015-03-12, 13:57:30, Master Employee, Update, 02080375
+irma, 2015-03-12, 13:59:27, Log Family Employee, Add, 1010
+irma, 2015-03-12, 13:59:35, Log Family Employee, Update, 1010 | a
+irma, 2015-03-12, 13:59:58, Log Emeregency Employee, Add, 1010
+irma, 2015-03-12, 14:00:11, Log Emeregency Employee, Update, 1010 | a
+irma, 2015-03-12, 14:00:57, Log Education Employee, Add, 1010
+irma, 2015-03-12, 14:01:07, Log Education Employee, Update, 1010 | SMP,Sekolah Menengah Pertama
+Faizal, 2015-03-12, 14:02:08, Attendance Early Out Permit, Update, 20141231092444
+everyone, 2015-03-12, 14:04:18, Attendance Early Out Permit, Add, 02080375
+everyone, 2015-03-12, 14:07:03, Attendance Early Out Permit, Add, 02080375
+irma, 2015-03-12, 14:07:33, Log Certificate Employee, Add, 1010
+irma, 2015-03-12, 14:07:52, Log Certificate Employee, Update, 1010 | AAIA,AAIA or FAIA (Associate or Fellow International Accountant)
+irma, 2015-03-12, 14:17:14, Log Language Employee, Add, 1010
+irma, 2015-03-12, 14:17:28, Log Language Employee, Update, 1010 | Eng,English
+irma, 2015-03-12, 14:17:58, Log Courses/Training/Seminar Employee, Add, 1010
+irma, 2015-03-12, 14:18:12, Log Courses/Training/Seminar Employee, Update, 1010
+irma, 2015-03-12, 14:18:30, Log Skill Employee, Add, 1010
+irma, 2015-03-12, 14:18:39, Log Skill Employee, Update, 1010 | 11,Leading or directing or chairing a discussion with groups 
+irma, 2015-03-12, 14:19:18, Log Sick Employee, Add, 1010
+irma, 2015-03-12, 14:19:27, Log Sick Employee, Update, 1010 | 
+irma, 2015-03-12, 14:21:22, Log Test Result Employee, Add, 1010
+irma, 2015-03-12, 14:21:49, Log Test Result Employee, Update, 1010 | 2008-03-12
+irma, 2015-03-12, 14:25:07, Log Work Experience Employee, Add, 1010
+irma, 2015-03-12, 14:25:28, Log Work Experience Employee, Update, 1010
+irma, 2015-03-12, 14:25:55, Log Career Employee, Add, 1010
+irma, 2015-03-12, 14:26:30, Log Career Employee, Update, 1010 | 2008-03-12
+irma, 2015-03-12, 14:26:57, Log Mutation Employee, Add, 1010
+irma, 2015-03-12, 14:27:09, Log Mutation Employee, Update, 1010 | 2008-03-12
+irma, 2015-03-12, 14:27:34, Log Contracts Employee, Add, 1010
+irma, 2015-03-12, 14:27:43, Log Contracts Employee, Update, 1010
+irma, 2015-03-12, 14:28:16, Log Mistake Employee, Add, 1010
+irma, 2015-03-12, 14:28:29, Log Mistake Employee, Update, 1010 | 2015-03-12
+irma, 2015-03-12, 14:32:27, Log Others Employee, Add, 1010
+irma, 2015-03-12, 14:32:36, Log Others Employee, Update, 1010 | 2015-03-11
+irma, 2015-03-12, 14:33:32, Master Personal Employee, Update, 1010
+irma, 2015-03-12, 14:34:20, Master Personal Employee, Update, 1010
+irma, 2015-03-12, 15:03:02, Log Employee Transfer, Approve, PRO20150312150253
+irma, 2015-03-12, 15:09:48, Master Employee, Update, 1204040
+irma, 2015-03-12, 15:13:26, , Add, 1010
+irma, 2015-03-12, 15:13:33, Log Employee Transfer, Approve, SP120150312151321
+irma, 2015-03-12, 15:20:06, , Add, 1010
+irma, 2015-03-12, 15:20:30, Log Employee Transfer, Approve, 20150312151952
+irma, 2015-03-12, 16:05:12, Log Family Employee, Add, 1010
+irma, 2015-03-12, 16:15:12, Log Certificate Employee, Add, 1010
+irma, 2015-03-12, 16:15:52, Log Certificate Employee, Update, 1010 | ASA,ASA (Acceredited Senior Appraiser)
+irma, 2015-03-12, 16:16:55, Log Emeregency Employee, Add, 1010
+irma, 2015-03-12, 16:17:31, Log Education Employee, Add, 1010
+irma, 2015-03-12, 16:21:05, Log Language Employee, Add, 1010
+irma, 2015-03-12, 16:21:52, Log Courses/Training/Seminar Employee, Add, 1010
+irma, 2015-03-12, 16:22:16, Log Skill Employee, Add, 1010
+irma, 2015-03-12, 16:23:06, Log Test Result Employee, Add, 1010
+irma, 2015-03-12, 16:23:52, Log Work Experience Employee, Add, 1010
+irma, 2015-03-12, 16:24:12, Log Career Employee, Add, 1010
+irma, 2015-03-12, 16:35:52, Master Personal Employee, Update, 1010

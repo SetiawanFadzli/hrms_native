@@ -1,0 +1,15 @@
+Yoserizal, Admin Manage User, Add User Management -> admin
+Tes1, Admin Manage User, Add User Management -> 
+admin, , Delete User Management -> 
+Yoserizal, Admin Manage User, Add User Management -> admin
+AbdulRozak, Admin Manage User, Add User Management -> admin
+AbdulAziz, Admin Manage User, Add User Management -> admin
+Fauzi, Admin Manage User, Add User Management -> admin
+Achmad, Admin Manage User, Add User Management -> admin
+admin, , Delete User Management -> 
+admin, , Delete User Management -> 
+admin, , Delete User Management -> 
+admin, , Delete User Management -> 
+admin, , Delete User Management -> 
+admin, , Delete User Management -> 
+Yoserizal, Admin Manage User, Add User Management -> admin

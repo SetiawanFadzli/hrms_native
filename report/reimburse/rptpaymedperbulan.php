@@ -1,0 +1,461 @@
+<?php
+	include "function_file/function_getsys.php";
+	include "function_file/function_crypt.php";	
+	include "function_file/function_paging.php";
+	include "report/fpdf16/fpdf.php";
+	getSystem();
+	$myurls=explode("/", $_SERVER["PHP_SELF"]);
+	$uris=explode("?", $myurls[count($myurls) - 1]);
+	$uri=$uris[0];
+	
+	//buat dapetin company
+	$companyids=getMyCookies("companyselect_".getMyCookies('keico_username'));//load companys
+	//if (!empty($companyids)){$companyid=$companyids;}
+	//===========================	
+	
+	if ($_GET['select']=='selectempid') {
+		$empid = $_GET['empid'];
+	}else if(strtolower($_GET["action"]) == "findemp"){
+		$findid=$_POST["findid"];
+		$load="onLoad='showFind();'";
+	}else if(strtolower($_GET["action"]) == "selected"){
+		$empid=$_GET["empid"];	
+		$datepicker=$_POST["datepicker"];
+		$reimburse=$_POST["reimburse"];
+		$deptid = $_POST['deptid'];
+		$tahun = $_POST['tahun'];	
+		$companyid = $_POST['companyid'];
+		$divisionid = $_POST['divisionid'];	
+		$wulan = $_POST['wulan'];	
+		$page=1;
+	}else if ($_GET['action']=='selectuser'){	
+		$empid = $_GET['empid'];
+	}else if ($_POST['preview'] || $_GET['action']=='change'){	
+		$empid = str_replace("*", "", $_POST['empid']);
+		$deptid =  str_replace("*", "", $_POST['deptid']);
+		$companyid =  str_replace("*", "", $_POST['companyid']);
+		$divisionid =  str_replace("*", "", $_POST['divisionid']);	
+		$tahun=$_POST['tahun'];
+		$wulan = $_POST['wulan'];
+		$reimburse=$_POST["reimburse"];
+		if($_POST['preview']){
+			$datepicker=date("Y-m-d",mktime(0,0,0,$wulan,1,$tahun));
+			$date2=cal_days_in_month(CAL_GREGORIAN,$wulan,$tahun);
+			$datepicker2=date("Y-m-d",mktime(0,0,0,$wulan,$date2,$tahun));
+			
+			// company
+			$Comp=explode(",",$companyid);
+			$query_comp="select * from `tbtcompanya` where `companyid`='$Comp[0]'";
+			$exe=sql_query($query_comp);
+			$row=sql_fetch_array($exe);
+			if(!$row){
+				$query="select * from `tbtcompanya` ORDER BY `branchfr` ASC LIMIT 1";
+				$query_sql="select * from [tbtcompanya] ORDER BY [branchfr] ASC";
+				$exe=sql_query($query, $query_sql);
+				$row=sql_fetch_array($exe);
+			}
+			$name_comp=$row['companyname'];
+			if(!empty($row['imagedir'])){
+				$image = ImageCreateFromString($row['imagedir']); 
+				$temp = 'tra.jpg'; 
+				ImageJPEG($image,$temp,75); 
+			}
+				
+			
+			$SQL_WHERE="";
+			$SQL_WHERE2="";
+			if(!empty($empid)){
+				if(!empty($SQL_WHERE))$SQL_WHERE.=" AND ";
+				$SQL_WHERE.="`tbempinfa`.`empid`='$empid'";
+			}
+			
+			if(!empty($companyid)){
+				if(!empty($SQL_WHERE))$SQL_WHERE.=" AND ";
+				$SQL_WHERE.="`tbempinfa`.`companyid`='$companyid'";
+			}
+			if(!empty($divisionid)){
+				if(!empty($SQL_WHERE))$SQL_WHERE.=" AND ";
+				$SQL_WHERE.="`tbempinfa`.`divisionid`='$divisionid'";
+			}
+			
+			if(!empty($deptid)){
+				if(!empty($SQL_WHERE))$SQL_WHERE.=" AND ";
+				$SQL_WHERE.="`tbempinfa`.`deptid`='$deptid'";
+			}
+			if(!empty($reimburse)){
+				if(!empty($SQL_WHERE))$SQL_WHERE.=" AND ";
+				$SQL_WHERE.="`tbpayreimbursea`.`stmnt`='$reimburse'";
+				if(!empty($SQL_WHERE2))$SQL_WHERE2.=" AND ";
+				$SQL_WHERE2.="`tbpayreimbursea`.`stmnt`='$reimburse'";
+			}
+			
+			if(!empty($datepicker) && !empty($datepicker2)){
+				if(!empty($SQL_WHERE))$SQL_WHERE.=" AND ";
+				$SQL_WHERE.="(`tbpayreimbursea`.`date_treat` between '$datepicker' and '$datepicker2') and 
+				`tbpayreimbursea`.`approved`='c'";
+				if(!empty($SQL_WHERE2))$SQL_WHERE2.=" AND ";
+				$SQL_WHERE2.="(`tbpayreimbursea`.`date_treat` between'$datepicker' and '$datepicker2') and 
+				`tbpayreimbursea`.`approved`='c'";
+			}
+			//`tbpayreimbursea`
+			$QRY_SELECT = "SELECT distinct (`tbempinfa`.`empid`),`tbempinfa`.`firstname`,`tbempinfa`.`midname`,`tbempinfa`.`lastname`  FROM  `tbempinfa` INNER JOIN  
+			`tbpayreimbursea` ON  `tbempinfa`.`empid` = `tbpayreimbursea`.`empid` where ".$SQL_WHERE." and `stmnt` = 'medical'";
+			//echo $QRY_SELECT;
+			$EXEC_QRY=sql_query($QRY_SELECT);
+			$NUMS_QRY=sql_num_rows($EXEC_QRY);
+			if($NUMS_QRY > 0){
+			
+				$pdf = new FPDF('P','mm', 'A4');
+				$pdf->AddPage();	
+				if(!empty($temp)){$pdf->Image($temp,96.5,5,18,18);}
+				$pdf->SetFont('Times','B','12');
+				$pdf->Cell(32,5,"",0,0,"L");	
+				$pdf->Ln();	$pdf->Ln();	$pdf->Ln();
+				$pdf->Cell(0, 5, $name_comp, 0, 0,'C');
+				$pdf->Ln();
+				$pdf->Ln();
+				$pdf->AddFont('Monotype Corsiva','','monotype-corsiva.php');
+				$pdf->SetFont('Monotype Corsiva','','16');
+				$pdf->Cell(0, 5, "Transfer periode month", 0, 0,'C');
+				$pdf->Ln();
+				$pdf->Ln();
+				$pdf->SetFont('Times','','7');
+				$pdf->Ln();
+				$pdf->Cell(0, 3, "", 0, 1,'L');
+				$pdf->SetFont('Times','B','7');
+				$w2=130;
+				$pdf->Cell($w2,0.1,"",1,0,'L',true);	
+				$pdf->Ln();
+				$pdf->SetFillColor(139,131,134);
+				$pdf->Cell(0.1, 5, "", 1, 0,'L',true);
+				$pdf->Cell(30, 5, "Employee ID", 0, 0,'C',true);
+				$pdf->Cell(0.1, 5, "", 1, 0,'L',true);
+				$pdf->Cell(70, 5, "Employee Name", 0, 0,'C',true);
+				$pdf->Cell(0.1, 5, "", 1, 0,'L',true);
+				$pdf->Cell(30.0, 5, "Total Claim", 0, 0,'C',true);
+				$pdf->Cell(0.1, 5, "", 1, 0,'L');
+				$pdf->Ln();
+				$pdf->Cell($w2,0.1,"",1,0,'L',true);	
+				$pdf->Ln();
+				$pdf->SetFont('Times','','7');
+				$pdf->SetFillColor(211,211,211);
+				$fill=false;				
+				while($data_emp=sql_fetch_array($EXEC_QRY)){
+					$EMPLOYEE=$data_emp['empid'];
+					$EMPLOYEE_NAME=$data_emp['firstname'];
+					$EMPLOYEE_NAME.=(!empty($data_emp['midname']))?" ".$data_emp['midname']:"";
+					$EMPLOYEE_NAME.=(!empty($data_emp['lastname']))?" ".$data_emp['lastname']:"";
+					$DEPT="";
+					if(!empty($data_emp['deptid'])){
+						$depart=explode(",",$data_emp['deptid']);
+						$DEPT=$depart[1];
+					}
+					
+					// data Reimburse
+					$int=0;
+					$Arr_Date=array();
+					$Arr_Stmnt=array();
+					$Arr_Total=array();
+					$arr_Desc=array();
+					$Total_Reimburse=0;
+
+					$query_rem = "Select SUM(`ttl_amount`) as total From `tbpayreimbursea` where `empid` = '$EMPLOYEE' and `stmnt` = 'medical' order by `date_treat` asc";
+					//echo $query_rem;
+					$Cek_rem=sql_query($query_rem);;
+					while($data_rem=sql_fetch_array($Cek_rem)){
+						$int++;
+						$Arr_Date[$int]=$data_rem['date_treat'];
+						$Arr_Stmnt[$int]=ucwords(strtolower($data_rem['stmnt']));
+						$Arr_Total[$int]=$data_rem['ttl_amount'];
+						$arr_Desc[$int]=ucwords(strtolower($data_rem['strdesc']));
+						$Total_Reimburse=$data_rem['total'];
+					}
+					cetak();
+				}
+				$pdf->Output();
+				$pdf->Close();				
+			}else {
+				echo"<script language=\"javascript\">alert('No Records Was Found......................');</script>";
+			}
+			
+		}// end post preview
+	}
+	function cetak(){	
+		global $pdf;
+		global $temp;
+		global $name_comp;
+		global $wulan;
+		global $tahun;
+		global $EMPLOYEE;
+		global $EMPLOYEE_NAME;
+		global $DEPT;
+		global $Arr_Date;
+		global $Arr_Stmnt;
+		global $Arr_Total;
+		global $arr_Desc;
+		global $Total_Reimburse;
+		//global $Cek_rem1;
+		//global $empid;
+		//echo count($Cek_rem);
+		$fill=false;
+		$w2=130;
+		//for($x=1;$x<=count($Cek_rem1);$x++){
+				$pdf->Cell(0.1, 5, "", 1, 0,'L',$fill);
+				$pdf->Cell(30, 5,$EMPLOYEE, 0, 0,'C',$fill);
+				$pdf->Cell(0.1, 5, "", 1, 0,'L',$fill);
+				$pdf->Cell(70, 5,$EMPLOYEE_NAME, 0, 0,'C',$fill);
+				$pdf->Cell(0.1, 5, "", 1, 0,'L',$fill);
+				$pdf->Cell(30, 5,number_format($Total_Reimburse, 0, '.', ','), 0, 0,'C',$fill);
+				$pdf->Cell(0.1, 5, "", 1, 0,'L',$fill);
+				$pdf->Ln();
+				$pdf->Cell($w2,0.1,"",1,0,'L',$fill);	
+				$pdf->Ln();	
+				$fill= !$fill;
+		//}
+	}
+	
+	
+	if(strtolower($keico_username)=="everyone")$empid=getMyCookies("keico_empid");
+	
+	$query="select * from `tbempinfa` where `empid`='$empid'";
+	$mysql=sql_query($query);
+	$r=sql_fetch_array($mysql);
+	$name=$r['firstname'];
+	$name.=(!empty($r['midname']))?" ".$r['midname']:"";
+	$name.=(!empty($r['lastname']))?" ".$r['lastname']:"";
+	
+
+	if(empty($tahun))$tahun=date("Y");
+	if(empty($wulan))$wulan=date("m");
+	// Akhir Pendefinisian tgl
+	$ArrComp=Cek_Access_Comp($keico_username);
+	$ArrDiv=Cek_Access_Div($keico_username);
+	$ArrDept=Cek_Access_Dept($keico_username);
+	$ArrTitle=Cek_Access_Title($keico_username);
+	if(empty($empid)){$empid="*";$name="*";} 
+	if (!empty($companyids)){$companyid=$companyids;}
+?>
+<html>
+<head>
+<title>Attendance -> Summary Leave Report</title>
+<?php echo $grabber;?>
+<script language="javascript">
+	$(function() {
+		$( "#datepicker" ).datepicker({ 
+			changeYear:true,                        
+    		changeMonth:true,
+			dateFormat: 'yy-mm-dd'
+		});
+		
+		$( "#datepicker" ).datepicker( "option", "showAnim", "slideDown" );
+		
+		$( "#datepicker2" ).datepicker({ 
+			changeYear:true,                        
+    		changeMonth:true,
+			dateFormat: 'yy-mm-dd'
+		});
+		
+		$( "#datepicker2" ).datepicker( "option", "showAnim", "slideDown" );
+	});
+	
+	function cekDate(varID, varID2){
+		var re= /^[0-9]{4}\-(0[1-9]|1[012])\-(0[1-9]|[12][0-9]|3[01])/;
+		var el= document.getElementById(varID);
+		var el2= document.getElementById(varID2);
+		var M= el.value.match(re);
+		var M2= el2.value.match(re);
+		if(!M){alert('Date not valid..'); return false;}
+		if(!M2){alert('Date not valid..'); return false;}
+		return compareDate("datepicker", "datepicker2");
+	}
+	
+	function compareDate(varID, varID2){
+		if(document.getElementById(varID).value > document.getElementById(varID2).value){
+			alert('Cek date from and date until..'); 
+			return false;
+		}
+		
+		return showWait();
+	}
+	
+	function showWait(){
+		var wait=document.getElementById("wait").style;
+		var content=document.getElementById("content").style;
+		var container=document.getElementById("container").style;
+		wait.visibility="block";
+		wait.top="75px";
+		content.display="none";
+		container.display="none";
+	}
+	
+	function showDefault(){
+		document.getElementById("container").style.display="block";	
+		document.getElementById("srcEMP").style.display="none";	
+		var likeslide=$(function (){$("#container").show("drop", { direction: "down" }, 1000);});
+		var likeslide=$(function (){$("#srcEMP").hide("drop", { direction: "down" }, 1000);});
+	}
+	
+	function showFind(){
+		document.getElementById("container").style.display="none";	
+		document.getElementById("srcEMP").style.display="block";	
+		var likeslide=$(function (){$("#container").hide("drop", { direction: "down" }, 1000);});
+		var likeslide=$(function (){$("#srcEMP").show("drop", { direction: "down" }, 1000);});
+	}
+</script>
+<body id="content" <?php echo $load;?>>
+<p class="title_top_content">History Reimburse Report</p>
+<form method="POST" action="<?php echo $uri; ?>?menu=rptpaymedperbulan.php&action=change" name="frmTAS">
+<div id='container'>
+  <div style="border:1px solid #CCC; width:850px; overflow:auto">
+    <table width="850" border="0" cellspacing="2" cellpadding="2">
+      <tr>
+        <td height="30" colspan="2" class="title_in_box1">Filtering Report</td>
+      </tr>
+      <tr>
+        <td height="5" colspan="2"></td>
+      </tr>
+      <tr>
+        <td width="123" height="27"><strong>Employee ID</strong></td>
+        <td width="713">
+		<?php
+			if(strtolower($keico_username) != "everyone"){
+		?>
+        <input name="empid" type="text" style="background:#FFF" value="<?php echo $empid; ?>" readonly="readonly">
+        <input type="button" name="searchemp" id="search" value="search" onClick="showFind()">
+        <?php
+			}else{
+		?>
+        <input name="empid" type="text" value="<?php echo $empid; ?>" readonly="readonly" style="background:#FFF">
+        <?php
+			}
+		?>
+        </td>
+      </tr>
+      <tr>
+        <td height="27"><strong>Name</strong></td>
+        <td>
+        <input name="name" type="text" id="name" size="37" readonly="readonly" value="<?php echo $name;?>" style="background:#FFF">
+        </td>
+      </tr>
+      <tr>
+        <td height="27" valign="middle"><strong>Company</strong></td>
+        <td><input type="text" style="width:255px;" name="companyid" id="companyid" value="<?php echo $companyid;?>" readonly>
+        </td>
+      </tr>
+      <tr>
+        <td height="27"><strong>Division</strong></td>
+        <td>
+        <select name="divisionid" id="divisionid" onChange="frmTAS.submit();">
+        <option value="">*</option>
+        <?php 
+			$sqlquery="SELECT * FROM `tbtdivisiona` where `branchfrid`='$companyid'";
+			$Rquery=sql_query($sqlquery);
+			while($data=sql_fetch_array($Rquery)){ 
+				$divName=$data['divisionname'];
+				$divs=$data['divisionid'].','.$data['divisionname'];
+				$ketemu=array_search($divName,$ArrDiv);
+				if($ketemu){
+					$ya=(strtolower($divs) == strtolower($divisionid))?"selected":"";
+					echo "<option value='$divs' $ya> ".$data['divisionname']."</option>";
+				}
+			} 
+		?>
+        </select>
+        </td>
+      </tr>
+      <tr>
+        <td height="27"><strong>Department</strong></td>
+        <td>
+        <select name="deptid" id="deptid" onChange="frmTAS.submit();">
+        <option value="">*</option>
+        <?php 
+			$sqlquery="SELECT * FROM `tbtdepta` where `branchfrid`='$divisionid' and `companyid`='$companyid' ";
+			$Rquery=sql_query($sqlquery);
+			while($data=sql_fetch_array($Rquery)){ 
+				$deptName=$data['deptname'];
+				$depts=$data['deptid'].','.$data['deptname'];
+				$ono=array_search($deptName,$ArrDept);
+				if($ono){
+					$ya=(strtolower($depts) == strtolower($deptid))?"selected":"";
+					echo "<option value='$depts' $ya> ".$data['deptname']."</option>";
+				}
+			} 
+		?>
+        </select>
+        </td>
+      </tr>
+       <tr style="display:none;">
+        <td height="27"><strong>Reimburse Type</strong></td>
+        <td>
+        <select name="reimburse" id="reimburse">
+        <option value="">*</option>
+        <?php 
+			$arr_Reimbure=array(1=>"Medical","Glasses","Frame");
+			for($yy=1;$yy<=count($arr_Reimbure);$yy++){
+				$ya=($reimburse==strtolower($arr_Reimbure[$yy]))?"selected":"";
+				echo"<option value=\"strtolower($arr_Reimbure[$yy])\" $ya>$arr_Reimbure[$yy]</option>";
+			}
+		?>
+        </select>
+        </td>
+      </tr>
+     
+      <tr>
+        <td height="27"><strong>Date</strong></td>
+        <td><select name="wulan" id="wulan">
+        <?php
+        	for($k=1;$k<=12;$k++){
+				$bln=sprintf("%02d",$k);
+				$bln_name=date("F",mktime(0,0,0,$bln,1,date("Y")));
+				$ya=($wulan==$bln)?"selected":"";
+				echo"<option value=\"$bln\" $ya>$bln_name</option>";
+				
+			}
+        ?>
+        </select>
+        &nbsp;&nbsp;&nbsp;<select name="tahun" id="tahun">
+        <?php
+        	$Sak_iki=date("Y")+1;
+			for($y=2000;$y<=$Sak_iki;$y++){
+				$ya=($y==$tahun)?"selected":"";
+
+				echo"<option value=\"$y\" $ya>$y</option>";
+				
+			}
+		
+		?>
+        </select></td>
+      </tr>
+      <tr>
+        <td height="5" colspan="2"></td>
+      </tr>
+    </table>
+  </div>
+  <div style="clear:both; height:10px;"></div>
+  <div style="border:1px solid #CCC; width:850px; overflow:hidden">
+    <table width="850" border="0" cellspacing="2" cellpadding="2">
+      <tr>
+        <td height="30" class="title_in_box2">Control And Information Form</td>
+      </tr>
+      <tr>
+        <td height="5"></td>
+      </tr>
+      <tr>
+        <td class="asADS">
+        <input type="submit" name="preview" id="preview" class="button_add" value="View Report" />
+        <input type="submit" name="clear" id="clear" class="button_other" value="Clear" />
+        <input name="tag" type="hidden" id="tag" value="overtimereport">
+        </td>
+      </tr>
+      <tr>
+        <td height="5"></td>
+      </tr>
+    </table>
+  </div>
+</div>
+<?php printListEmp("frmTAS");?>
+</form>
+<div id="wait" style="position:absolute; display: none; top:0; left:0; color:#F00; text-align:center;width:100%;line-height:35px"><img src="image/wait.gif" width="64" height="64"><br /><strong>Please Wait until process finish...</strong></div>
+<br /><br /><br /><br /><br /><br /><br /><br />
+</body>
+</head>

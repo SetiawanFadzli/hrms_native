@@ -1,0 +1,1 @@
+ALTER TABLE [dbo].[tbapr_quisa] ADD [evaluator_empid] VARCHAR(100)

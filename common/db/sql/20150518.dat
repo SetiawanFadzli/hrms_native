@@ -1,0 +1,1 @@
+ALTER TABLE [dbo].[tbempmemorandum] ADD [flag] VARCHAR(30)

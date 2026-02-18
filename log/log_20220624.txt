@@ -1,0 +1,12 @@
+admin, 2022-06-24, 13:23:23, Table Skill, Add, 
+admin, 2022-06-24, 13:27:13, Table Skill, Update, 1 => 
+admin, 2022-06-24, 13:28:35, Table Skill, Update, 1 => 
+admin, 2022-06-24, 13:29:28, Table Skill, Update, 1 => 
+admin, 2022-06-24, 13:30:20, Table Skill, Delete, 3
+admin, 2022-06-24, 13:53:53, Table Skill, Delete, 4
+admin, 2022-06-24, 14:57:48, Table Skill, Add, 
+admin, 2022-06-24, 15:00:47, Table Skill, Update,  => 
+admin, 2022-06-24, 15:00:58, Table Skill, Update,  => 
+admin, 2022-06-24, 15:01:29, Table Skill, Update,  => 
+admin, 2022-06-24, 15:01:36, Table Skill, Delete, 4
+admin, 2022-06-24, 15:01:55, Table Skill, Delete, 4

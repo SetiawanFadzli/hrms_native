@@ -1,0 +1,1 @@
+ALTER TABLE [dbo].[tbtleavea] ADD [holiday] VARCHAR(100)

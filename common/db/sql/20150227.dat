@@ -1,0 +1,7 @@
+ALTER TABLE [dbo].[tbrctinterviewa] ADD [tbrctinterviewa] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctinterviewa] ADD [description] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctassfacanswa] ADD [resultvalue] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctassfacanswa] ADD [resultconclu] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctassfacanswa] ADD [resultstatus] VARCHAR(50)
+EXEC [dbo].sp_RENAME '[tbrctrequesta].[requestid]', '[requestid]', 'COLUMN'
+ALTER TABLE [dbo].[tbrctrequesta] ALTER COLUMN [requestid] VARCHAR(50)

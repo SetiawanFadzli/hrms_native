@@ -1,0 +1,1 @@
+CREATE TABLE [dbo].[tbaprevaplanninga] ([evaplid] VARCHAR(20) NULL evaplid PRIMARY KEY, [eva_id] VARCHAR(35) NULL evaplid PRIMARY KEY, [apr_id] VARCHAR(35) NULL evaplid PRIMARY KEY)

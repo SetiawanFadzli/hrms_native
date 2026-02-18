@@ -1,0 +1,2 @@
+ALTER TABLE [dbo].[tbempinfa] ADD [masakerja_allw] VARCHAR(50)
+ALTER TABLE [dbo].[tbempinfa] ADD [additional_allw] VARCHAR(50)

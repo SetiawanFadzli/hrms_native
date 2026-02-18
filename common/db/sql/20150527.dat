@@ -1,0 +1,2 @@
+CREATE TABLE [dbo].[tbapr_compinda] ([empid] VARCHAR(20) NULL , [aprid] VARCHAR(20) NULL , [evaluator] VARCHAR(25) NULL , [updated] DATE NULL , [username] VARCHAR(16) NULL )
+ALTER TABLE [dbo].[tbempinfa] ADD [statcompa] DATE

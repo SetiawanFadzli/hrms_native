@@ -1,0 +1,25 @@
+admin, 2022-05-10, 08:38:30, Table Holiday, Add, 2022-05-06
+admin, 2022-05-10, 09:00:51, Attendance Overtime Letter, Add, 10024
+admin, 2022-05-10, 09:06:21, Attendance Overtime Letter, Add, 19012
+admin, 2022-05-10, 09:18:19, Attendance Overtime Letter, Add, 10024
+admin, 2022-05-10, 09:21:24, Attendance Overtime Letter, Add, DIR018
+admin, 2022-05-10, 09:42:14, Attendance Overtime Letter, Add, 9023
+admin, 2022-05-10, 09:44:05, Attendance Overtime Letter, Add, 20003
+admin, 2022-05-10, 09:45:16, Attendance Overtime Letter, Add, 13007
+admin, 2022-05-10, 09:46:16, Table Holiday, Update, 2022-05-06 => 2022-05-06
+admin, 2022-05-10, 09:50:34, Attendance Overtime Letter, Add, 13001
+admin, 2022-05-10, 09:50:58, Attendance Overtime Letter, Add, 13001
+admin, 2022-05-10, 10:44:38, Table Holiday, Update, 2022-05-06 => 2022-05-06
+admin, 2022-05-10, 10:45:01, Table Holiday, Add, 2022-05-05
+admin, 2022-05-10, 10:47:35, Table Holiday, Delete, 2022-05-06 => Tes Holiday
+admin, 2022-05-10, 10:48:02, Table Holiday, Delete, 2022-05-05 => Tes Lagi
+admin, 2022-05-10, 10:50:45, Attendance Overtime Letter, Add, 10035
+admin, 2022-05-10, 10:52:24, Attendance Overtime Letter, Add, 20004
+admin, 2022-05-10, 11:02:00, Attendance Overtime Letter, Add, 9005
+admin, 2022-05-10, 11:11:55, Attendance Overtime Letter, Add, 11007
+admin, 2022-05-10, 13:13:53, Attendance Overtime Letter, Add, 9021
+admin, 2022-05-10, 13:16:53, Attendance Overtime Letter, Add, 20003
+admin, 2022-05-10, 13:26:10, Attendance Overtime Letter, Add, 11008
+admin, 2022-05-10, 13:29:28, Attendance Overtime Letter, Add, 13007
+admin, 2022-05-10, 13:35:19, Attendance Overtime Letter, Add, 07001
+admin, 2022-05-10, 13:51:38, Attendance Overtime Letter, Add, 20003

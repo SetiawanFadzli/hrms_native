@@ -1,0 +1,62 @@
+Azzli, 2015-04-08, 08:39:22, Log Training Request, Add, TRA20150408083848
+irma, 2015-04-08, 08:50:30, Attendance Overtime Letter, Update, 12006
+everyone, 2015-04-08, 08:57:06, Log Training Request, Update, 
+everyone, 2015-04-08, 08:59:12, Log Training Request, Update, TRA20150408083848
+everyone, 2015-04-08, 09:29:36, Log Training Request, Update, TRA20150408083848
+everyone, 2015-04-08, 09:31:20, Log Training Request, Update, TRA20150408083848
+everyone, 2015-04-08, 09:31:59, Log Training Request, Update, TRA20150408083848
+bon, 2015-04-08, 09:42:49, Attendance Leave Permit, Add, DIR013
+bon, 2015-04-08, 09:42:59, Attendance Leave Permit, Delete, 201504080942490
+bon, 2015-04-08, 09:44:24, Attendance Leave Permit, Add, 07032
+bon, 2015-04-08, 09:44:31, Attendance Leave Permit, Delete, 201504080944241
+everyone, 2015-04-08, 09:50:30, Log Training Request, Add, TRA20150408094946
+everyone, 2015-04-08, 09:54:20, Log Training Request, Update, TRA20150408094946
+everyone, 2015-04-08, 10:10:04, Attendance Overtime Letter, Update, 20150406151538
+everyone, 2015-04-08, 10:10:10, Attendance Overtime Letter, Update, 20150406151538
+everyone, 2015-04-08, 10:12:01, Attendance Overtime Letter, Update, 20150406151538
+everyone, 2015-04-08, 10:14:31, Attendance Overtime Letter, Update, 20150406151538
+everyone, 2015-04-08, 10:15:33, Attendance Overtime Letter, Update, 20150406151538
+everyone, 2015-04-08, 10:16:22, Attendance Overtime Letter, Update, 20150406151538
+everyone, 2015-04-08, 10:22:56, Attendance Leave Permit, Add, 12006
+everyone, 2015-04-08, 10:29:46, Attendance Leave Permit, Update, 201504081022563
+Azzli, 2015-04-08, 10:36:38, Attendance Leave Permit, Add, 11008
+everyone, 2015-04-08, 10:38:41, Attendance Leave Permit, Add, 12006
+everyone, 2015-04-08, 10:39:07, Attendance Leave Permit, Delete, 201504081038414
+everyone, 2015-04-08, 10:39:07, Attendance Leave Permit, Delete, 201504081036384
+everyone, 2015-04-08, 10:39:53, Attendance Leave Permit, Add, 12006
+everyone, 2015-04-08, 10:39:57, Attendance Leave Permit, Delete, 201504081039534
+everyone, 2015-04-08, 10:41:33, Attendance Leave Permit, Add, 12006
+everyone, 2015-04-08, 10:41:41, Attendance Leave Permit, Delete, 201504081041334
+everyone, 2015-04-08, 10:42:31, Attendance Leave Permit, Add, 12006
+everyone, 2015-04-08, 10:47:38, Attendance Leave Permit, Delete, 201504081042314
+bon, 2015-04-08, 10:48:38, Table Leave, Update, CS => CS
+bon, 2015-04-08, 10:49:04, Table Leave, Update, CH => CH
+everyone, 2015-04-08, 11:01:31, Log Training Request, Update, TRA20150408094946
+everyone, 2015-04-08, 11:05:22, Log Training Request, Update, TRA20150408094946
+everyone, 2015-04-08, 11:16:12, Log Training Request, Update, 
+everyone, 2015-04-08, 11:16:54, Log Training Request, Update, 
+everyone, 2015-04-08, 11:18:09, Log Training Request, Update, TRA20150401134819
+everyone, 2015-04-08, 11:19:18, Log Training Request, Update, TRA20150401134819
+everyone, 2015-04-08, 11:24:54, Log Training Request, Add, TRA20150408112345
+everyone, 2015-04-08, 11:34:14, Log Training Request, Add, TRA20150408113317
+bon, 2015-04-08, 11:36:32, Attendance Overtime Letter, Update, 950020
+everyone, 2015-04-08, 11:37:51, Attendance Overtime Letter, Update, 201504071601237
+everyone, 2015-04-08, 11:47:28, Log Training Request, Update, TRA20150408113317
+everyone, 2015-04-08, 13:06:23, Attendance Leave Permit, Update, 201504081022563
+everyone, 2015-04-08, 13:07:00, Attendance Leave Permit, Update, 201504081022563
+everyone, 2015-04-08, 13:08:38, Attendance Leave Permit, Update, 201504081022563
+everyone, 2015-04-08, 13:18:10, Attendance Leave Permit, Update, 201504081022563
+everyone, 2015-04-08, 13:18:37, Attendance Leave Permit, Update, 201504081022563
+everyone, 2015-04-08, 13:19:52, Attendance Leave Permit, Update, 201504081022563
+everyone, 2015-04-08, 13:22:07, Attendance Leave Permit, Update, 201504081022563
+everyone, 2015-04-08, 13:23:12, Attendance Leave Permit, Update, 201504081022563
+everyone, 2015-04-08, 13:23:57, Attendance Leave Permit, Update, 201504081022563
+everyone, 2015-04-08, 13:25:06, Attendance Leave Permit, Update, 201504081022563
+everyone, 2015-04-08, 13:25:44, Attendance Leave Permit, Update, 201504081022563
+everyone, 2015-04-08, 13:26:18, Attendance Leave Permit, Update, 201504081022563
+everyone, 2015-04-08, 13:33:13, Attendance Leave Permit, Add, 12006
+Azzli, 2015-04-08, 14:19:09, Log Training Attendee, Add, TRA20150408094946 | 11008
+everyone, 2015-04-08, 14:41:51, Log Training Request, Add, TRA20150408144037
+everyone, 2015-04-08, 14:54:06, Log Training Request, Update, TRA20150408144037
+everyone, 2015-04-08, 15:01:17, Log Training Request, Update, TRA20150408144037
+Azzli, 2015-04-08, 15:02:47, Log Training Attendance, Add, 

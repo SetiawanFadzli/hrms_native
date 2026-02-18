@@ -1,0 +1,348 @@
+<?php
+	include "function_file/function_paging.php";
+	include "function_file/function_getsys.php";
+	getSystem();
+
+	//buat dapetin company
+	$companyids=getMyCookies("companyselect_".getMyCookies('keico_username'));//load companys
+	//============================	
+	$myurls=explode("/", $_SERVER["PHP_SELF"]);
+	$uris=explode("?", $myurls[count($myurls) - 1]);
+	$uri=$uris[0];
+
+	if(strtolower($_GET["action"]) == "findemp"){
+		$findid=$_POST["findid"];
+		$load="onLoad='showFind();'";		
+	}else if(strtolower($_GET["action"]) == "selected"){
+		$empid=$_GET["empid"];
+		setAction();
+	}
+	
+	if($_POST["view"]){
+		$empid=str_replace("*","",$_POST["empid"]);
+		$name=$_POST["name"];
+		$category=$_POST["category"];
+		$ownership=$_POST["ownership"];
+		$location=$_POST["location"];
+		$condition=$_POST["condition"];
+		$toolname=$_POST["toolname"];
+		
+		setMyCookies("empid", $empid);
+		setMyCookies("name", $name);
+		setMyCookies("category", $category);
+		setMyCookies("ownership", $ownership);
+		setMyCookies("location", $location);
+		setMyCookies("condition", $condition);
+		setMyCookies("toolname", $toolname);
+		
+		//$WHERE=" `tbequipsubmita`.`returndate` = '0000-00-00'";
+		
+		if(!empty($empid)){
+			if(!empty($WHERE)){
+				$WHERE=" and `tbequipsubmita`.`empid` = '$empid'";
+			}else{
+				$WHERE=" `empid` = '$empid'";
+			}
+		}
+
+		if(!empty($companyids)){
+			if(!empty($WHERE)){
+				$WHERE.=" and `tbempinfa`.`companyid` = '$companyids'";
+			}else{
+				$WHERE.=" `tbempinfa`.`companyid` = '$companyids'";
+			}
+		}
+
+		if(!empty($category)){
+			if(!empty($WHERE)){
+				$WHERE.=" and `tbequipsubmita`.`category` = '$category'";
+			}else{
+				$WHERE.=" `category` = '$category'";
+			}
+		}
+
+		if(!empty($ownership)){
+			if(!empty($WHERE)){
+				$WHERE.=" and `tbequipsubmita`.`ownership` = '$ownership'";
+			}else{
+				$WHERE.=" `ownership` = '$ownership'";
+			}
+		}
+		
+		if(!empty($location)){
+			if(!empty($WHERE)){
+				$WHERE.=" and `location` = '$location'";
+			}else{
+				$WHERE.=" `location` = '$location'";
+			}
+		}
+		
+		if(!empty($condition)){
+			if(!empty($WHERE)){
+				$WHERE.=" and `condition` = '$condition'";
+			}else{
+				$WHERE.=" `condition` = '$condition'";
+			}
+		}
+		
+		if(!empty($toolname)){
+			if(!empty($WHERE)){
+				$WHERE.=" and `toolname` = '$toolname'";
+			}else{
+				$WHERE.=" `toolname` = '$toolname'";
+			}
+		}
+		
+		//getMyCookies("queryemp", $WHERE);
+		setMyCookies("queryemp", $WHERE);
+		header("location:".$uri."?menu=rptequipsubmta.php");
+		exit;
+	}else{
+		$category=getCookies("category");
+		$ownership=getCookies("ownership");
+		$location=getCookies("location");
+		$condition=getCookies("condition");
+		$toolname=getCookies("toolname");
+	}
+	
+	clearMyCookies("queryemp");
+
+
+	function setAction(){
+		global $requestid;global $empid;global $name;global $company;global $division;global $dept;
+		global $title;global $position; global $countemp;
+		
+		$query="select `empid` from `tbempinfa`";		
+		$mysql=sql_query($query);
+		$countemp=sql_num_rows($mysql);
+
+		$query="select * from `tbempinfa` where `empid`='$empid'";		
+		$mysql=sql_query($query);
+		$row=sql_fetch_array($mysql);
+		$name=$row['firstname'];
+		$name.=(!empty($row['midname']))?" ".$row['midname']:"";
+		$name.=(!empty($row['lastname']))?" ".$row['lastname']:"";
+		$company=$row['companyid'];
+		$position=$row['positionid'];
+		$division=$row['divisionid'];
+		$dept=$row['deptid'];
+		$title=$row['titleid'];
+	}
+	$ArrComp=Cek_Access_Comp($keico_username);
+	if(empty($empid)){$empid="*";$name="*";} 
+	if (!empty($companyids)){$companyid=$companyids;}
+	
+	if(strtolower(getMyCookies("keico_username"))=="everyone"){
+		$empid=getMyCookies("keico_empid");
+		$s="select * from `tbempinfa` WHERE `empid`='$empid'";
+		$q=sql_query($s);
+		$d=sql_fetch_array($q);
+		$firstname=$d['firstname'];
+		$midname=$d['midname'];
+		$lastname=$d['lastname'];
+		
+		$name=$firstname . " " . $midname ." ". $lastname;
+		
+	}
+?>
+<html>
+<head>
+<title>Employee -> Training Report</title>
+<?php echo $grabber;?>
+<script language="javascript">
+	function showWait(){
+		var wait=document.getElementById("wait").style;
+		var content=document.getElementById("content").style;
+		var container=document.getElementById("container").style;
+		wait.display="block";
+		wait.top="75px";
+		content.display="none";
+		container.display="none";
+	}
+	
+	function showDefault(){
+		document.getElementById("container").style.display="block";	
+		document.getElementById("srcEMP").style.display="block";	
+		var likeslide=$(function (){$("#container").show("drop", { direction: "down" }, 1000);});
+		var likeslide=$(function (){$("#srcEMP").hide("drop", { direction: "down" }, 1000);});
+	}
+	
+	function showFind(){
+		document.getElementById("container").style.display="none";	
+		document.getElementById("srcEMP").style.display="block";	
+		var likeslide=$(function (){$("#container").hide("drop", { direction: "down" }, 1000);});
+		var likeslide=$(function (){$("#srcEMP").show("drop", { direction: "down" }, 1000);});
+	}
+</script>
+</head>
+
+<body id="content" <?php echo $load;?>>
+<p class="title_top_content">Submited Equipment Report</p>
+<form method="POST" action="<?php echo $uri;?>?menu=rptequipsubmtflra.php" runat="server" name="frmEMP">
+<div id='container'>
+  <div style="border:1px solid #CCC; width:850px; overflow:auto">
+    <table width="850" border="0" cellspacing="2" cellpadding="2">
+      <tr>
+        <td height="30" colspan="2" class="title_in_box1">Sorting Method</td>
+      </tr>
+<td height="27" valign="middle"><strong>Company</strong></td>
+        <td>
+		<?php
+			if(strtolower(getMyCookies("keico_username"))=="everyone"){
+		?>
+				<input type="text" name="companyid" id="companyid" readonly="readonly" value="<?php echo $companyids;?>" size="34"/>
+		<?php
+			}else{
+		?>
+				<select name="companyid" id="companyid" onChange="frmEMP.submit();">
+				  <?php 
+					echo $companyids;
+					$comp= explode(",",$companyids);
+					$i=0;
+					
+					if (!empty($companyids)){
+						$sqlquery="SELECT * FROM `tbtcompanya` where companyid='$comp[$i]'";
+					}else{
+						$sqlquery="SELECT * FROM `tbtcompanya`";
+						?><option value="" >*</option><?php
+					}
+					
+					$Rquery=sql_query($sqlquery);
+					while($data=sql_fetch_array($Rquery)){ 
+						$compName=$data['companyname'];
+						$companys=$data['companyid'].','.$data['companyname'];
+						$find=array_search($compName,$ArrComp);
+						if($find){
+							$ya=(strtolower($companys) == strtolower($companyid))?"selected":"";
+							echo "<option value='$companys' $ya> $companys</option>";
+						}
+					}
+				?>
+				</select>
+		<?php
+			}
+		?>
+        </td>
+      <tr>
+        <td height="27" valign="middle"><strong>Employee ID</strong></td>
+        <td>
+			<input name="empid"  type="text" id="empid" value="<?php echo $empid; ?>" size="22" readonly="readonly">
+			<?php
+				if(strtolower(getMyCookies("keico_username"))<>"everyone"){
+			?>
+				<input type="button" name="searchemp" id="search" value="search" onClick="showFind()" />
+			<?php
+				}
+			?>
+			</td>
+      </tr>
+      <tr>
+        <td height="27" valign="middle"><strong>Name</strong></td>
+        <td><input name="name"  type="text" id="name" value="<?php echo $name; ?>" size="34" readonly="readonly" style="background:#FFF"/></td>
+      </tr>
+      <tr>
+        <td width="123" height="27" valign="middle"><strong>Category</strong></td>
+        <td width="713">
+          <select name="category" id="category">
+            <option value="">*</option>
+        <?php 
+			$sqlquery="SELECT DISTINCT `category` FROM `tbequipment`";
+			$Rquery=sql_query($sqlquery);
+			while($data=sql_fetch_array($Rquery)){ 
+				echo "<option value='".$data['category']."' > ".$data['category']."</option>";
+			} 
+		?>
+            </select>
+          </td>
+      </tr>
+      <tr>
+        <td height="27"><strong>Owership</strong></td>
+        <td>
+        <select name="ownership" id="ownership">
+        <option value="">*</option>
+        <?php 
+			$sqlquery="SELECT DISTINCT `ownership` FROM `tbequipment`";
+			$Rquery=sql_query($sqlquery);
+			while($data=sql_fetch_array($Rquery)){ 
+				echo "<option value='".$data['ownership']."' > ".$data['ownership']."</option>";
+			} 
+		?>
+        </select>
+        </td>
+      </tr>
+      <tr>
+        <td height="27"><strong>Location</strong></td>
+        <td>
+        <select name="location" id="location">
+        <option value="">*</option>
+        <?php 
+			$sqlquery="SELECT DISTINCT `location` FROM `tbequipment`";
+			$Rquery=sql_query($sqlquery);
+			while($data=sql_fetch_array($Rquery)){ 
+				echo "<option value='".$data['location']."' > ".$data['location']."</option>";
+			} 
+		?>
+        </select>
+        </td>
+      </tr>
+      <tr>
+        <td height="27"><strong>Condition</strong></td>
+        <td>
+        <select name="condition" id="condition">
+        <option value="">*</option>
+        <?php 
+			$sqlquery="SELECT DISTINCT `condition` FROM `tbequipment`";
+			$Rquery=sql_query($sqlquery);
+			while($data=sql_fetch_array($Rquery)){ 
+				echo "<option value='".$data['condition']."' > ".$data['condition']."</option>";
+			} 
+		?>
+        </select>
+        </td>
+      </tr>
+      <tr>
+        <td height="27"><strong>Tool Name</strong></td>
+        <td>
+        <select class="textbox" name="toolname" id="toolname">
+        <option value="">*</option>
+        <?php 
+			$sqlquery="SELECT DISTINCT `toolname` FROM `tbequipment`";
+			$Rquery=sql_query($sqlquery);
+			while($data=sql_fetch_array($Rquery)){ 
+				echo "<option value='".$data['toolname']."' > ".$data['toolname']."</option>";
+			} 
+		?>
+        </select>
+        </td>
+      </tr>
+      <tr>
+        <td height="5" colspan="2"></td>
+      </tr>
+    </table>
+  </div>
+  <div style="clear:both; height:10px;"></div>
+  <div style="border:1px solid #CCC; width:850px; overflow:hidden">
+    <table width="850" border="0" cellspacing="2" cellpadding="2">
+      <tr>
+        <td height="30" class="title_in_box2"></td>
+      </tr>
+      <tr>
+        <td height="5"></td>
+      </tr>
+      <tr>
+        <td class="asADS">
+        <input type="submit" name="view" id="view" class="button_add" value="View Report" onClick="showWait();" />
+        <input type="button" name="clear" id="clear" class="button_other" value="Clear" onClick="frmEMP.action='<?php echo $uri; ?>?menu=rptequipsubmtflra.php';frmEMP.submit();">
+        </td>
+      </tr>
+      <tr>
+        <td height="5"></td>
+      </tr>
+    </table>
+  </div>
+</div>
+<?php printListEmp("frmEMP");?>
+</form>
+<div id="wait" style="position:absolute; display: none; top:0; left:0; color:#F00; text-align:center;width:100%;line-height:35px"><img src="image/wait.gif" width="64" height="64"><br /><strong>Please Wait until process finish...</strong></div>
+</body>
+</html>

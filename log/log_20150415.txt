@@ -1,0 +1,15 @@
+Azzli, 2015-04-15, 07:56:24, Appraisal Editor, Delete, 201504141641006094
+bon, 2015-04-15, 09:25:16, Attendance Overtime Letter, Add, 12006
+bon, 2015-04-15, 09:43:19, Attendance Overtime Letter, Update, 201504150925164
+irma, 2015-04-15, 11:31:01, Table Position, Update, DIR => DIR
+bon, 2015-04-15, 13:48:03, Table Cutt OFF, Delete, EMI,PT. Energy Management Indonesia
+bon, 2015-04-15, 13:50:01, Table Cutt OFF, Delete, EMI,PT. Energy Management Indonesia
+bon, 2015-04-15, 13:50:01, Table Cutt OFF, Delete, EMI,PT. Energy Management Indonesia
+irma, 2015-04-15, 14:35:39, Master Employee, Update, 12006
+Azzli, 2015-04-15, 15:51:17, Table Skill, Add, 
+irma, 2015-04-15, 16:25:20, Attendance Leave Permit, Add, 12006
+Azzli, 2015-04-15, 16:49:00, Appraisal Questionnaire Editor, Delete, 
+Azzli, 2015-04-15, 16:49:06, Appraisal Questionnaire Editor, Delete, 
+Azzli, 2015-04-15, 16:49:11, Appraisal Questionnaire Editor, Delete, 
+Azzli, 2015-04-15, 16:51:21, Appraisal Questionnaire Editor, Delete, 
+Azzli, 2015-04-15, 16:51:47, Appraisal Questionnaire Editor, Delete, 7

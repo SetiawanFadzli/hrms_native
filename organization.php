@@ -1,0 +1,21 @@
+<?php
+	ob_start();
+	session_start();
+	
+	include "common/function/function.php";
+	
+	$menu=$_GET["menu"];
+	
+	$params=explode("?", $menu);
+	
+	$uri="app/organization/" . $params[0];	
+			
+	// Ambil nilai parameter menu dari URL
+	$menu=strtolower(MenuSelected());
+	
+	// Set script dan style kedalam parameter 
+	$grabber=setScript();
+	
+	include($uri);
+	
+	ob_end_flush();

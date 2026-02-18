@@ -1,0 +1,1 @@
+ALTER TABLE [dbo].[tbtsys_accessa] ADD [user_type] CHAR(20)

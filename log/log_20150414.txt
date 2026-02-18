@@ -1,0 +1,43 @@
+everyone, 2015-04-14, 08:16:41, Log Training Request, Add, TRA20150414081509
+everyone, 2015-04-14, 08:34:43, Log Training Request, Add, TRA20150414083414
+everyone, 2015-04-14, 08:35:00, Log Training Request, Update, TRA20150414083414
+everyone, 2015-04-14, 08:35:09, Log Training Request, Update, TRA20150414083414
+everyone, 2015-04-14, 08:35:13, Log Training Request, Delete, TRA20150414083414
+everyone, 2015-04-14, 08:35:46, Log Training Request, Add, TRA20150414083514
+everyone, 2015-04-14, 08:37:14, Log Training Request, Update, TRA20150414083514
+everyone, 2015-04-14, 08:38:10, Log Training Request, Update, TRA20150414083514
+everyone, 2015-04-14, 08:39:03, Log Training Request, Update, TRA20150414083514
+everyone, 2015-04-14, 08:40:37, Log Training Request, Update, TRA20150414083514
+everyone, 2015-04-14, 08:40:48, Log Training Request, Update, TRA20150414083514
+Admin, 2015-04-14, 08:56:03, Log Training Request, Update, TRA20150414083514
+Admin, 2015-04-14, 08:58:22, Log Training Attendance, Add, 
+everyone, 2015-04-14, 09:41:16, Master Employee, Update, 05019
+everyone, 2015-04-14, 09:41:47, Master Employee, Update, 05019
+everyone, 2015-04-14, 09:49:08, Attendance Leave Permit, Add, 12006
+toto, 2015-04-14, 09:51:28, Master Employee, Update, 05019
+toto, 2015-04-14, 09:52:16, Master Employee, Update, 05019
+toto, 2015-04-14, 09:52:28, Master Employee, Update, 05019
+toto, 2015-04-14, 09:53:11, Master Employee, Update, 05019
+irma, 2015-04-14, 09:55:25, Master Employee, Update, 05019
+everyone, 2015-04-14, 09:58:08, Log Training Attendee, Add, TRA20150414083514 | 07001
+everyone, 2015-04-14, 10:08:42, Master Employee, Update, 05019
+everyone, 2015-04-14, 10:09:08, Master Employee, Update, 05019
+everyone, 2015-04-14, 10:13:42, Log Training Request, Add, TRA20150414100030
+everyone, 2015-04-14, 10:17:02, Log Training Request, Add, TRA20150414101607
+everyone, 2015-04-14, 10:22:32, Log Training Request, Update, TRA20150414101607
+Admin, 2015-04-14, 10:22:46, Log Training Request, Update, TRA20150414101607
+Admin, 2015-04-14, 10:25:42, Log Training Attendance, Add, 
+everyone, 2015-04-14, 10:28:08, Log Training Request, Add, TRA20150414102645
+everyone, 2015-04-14, 10:38:45, Log Training Request, Update, TRA20150414102645
+Admin, 2015-04-14, 10:41:30, Log Training Request, Update, TRA20150414102645
+everyone, 2015-04-14, 10:48:54, Log Training Request, Add, TRA20150414104821
+everyone, 2015-04-14, 10:56:58, Log Training Request, Update, TRA20150414104821
+admin, 2015-04-14, 10:57:25, Log Training Request, Update, TRA20150414104821
+everyone, 2015-04-14, 14:38:34, Attendance Leave Permit, Update, 201504140949089
+everyone, 2015-04-14, 14:39:52, Attendance Leave Permit, Update, 201504140949089
+everyone, 2015-04-14, 14:40:53, Attendance Leave Permit, Update, 201504140949089
+everyone, 2015-04-14, 14:42:05, Attendance Leave Permit, Update, 201504140949089
+Azzli, 2015-04-14, 15:55:56, Table Skill, Add, 
+Azzli, 2015-04-14, 15:56:08, Table Skill, Add, 
+Azzli, 2015-04-14, 15:56:17, Table Skill, Add, 
+Azzli, 2015-04-14, 15:56:28, Table Skill, Add, 

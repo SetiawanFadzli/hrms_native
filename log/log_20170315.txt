@@ -1,0 +1,5 @@
+admin, 2017-03-15, 08:34:39, Table Currency, Add, --
+admin, 2017-03-15, 08:35:56, Table Currency, Add, --
+admin, 2017-03-15, 08:39:57, Table Currency, Add, --
+admin, 2017-03-15, 08:40:25, Table Currency, Add, --
+admin, 2017-03-15, 09:32:06, Table Currency, Add, --

@@ -1,0 +1,19 @@
+admin, 2017-04-03, 08:52:46, Attendance Early Out Permit, Update, 201703290758319
+admin, 2017-04-03, 09:34:22, Attendance Early Out Permit, Add, 12006
+admin, 2017-04-03, 09:42:54, Attendance Early Out Permit, Add, 12006
+admin, 2017-04-03, 09:46:11, Attendance Early Out Permit, Add, 10024
+admin, 2017-04-03, 09:47:28, Attendance Early Out Permit, Add, 12006
+admin, 2017-04-03, 09:47:58, Attendance Early Out Permit, Add, 9004
+admin, 2017-04-03, 09:49:07, Attendance Early Out Permit, Add, 9014
+admin, 2017-04-03, 09:50:27, Attendance Early Out Permit, Add, 11008
+admin, 2017-04-03, 09:51:13, Attendance Early Out Permit, Add, 16009
+admin, 2017-04-03, 09:51:40, Attendance Early Out Permit, Add, 16009
+admin, 2017-04-03, 09:52:23, Attendance Early Out Permit, Add, 16009
+admin, 2017-04-03, 09:53:25, Attendance Early Out Permit, Add, 15011
+admin, 2017-04-03, 10:02:08, Attendance Early Out Permit, Add, DIR014
+admin, 2017-04-03, 10:07:04, Attendance Late Permit, Update, 201703310926477
+admin, 2017-04-03, 10:14:46, Attendance Late Permit, Add, 11008
+admin, 2017-04-03, 10:43:59, Attendance Overtime Letter, Update, 201703301656057
+admin, 2017-04-03, 10:44:39, Attendance Overtime Letter, Update, 201703271712309
+admin, 2017-04-03, 10:49:40, Attendance Overtime Letter, Add, 16007
+admin, 2017-04-03, 11:03:47, Attendance ReEntry Permit, Add, 11008

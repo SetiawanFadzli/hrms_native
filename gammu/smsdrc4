@@ -1,0 +1,26 @@
+[gammu]
+# isikan no port di bawah ini
+port = :
+# isikan jenis connection di bawah ini
+connection = 
+
+[smsd]
+service = mysql
+logfile = smsdlog
+debuglevel = 0
+phoneid = 
+commtimeout = 30
+sendtimeout = 30
+PIN = 1234
+
+# -----------------------------
+# Konfigurasi koneksi ke MySQL
+# -----------------------------
+pc = localhost
+
+# isikan user untuk akses ke MySQL
+user = root
+# isikan password user untuk akses ke MySQL
+password = 123
+# isikan nama database untuk Gammu
+database = hr_smsd

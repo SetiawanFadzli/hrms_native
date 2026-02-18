@@ -1,0 +1,426 @@
+<?php
+	include "function_file/function_getsys.php";
+	
+	getSystem();
+	
+	$type="eval";
+	$valuemenu="tbtraevalattendeea.php";
+	$fndmenu=intval(@array_search($valuemenu,$arrmenu));
+	$hal="Log Training Attendee";
+	
+	$myurls=explode("/", $_SERVER["PHP_SELF"]);
+	$uris=explode("?", $myurls[count($myurls) - 1]);
+	$uri=$uris[0];
+	
+	$username=getMyCookies("keico_username");
+	//$empid=getMyCookies("keico_empid");
+	$now=date('Y-m-d H:i:s');
+	$name="";
+	
+	$query="select * from `tbempinfa` where `empid`='$empid'";
+	$mysql=sql_query($query);
+	$r=sql_fetch_array($mysql);
+	
+	$name=$r['firstname'];
+	$name.=(empty($r['midname']))?"":" ".$r['midname'];
+	$name.=(empty($r['lastname']))?"":" ".$r['lastname'];
+	
+	if(strtolower($_GET["action"]) == "findemp"){
+		$findid=$_POST["tfind"];
+		$load="onLoad='showFind();'";
+	}else if(strtolower($_GET["action"]) == "selected"){
+		$empid=$_GET["empid"];	
+		$page=1;
+	}
+		
+	if($arrmenuread[$fndmenu]!="c"){
+		echo "
+			<div style='font-family:tahoma; font-size:12px; font-weight:bold; margin:20px 0 0 20px; color:#F00; line-height:20px;'>
+			You don't have access this page..<br />Please contact your administrator, if you want to access this page..
+			</div>";
+		exit();
+	}
+	
+	if($_POST["delete"]){
+		$empid=$_POST["empid"];
+		$norequest=$_POST["norequest"];
+		
+		if ($fndmenu>0){
+			if($arrmenudel[$fndmenu]=="c"){$authorized=1;}else{$authorized=0;}
+		}else{
+			$authorized=0;
+		}
+		
+		if ($authorized==1){
+			$query="delete from `tbtraconna` where `attendee`='$empid' and `trainingid`='$norequest'";	
+			$hasil=sql_query($query);
+			
+			if ($hasil){ 
+				Log_User("Delete", $hal, $norequest." | ".$empid);
+				$msg="Delete process success..";
+			}else{
+				$msg="Delete process fail..";
+			}
+		}else{
+			$msg="You don't have access to delete data..";
+		}
+	}else if($_POST["save"]){
+		$empid=$_POST["empid"];
+		$name=$_POST["name"];
+		$norequest=$_POST["norequest"];
+		$topic=$_POST["topic"];
+		$postn=$_POST["postn"];
+		$conclusion=$_POST['conclusion'];
+		
+		for($i=0; $i<$postn; $i++){
+			if($i!=0){ 
+				$list.="^"; 
+				$list2.=","; 
+				$list3.="^";
+			}
+			
+			$list.=$_POST["p1".$i];
+			$list2.=(empty($_POST["p2".$i]))?1:$_POST["p2".$i];
+			$list3.=$_POST["p3".$i];
+		}
+		
+		$query="select * from `tbtraconna` where `attendee`='$empid' and `trainingid`='$norequest'";
+		$mysql=sql_query($query);
+		$r=sql_fetch_array($mysql);
+		
+		if($r){
+			if ($fndmenu>0){
+				if($arrmenuupd[$fndmenu]=="c"){$authorized=1;}else{$authorized=0;}
+			}else{
+				$authorized=0;
+			}
+			
+			if ($authorized==1){
+				$query="update `tbtraconna` set `conclusion`='$conclusion', `updated`='$now', `username`='$keico_username' where `attendee`='$empid' and `trainingid`='$norequest'";
+				$aktif=1;
+			}else{
+				$msg="You don't have access to write data..";
+			}
+		}else{
+			if ($fndmenu>0){
+				if($arrmenuwrt[$fndmenu]=="c"){$authorized=1;}else{$authorized=0;}
+			}else{
+				$authorized=0;
+			}
+				
+			if ($authorized==1){
+				$query="insert into `tbtraconna` (`noletter`, `attendee`, `trainingid`, `conclusion`, `updated`, `username`) values (NULL, '$empid', '$norequest', '$conclusion', '$now', ";
+				$query.="'$keico_username')";
+				$aktif=0;
+			}else{
+				$msg="You don't have access to write data..";
+			}
+		}
+		
+		$hasil=sql_query($query);
+		
+		if ($hasil)  { 
+			if(empty($msg)){
+				if($aktif==0){
+					Log_User("Add", $hal, $norequest." | ".$empid);
+				}else{
+					Log_User("Update", $hal, $norequest." | ".$empid);
+				}
+				$msg="Save process success..";
+			}
+		}else{
+			if(empty($msg)){
+				$msg="Save process fail..";
+			}
+		}	
+		
+		$p1=@explode("^", $list);
+		$p2=@explode(",", $list2);
+		$p3=@explode("^", $list3);
+	}else if($_POST["clear"]){
+		clear();
+	}else if(strtolower($_GET["action"]) == "selected"){
+		
+		$empid=$_GET["empid"];
+		$query="select * from `tbempinfa` where `empid`='$empid'";
+		$mysql=sql_query($query);
+		$r=sql_fetch_array($mysql);
+		
+		$name=$r['firstname'] ." " .$r['midname'] ." ".$r['lastname'];
+		// $name.=(empty($r['midname']))?" ".$r['midname']:"";
+		// $name.=(empty($r['lastname']))?" ".$r['lastname']:"";
+		
+	}else if(strtolower($_GET["action"]) == "selectrequest"){
+		$empid=$_POST["empid"];
+		$name=$_POST["name"];
+		$norequest=$_POST["norequest"];
+		$postn=$_POST["postn"];
+		
+		$query="select * from `tbtrarequesta` where `norequest`='$norequest'";
+		$mysql=sql_query($query);
+		$r=sql_fetch_array($mysql);
+		
+		$topic=$r['topic'];
+		
+		$query="select * from `tbtraconna` where `attendee` = '$empid' and `trainingid`='$norequest'";
+		$mysql=sql_query($query);
+		$r=sql_fetch_array($mysql);
+		
+		$p1=@explode("^", $r['descr']);
+		$p2=@explode(",", $r['eval_level']);
+		$p3=@explode("^", $r['comments']);
+	}else{
+		$empid=getMyCookies("keico_empid");
+		$query="select * from `tbempinfa` where `empid`='$empid'";
+		$mysql=sql_query($query);
+		$r=sql_fetch_array($mysql);
+		$name=$r['firstname'] ." " .$r['midname'] ." ".$r['lastname'];
+	}
+	
+	function clear(){
+		global $norequest;
+		global $name;
+		global $empid;
+		global $topic;
+		global $p1;
+		global $p2;
+		global $p3;
+		
+		$norequest="";
+		$name="";
+		$empid="";
+		$topic="";
+		$p1=array();
+		$p2=array();
+		$p3=array();
+	}
+?>
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<title>Training -> Training Conclusion</title>
+		<?php echo $grabber; ?>
+		<script language="javascript">
+			function changeValue(varID, varID2){
+				var valueID=document.getElementById(varID2).value;	
+				document.getElementById(varID).value=valueID;
+			}	
+	
+			function changeValue2(varID, varID2, charLoop, myChar, arrOBJ){
+				var valueID=document.getElementById(varID2).value;	
+				var charValue="";
+		
+				for (i=0;i<charLoop;i++){
+					if(i==myChar){
+						charValue+=valueID;
+					}else{
+						charValue+=document.getElementById(arrOBJ + i).value;
+					}
+				}
+				document.getElementById(varID).value=charValue;
+			}
+	
+			function tanyadel(){
+				var empid=document.getElementById("empid").value.replace(" ","");
+				var norequest=document.getElementById("norequest").value.replace(" ","");
+				
+				if (empid!="" || norequest!=""){
+					if(confirm("Do yo want delete this data ?")){
+						return true;
+					}else{
+						return false;
+					}
+				}else{
+					return false;
+				}
+			}
+	
+			function tanyasave(){
+				var empid=document.getElementById("empid").value.replace(" ","");
+				var norequest=document.getElementById("norequest").value.replace(" ","");
+  		
+				if(confirm("Do yo want to save this data ?")){
+					if (empid!="" && norequest!=""){
+						return true;
+					}else{
+						alert('Required is empty..');
+						return false;
+					}
+				}else{			
+					return false;
+				}
+			}
+	
+			function showWait(){
+				var wait=document.getElementById("wait").style;
+				var content=document.getElementById("content").style;
+				var container=document.getElementById("container").style;
+				
+				wait.visibility="block";
+				wait.top="75px";
+				content.display="none";
+				container.display="none";
+			}
+	
+			function showDefault(){
+				document.getElementById("container").style.display="block";	
+				document.getElementById("srcEMP").style.display="none";	
+				var likeslide=$(function (){$("#container").show("drop", { direction: "down" }, 1000);});
+				var likeslide=$(function (){$("#srcEMP").hide("drop", { direction: "down" }, 1000);});
+			}
+	
+			function showFind(){
+				document.getElementById("container").style.display="none";	
+				document.getElementById("srcEMP").style.display="block";	
+				var likeslide=$(function (){$("#container").hide("drop", { direction: "down" }, 1000);});
+				var likeslide=$(function (){$("#srcEMP").show("drop", { direction: "down" }, 1000);});
+			}
+		</script>
+	</head>
+	<!--FORM====================================================================================================================================================-->
+	<body <?php echo $load;?>>
+		<p class="title_top_content">Training Conclusion</p>
+			<form action="<?php echo $uri; ?>?menu=tbtraevalattendeea.php" method="post" name="frmTRA">
+				<div id="container">
+					<div style="border:1px solid #CCC; width:850px; overflow:auto">
+						<table width="850" border="0" cellspacing="2" cellpadding="2">
+							<tr>
+								<td height="30" class="title_in_box1">Sorting Method</td>
+							</tr>
+							<tr>
+								<td height="5" colspan="4"></td>
+							</tr>
+							<tr>
+								<td height="27" valign="top" style="padding:0">
+									<table width="100%" border="0" cellspacing="2" cellpadding="2">
+										<tr>
+											<td width="130">
+												<strong>Attendee :</strong>
+											</td>
+											<td width="250">&nbsp;</td>
+											<td width="130">
+												<strong>Training :</strong>
+											</td>
+											<td>&nbsp;</td>
+										</tr>
+										<tr>
+											<td>
+												<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Employee ID</strong>
+											</td>
+											<td>
+												<input name="empid" type="text" id="empid" size="18" readonly value="<?php echo $empid;?>">
+												<?php
+													if(strtolower($username)<>"everyone"){
+												?>
+														<input type="button" name="searchemp" id="search" value="search" onClick="showFind()">
+														<span style="position:absolute;color:#F00000">&nbsp;&nbsp;&nbsp;*</span>
+												<?php
+													}
+												?>
+											</td>
+											<td>
+												<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Request Number</strong>
+											</td>
+											<td>
+												<select name="norequest" id="norequest" onChange="frmTRA.action='<?php echo $uri; ?>?menu=tbtraevalattendeea.php&action=selectrequest'; frmTRA.submit()">
+													<?php 		
+														$query="select * from `tbtrarequesta` where `attendee` like '%$empid%' AND (`approved`<>'0' and `approved`<>'') AND (`approved2`<>'0' and `approved2`<>'')";
+														$mysql=sql_query($query);
+										
+														if (sql_num_rows($mysql) == 0 || empty($empid)){
+															echo "<option value='' selected> -- Request Empty -- </option>";				
+														}else{
+															echo "<option value=''></option>";
+															
+															while($r=sql_fetch_array($mysql)){
+																$ya=(strtolower($r['norequest']) == strtolower($norequest))?"selected":"";
+																echo "<option value='".$r['norequest']."' $ya> ".$r['norequest']."</option>";
+															}
+														}
+													?>
+												</select>
+												<span style="vertical-align:top; color:#F00000">&nbsp;&nbsp;&nbsp;*</span>
+											</td>
+										</tr>
+										<tr>
+											<td valign="top" style="padding-top:5px">
+												<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Name</strong>
+											</td>
+											<td valign="top" style="padding-top:3px">
+												<input name="name" type="text" id="name" size="30" readonly value="<?php echo $name;?>">
+											</td>
+											<td valign="top" style="padding-top:5px">
+												<strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Topic</strong>
+											</td>
+											<td style="padding-top:3px">
+												<textarea name="topic2" readonly id="topic3" style="font-family:Verdana, Geneva, sans-serif; font-size:11px; width: 320px; height: 85px;"><?php echo $topic;?></textarea>
+											</td>
+										</tr>
+									</table>
+								</td>
+							</tr>
+							<tr>
+								<td height="30" class="title_in_box2">Conclusion Information</td>
+							</tr>
+							<tr>
+								<td height="5" colspan="2"></td>
+							</tr>
+							<tr>
+								<td height="27" colspan="2" valign="top" style="padding:0">
+									<?php
+										if($norequest<>""){
+											$query="select * from `tbtraconna` where `attendee`='$empid' and `trainingid`='$norequest'";
+											$mysql=sql_query($query);
+											$r=sql_fetch_array($mysql);
+											$conclusion=$r['conclusion'];
+									?>
+											<table>
+												<tr>
+													<td>What is your conclusion about your training ?</td>
+													<td>:</td>
+													<td><textarea name="conclusion" rows="5" cols="30"><?php echo $conclusion;?></textarea></td>
+												</tr>
+											</table>
+									<?php
+										}	
+									?>
+									<input name="postn" type="hidden" value="<?php echo $n;?>">
+								</td>
+							</tr>
+							<tr>
+								<td height="5" colspan="2"></td>
+							</tr>
+						</table>
+					</div>
+					<div style="clear:both; height:10px;"></div>
+					<div style="border:1px solid #CCC; width:850px; overflow:hidden">
+						<table width="850" border="0" cellspacing="2" cellpadding="2">
+							<tr>
+								<td height="30" class="title_in_box2"></td>
+							</tr>
+							<tr>
+								<td height="5"></td>
+							</tr>
+							<tr>
+								<td class="asADS">
+									<?php if ($arrmenuwrt[$fndmenu]!="c" || $arrmenuupd[$fndmenu]!="c")$dis="disabled";?>
+									<?php if ($arrmenudel[$fndmenu]!="c")$del="disabled";?>
+							  
+									<input type="submit" name="save" id="save" value="Save" onClick="return tanyasave();" class="button_add"> 
+									<input type="submit" name="delete" id="delete" value="Delete"  <?php echo $del; ?> onClick="return tanyadel();" class="button_delete">
+									<input type="submit" name="clear" id="clear" value="Clear" class="button_other">
+									<span style="color:#F00000;font-weight:bold">
+									<?php echo "&nbsp;&nbsp;&nbsp;$msg";?><br /><br />&nbsp;&nbsp;&nbsp;* = Required</span>
+								</td>
+							</tr>
+							<tr>
+								<td height="5"></td>
+							</tr>
+						</table>
+					</div>
+				</div>
+				<?php printListEmp("frmTRA");?>
+		</form>
+	</body>
+	<!--END FORM===================================================================================================================================-->
+</html>

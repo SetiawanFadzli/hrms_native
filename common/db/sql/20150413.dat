@@ -1,0 +1,7 @@
+CREATE TABLE [dbo].[tbapptype] ([type_id] VARCHAR(20) NULL type_id PRIMARY KEY, [type_name] VARCHAR(100) NULL type_id PRIMARY KEY, [username] VARCHAR(200) NULL type_id PRIMARY KEY, [updated] DATE NULL type_id PRIMARY KEY)
+ALTER TABLE [dbo].[tbaprquisa] ADD [choicef] VARCHAR(120)
+ALTER TABLE [dbo].[tbaprquisa] ADD [choiceg] VARCHAR(120)
+ALTER TABLE [dbo].[tbaprquisa] ADD [weightf] VARCHAR(120)
+ALTER TABLE [dbo].[tbaprquisa] ADD [weightg] VARCHAR(120)
+ALTER TABLE [dbo].[tbaprquisa] ADD [quest_type] VARCHAR(120)
+ALTER TABLE [dbo].[tbaprquisa] ADD [quest_name] VARCHAR(120)

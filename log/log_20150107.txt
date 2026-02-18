@@ -1,0 +1,13 @@
+bon, 2015-01-07, 08:47:25, Attendance Overtime Letter, Add, 1204040
+admin, 2015-01-07, 08:47:40, Attendance Overtime Letter, Update, 20150107084725
+admin, 2015-01-07, 11:19:14, Master Employee, Update, 1204040
+admin, 2015-01-07, 11:20:08, Master Employee, Update, 01110319
+admin, 2015-01-07, 11:20:49, Master Employee, Update, 96040103
+admin, 2015-01-07, 11:21:29, Master Employee, Update, 95090006
+admin, 2015-01-07, 11:22:25, Master Employee, Update, 01010206
+admin, 2015-01-07, 11:23:21, Master Employee, Update, 95090023
+admin, 2015-01-07, 15:02:12, Attendance Time Schedule, Add, 20150107150212
+admin, 2015-01-07, 15:14:07, Attendance Shift Schedule, Add, Staff
+admin, 2015-01-07, 15:17:01, Attendance Shift Schedule, Add, Staff
+admin, 2015-01-07, 15:58:07, Master Employee, Update, 1204040
+bon, 2015-01-07, 16:08:47, Attendance Time Schedule, Delete, 20150107150212

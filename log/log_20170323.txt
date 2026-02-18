@@ -1,0 +1,7 @@
+admin, 2017-03-23, 10:35:53, Table Position, Delete, DIRUT
+admin, 2017-03-23, 11:02:46, Table Position, Update, DIRUT => DIRUT
+admin, 2017-03-23, 11:05:26, Table Position, Update, DIRUT => DIRUT
+admin, 2017-03-23, 11:06:31, Master Employee, Update, DIR014
+admin, 2017-03-23, 11:07:00, Master Employee, Update, DIR014
+admin, 2017-03-23, 11:08:15, Master Employee, Update, DIR014
+admin, 2017-03-23, 11:12:53, Table Position, Update, DIRUT => DIRUT

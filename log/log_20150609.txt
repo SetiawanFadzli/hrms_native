@@ -1,0 +1,6 @@
+admin, 2015-06-09, 10:00:38, Attendance Late Permit, Add, 13008
+everyone, 2015-06-09, 10:03:35, Attendance Late Permit, Update, 201506091000388
+admin, 2015-06-09, 10:28:24, Attendance Late Permit, Add, 13008
+everyone, 2015-06-09, 10:29:15, Attendance Late Permit, Update, 201506091028240
+admin, 2015-06-09, 13:19:50, Attendance Late Permit, Add, 10024
+admin, 2015-06-09, 13:19:54, Attendance Late Permit, Delete, 201506091319500

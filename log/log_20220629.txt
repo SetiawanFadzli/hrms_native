@@ -1,0 +1,7 @@
+admin, 2022-06-29, 08:45:08, Log Courses/Training/Seminar Employee, Update, 10024
+admin, 2022-06-29, 08:46:57, Log Courses/Training/Seminar Employee, Add, 10024
+admin, 2022-06-29, 08:47:35, Log Courses/Training/Seminar Employee, Add, 10024
+admin, 2022-06-29, 08:52:58, Log Courses/Training/Seminar Employee, Update, 10024
+admin, 2022-06-29, 08:55:12, Log Courses/Training/Seminar Employee, Add, 10024
+admin, 2022-06-29, 09:37:18, Log Employee Transfer, Delete, 77762618
+admin, 2022-06-29, 16:09:41, Log Work Experience Employee, -----, -----

@@ -1,0 +1,2 @@
+admin, 2015-07-24, 08:49:42, Attendance Leave Permit, Add, 12006
+everyone, 2015-07-24, 08:51:48, Attendance Leave Permit, Update, 201507240849422

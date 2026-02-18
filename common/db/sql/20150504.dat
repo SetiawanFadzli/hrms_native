@@ -1,0 +1,7 @@
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [allowance] VARCHAR(30)
+ALTER TABLE [dbo].[tbrctpersinfa] ADD [maritalDate] Date
+ALTER TABLE [dbo].[tbrctassfacanswa] ADD [reason1] TEXT
+ALTER TABLE [dbo].[tbrctassfacanswa] ADD [reason2] TEXT
+ALTER TABLE [dbo].[tbrctassfacanswa] ADD [reason3] TEXT
+ALTER TABLE [dbo].[tbrctassfacanswa] ADD [reason4] TEXT
+ALTER TABLE [dbo].[tbrctassfacanswa] ADD [otherPosition] VARCHAR(30)

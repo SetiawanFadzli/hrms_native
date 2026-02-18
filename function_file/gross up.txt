@@ -1,0 +1,9 @@
+Lapisan 1 : Untuk PKP 0 - 47.500.000
+            Tunjangan PPh = (PKP setahun - 0) x 5/95 + 0
+Lapisan 2 : Untuk PKP 47.500.000 - 217.500.000
+            Tunjangan PPh = (PKP setahun - 47.500.000) x 15/85 + 2.500.000
+Lapisan 3 : Untuk PKP 217.500.000 - 405.000.000
+            Tunjangan PPh = (PKP setahun - 217.500.000) x 25/75 + 32.500.000
+Lapisan 4 : Untuk PKP > 405.000.000
+            Tunjangan PPh = (PKP setahun - 405.000.000) x 30/70 + 95.000.000
+

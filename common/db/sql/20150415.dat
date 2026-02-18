@@ -1,0 +1,3 @@
+ALTER TABLE [dbo].[tbapr_quisa] ALTER COLUMN [numberapr] VARCHAR(20)
+ALTER TABLE [dbo].[tbapredita_quis] ALTER COLUMN [numberapr] VARCHAR(20)
+ALTER TABLE [dbo].[tbaprtypea] ADD [aveValue] CHAR(20)

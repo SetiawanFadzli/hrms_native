@@ -1,0 +1,26 @@
+admin, 2018-12-28, 09:35:57, Attendance Early Out Permit, Add, 10024
+admin, 2018-12-28, 09:37:59, Attendance Early Out Permit, Add, 10024
+admin, 2018-12-28, 09:38:31, Attendance Early Out Permit, Add, 10024
+admin, 2018-12-28, 09:39:55, Attendance Early Out Permit, Add, 10024
+admin, 2018-12-28, 09:40:57, Attendance Early Out Permit, Add, DIR015
+admin, 2018-12-28, 09:42:48, Attendance Early Out Permit, Add, 15011
+admin, 2018-12-28, 09:44:39, Attendance Early Out Permit, Add, 15011
+admin, 2018-12-28, 09:47:53, Attendance Early Out Permit, Add, 15011
+admin, 2018-12-28, 09:50:02, Attendance Late Permit, Add, 15011
+admin, 2018-12-28, 09:51:17, Attendance Early Out Permit, Add, 10024
+admin, 2018-12-28, 09:53:03, Attendance Early Out Permit, Add, 15011
+admin, 2018-12-28, 09:53:51, Attendance Early Out Permit, Add, 15011
+admin, 2018-12-28, 09:54:13, Table Email Host, Delete, emipersero.hrms@gmail.com
+admin, 2018-12-28, 09:54:46, Attendance Early Out Permit, Add, 15011
+admin, 2018-12-28, 09:57:21, Attendance Early Out Permit, Add, DIR015
+admin, 2018-12-28, 09:58:08, Attendance Early Out Permit, Add, 15011
+admin, 2018-12-28, 10:00:56, Attendance Early Out Permit, Add, 15011
+admin, 2018-12-28, 10:06:00, Attendance Early Out Permit, Update, 201808241447396
+admin, 2018-12-28, 10:09:05, Attendance Late Permit, Add, 15011
+admin, 2018-12-28, 10:13:20, Attendance Late Permit, Update, 201812281009056
+admin, 2018-12-28, 10:17:00, Master Employee, Update, 15011
+admin, 2018-12-28, 10:17:39, Attendance Leave Permit, Add, 15011
+admin, 2018-12-28, 10:23:32, Attendance Leave Permit, Update, 201812191405163
+admin, 2018-12-28, 10:30:39, Attendance ReEntry Permit, Add, 15011
+admin, 2018-12-28, 10:38:26, Attendance ReEntry Permit, Add, 15011
+admin, 2018-12-28, 10:42:31, Attendance ReEntry Permit, Update, 20181228103039

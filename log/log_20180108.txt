@@ -1,0 +1,5 @@
+admin, 2018-01-08, 11:37:07, Attendance Early Out Permit, Add, 12006
+admin, 2018-01-08, 11:52:31, Attendance Early Out Permit, Add, 12006
+admin, 2018-01-08, 11:53:52, Attendance Early Out Permit, Add, 15006
+admin, 2018-01-08, 11:55:58, Attendance Early Out Permit, Add, 15006
+admin, 2018-01-08, 11:56:51, Attendance Early Out Permit, Add, 15006

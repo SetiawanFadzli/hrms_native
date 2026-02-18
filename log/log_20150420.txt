@@ -1,0 +1,10 @@
+admin, 2015-04-20, 15:20:17, Log Training Attendance, Add, 
+admin, 2015-04-20, 15:20:25, Log Training Attendance, Add, 
+admin, 2015-04-20, 15:20:33, Log Training Attendance, Add, 
+admin, 2015-04-20, 15:20:40, Log Training Attendance, Add, 
+admin, 2015-04-20, 16:12:02, Log Training Request, Add, TRA20150420161122
+admin, 2015-04-20, 16:12:09, Log Training Request, Update, TRA20150420161122
+Admin, 2015-04-20, 16:14:32, Master Employee, Update, 12006
+admin, 2015-04-20, 16:22:04, Master Employee, Update, 14004
+admin, 2015-04-20, 16:22:54, Master Employee, Update, 12006
+everyone, 2015-04-20, 16:23:15, Log Training Request, Update, TRA20150420161122

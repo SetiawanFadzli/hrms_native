@@ -1,0 +1,36 @@
+bon, 2015-03-30, 10:20:12, Payroll Parameter, Update, PPH21-Jakarta
+irma, 2015-03-30, 10:40:02, Import Data Master Employee, -----, -----
+irma, 2015-03-30, 10:41:31, Import Data Master Employee, -----, -----
+irma, 2015-03-30, 10:44:44, Import Data Master Employee, -----, -----
+irma, 2015-03-30, 10:46:13, Table Position, Add, DIR
+irma, 2015-03-30, 10:46:36, Table Position, Add, DIRUT
+irma, 2015-03-30, 10:53:21, Import Data Master Employee, -----, -----
+irma, 2015-03-30, 10:54:50, Import Data Master Employee, -----, -----
+irma, 2015-03-30, 10:56:23, Import Data Master Employee, -----, -----
+irma, 2015-03-30, 10:57:00, Import Data Master Employee, -----, -----
+bon, 2015-03-30, 11:18:05, Table Currency, Update, USD-1995-01-01-2026-12-31 => USD-1995-01-01-2026-12-31
+bon, 2015-03-30, 11:18:13, Table Currency, Update, USD-1995-01-01-2026-12-31 => USD-1995-01-01-2026-12-31
+bon, 2015-03-30, 11:21:41, Table Currency, Update, USD-1995-01-01-2026-12-31 => USD-1995-01-01-2026-12-31
+bon, 2015-03-30, 11:22:11, Table Currency, Update, USD-1995-01-01-2026-12-31 => USD-1995-01-01-2026-12-31
+irma, 2015-03-30, 13:16:57, Master Employee AND Master Personal, Delete, 5013
+irma, 2015-03-30, 13:17:14, Log Salary Employee, Update, 05013
+irma, 2015-03-30, 13:36:46, Import Data Master Employee, -----, -----
+irma, 2015-03-30, 13:37:04, Import Data Master Employee, -----, -----
+irma, 2015-03-30, 13:37:18, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 13:41:38, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 13:50:50, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 13:55:18, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 14:03:52, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 14:04:26, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 14:05:48, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 14:07:09, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 14:07:57, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 14:21:28, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 14:22:58, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 14:23:19, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 14:26:32, Import Data Master Employee, -----, -----
+irma, 2015-03-30, 14:39:44, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 14:40:48, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 14:41:41, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 14:42:17, Import Data Salary Employee, -----, -----
+irma, 2015-03-30, 14:43:07, Import Data Salary Employee, -----, -----

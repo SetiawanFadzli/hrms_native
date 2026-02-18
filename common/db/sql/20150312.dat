@@ -1,0 +1,2 @@
+EXEC [dbo].sp_RENAME '[tbempcertificatea].[certificate]', '[certificate]', 'COLUMN'
+ALTER TABLE [dbo].[tbempcertificatea] ALTER COLUMN [certificate] VARCHAR(100)

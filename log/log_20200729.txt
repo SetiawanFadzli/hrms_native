@@ -1,0 +1,8 @@
+admin, 2020-07-29, 09:32:43, Attendance Overtime Letter, Add, 10024
+admin, 2020-07-29, 10:01:24, Attendance Other Leave, Add, 10024
+admin, 2020-07-29, 10:07:16, Attendance Other Leave, Add, 10024
+admin, 2020-07-29, 10:16:42, Attendance Other Leave, Update, 10024 | 2020-07-29
+admin, 2020-07-29, 10:18:10, Attendance Other Leave, Add, 10024
+admin, 2020-07-29, 10:19:07, Attendance Other Leave, Delete, 3
+admin, 2020-07-29, 10:19:07, Attendance Other Leave, Delete, 2
+admin, 2020-07-29, 10:19:31, Attendance Other Leave, Add, DIR017

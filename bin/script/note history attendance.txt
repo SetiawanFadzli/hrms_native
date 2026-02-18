@@ -1,0 +1,9 @@
+Agar aplikasi absensi berjalan lancar dan tidak memakan waktu lama ketika pengambilan data
+yang satu tahun atau lebih, maka pada saat di proses dilakukan penyimpanan kedalam table
+history yang berada didalam database hr_hist (* Table otomatis terbuat sendiri jika belum
+ada) dengan format [nama progress]_[tahun progress] misal untuk penyimpanan data history daily
+maka table yang dibuat oleh system adalah dailytsa_2014. dan untuk meng-efesiensikan waktu 
+progress maka dibuat sebuah flag yang dimana apabila flag bernilai true atau satu maka tidak 
+perlu melakukan proses pada tanggal tersebut dan tidak perlu dihapus pada saat awal awal
+proses. nilai flag sama dengan satu apabila data sudah 2 bulan berlalu dari tanggal sekarang 
+dengan yang terdaftar di table.

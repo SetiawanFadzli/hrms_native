@@ -1,0 +1,5 @@
+everyone, 2015-04-13, 14:30:32, Log Training Request, Add, TRA20150413142916
+everyone, 2015-04-13, 15:45:13, Log Training Request, Add, TRA20150413154441
+everyone, 2015-04-13, 15:49:57, Log Training Request, Add, TRA20150413154924
+Admin, 2015-04-13, 15:58:17, Log Training Request, Update, TRA20150413154924
+Admin, 2015-04-13, 15:58:30, Log Training Request, Update, TRA20150413154441

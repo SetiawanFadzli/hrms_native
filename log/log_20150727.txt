@@ -1,0 +1,127 @@
+irma, 2015-07-27, 08:35:02, Master Employee, Update, 12006
+irma, 2015-07-27, 09:03:54, Master Employee, Update, 12006
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150707175208001
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150707175208002
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150707175208003
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150707175208004
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150707175208005
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150708153803001
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150708153803002
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150708153803003
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150708153803004
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150708153803005
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150708153803006
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150709152656001
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150709152656002
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150709152656003
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150709152656004
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150709152656005
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150709152656006
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150710150431001
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150710150431002
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150710150431003
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150710150431004
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150710150431005
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150713163207001
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150714144604001
+admin, 2015-07-27, 09:09:20, Log Employee Transfer, Delete, 20150715112653001
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150722172840001
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150722172840002
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150722172840003
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150722172840004
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150722172840005
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150722172840006
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150722172840007
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150722172840008
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150723143532001
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150723143532002
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150723143532003
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150723143532004
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150723143532005
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150723143532006
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150724090636001
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150724090636001
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150724090636002
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150724090636003
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150724090636004
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150724090636005
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150727090813001
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150727090813002
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150727090813003
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150727090813004
+admin, 2015-07-27, 09:09:25, Log Employee Transfer, Delete, 20150727090813005
+bon, 2015-07-27, 09:10:16, Payroll THR, Update, Idul Fitri | 2015-08-10
+admin, 2015-07-27, 09:11:46, Log Employee Transfer, Delete, 20150727091055001
+admin, 2015-07-27, 09:11:46, Log Employee Transfer, Delete, 20150727091055002
+admin, 2015-07-27, 09:11:46, Log Employee Transfer, Delete, 20150727091055003
+admin, 2015-07-27, 09:11:46, Log Employee Transfer, Delete, 20150727091055004
+admin, 2015-07-27, 09:11:46, Log Employee Transfer, Delete, 20150727091055005
+irma, 2015-07-27, 09:12:21, Log Employee Transfer, Delete, 20150727091216001
+irma, 2015-07-27, 09:12:21, Log Employee Transfer, Delete, 20150727091216002
+irma, 2015-07-27, 09:12:21, Log Employee Transfer, Delete, 20150727091216003
+irma, 2015-07-27, 09:12:21, Log Employee Transfer, Delete, 20150727091216004
+irma, 2015-07-27, 09:12:21, Log Employee Transfer, Delete, 20150727091216005
+admin, 2015-07-27, 09:13:34, Log Employee Transfer, Delete, 20150727091330001
+admin, 2015-07-27, 09:13:34, Log Employee Transfer, Delete, 20150727091330002
+admin, 2015-07-27, 09:13:34, Log Employee Transfer, Delete, 20150727091330003
+admin, 2015-07-27, 09:13:34, Log Employee Transfer, Delete, 20150727091330004
+admin, 2015-07-27, 09:13:34, Log Employee Transfer, Delete, 20150727091330005
+bon, 2015-07-27, 09:21:07, Payroll THR, Add, Idul Fitri
+bon, 2015-07-27, 09:21:12, Payroll THR, Delete, Idul Fitri | 2015-08-10
+bon, 2015-07-27, 09:21:31, Payroll THR, Add, Natal
+bon, 2015-07-27, 09:21:36, Payroll THR, Delete, Natal | 2015-12-25
+bon, 2015-07-27, 09:22:05, Payroll THR, Add, Waisak
+bon, 2015-07-27, 09:22:10, Payroll THR, Delete, Waisak | 2015-06-02
+bon, 2015-07-27, 09:22:28, Payroll THR, Add, Nyepi
+bon, 2015-07-27, 09:22:33, Payroll THR, Delete, Nyepi | 2015-03-21
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150707093812001
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150707093812002
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150707093812003
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150707093812004
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150708093845001
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150708093845002
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150708093845003
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150708093845004
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150708093845005
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150708093845006
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150727093934001
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150727093934002
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150727093934003
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150727093934004
+admin, 2015-07-27, 09:40:06, Log Employee Transfer, Delete, 20150727093934005
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150707094027001
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150707094027002
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150707094027003
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150707094027004
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150708094052001
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150708094052002
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150708094052003
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150708094052004
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150708094052005
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150708094052006
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150709094124001
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150709094124002
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150709094124003
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150709094124004
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150709094124005
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150709094124006
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150710094158001
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150727094412001
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150727094412002
+admin, 2015-07-27, 09:45:26, Log Employee Transfer, Delete, 20150727094412003
+admin, 2015-07-27, 11:18:26, Log Employee Transfer, Delete, 20150727111814001
+admin, 2015-07-27, 11:18:26, Log Employee Transfer, Delete, 20150727111814002
+admin, 2015-07-27, 11:18:26, Log Employee Transfer, Delete, 20150727111814003
+admin, 2015-07-27, 11:18:26, Log Employee Transfer, Delete, 20150727111814004
+admin, 2015-07-27, 11:18:26, Log Employee Transfer, Delete, 20150727111814005
+admin, 2015-07-27, 11:18:31, Log Employee Transfer, Delete, 20150727111823001
+admin, 2015-07-27, 11:18:31, Log Employee Transfer, Delete, 20150727111823002
+admin, 2015-07-27, 11:18:31, Log Employee Transfer, Delete, 20150727111823003
+admin, 2015-07-27, 11:18:31, Log Employee Transfer, Delete, 20150727111823004
+admin, 2015-07-27, 11:18:31, Log Employee Transfer, Delete, 20150727111823005
+admin, 2015-07-27, 11:18:55, Log Employee Transfer, Delete, 20150727111848001
+admin, 2015-07-27, 11:18:55, Log Employee Transfer, Delete, 20150727111849002
+admin, 2015-07-27, 11:18:55, Log Employee Transfer, Delete, 20150727111849003
+admin, 2015-07-27, 11:18:55, Log Employee Transfer, Delete, 20150727111849004
+admin, 2015-07-27, 11:18:55, Log Employee Transfer, Delete, 20150727111849005
+irma, 2015-07-27, 14:19:39, Master Employee, Update, 12006

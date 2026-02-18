@@ -1,0 +1,7 @@
+admin, 2017-12-13, 08:41:58, Attendance Early Out Permit, Add, 15010
+admin, 2017-12-13, 08:48:18, Attendance Early Out Permit, Add, 15010
+admin, 2017-12-13, 01:13:18, Attendance Early Out Permit, Add, 12006
+admin, 2017-12-13, 01:38:27, Attendance Early Out Permit, Add, 12006
+admin, 2017-12-13, 01:38:30, Attendance Early Out Permit, Add, 12006
+admin, 2017-12-13, 01:43:19, Attendance Early Out Permit, Add, 12006
+admin, 2017-12-13, 20:33:40, Master Personal Employee, Update, 13008

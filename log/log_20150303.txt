@@ -1,0 +1,14 @@
+guest, 2015-03-03, 08:44:30, Applicant Form, Add, 201503030840469393
+Faizal, 2015-03-03, 08:58:21, Log Interview Applicant, Add, 20150303085804
+faizal, 2015-03-03, 09:26:00, Export Recruitment To Employee, -----, -----
+faizal, 2015-03-03, 11:26:24, Log Employee Request For Job Request, Update, 20150303112612
+guest, 2015-03-03, 11:44:45, Applicant Form, Add, 201503031127354227
+guest, 2015-03-03, 11:48:54, Applicant Form, Add, 201503031127354227
+guest, 2015-03-03, 11:49:39, Applicant Form, Add, 201503031127354227
+guest, 2015-03-03, 11:56:09, Applicant Form, Add, 201503031127354227
+admin, 2015-03-03, 15:47:35, Log Training Request, Delete, TRA20140822085600
+admin, 2015-03-03, 15:47:35, Log Training Request, Delete, TRA20140717091428
+admin, 2015-03-03, 15:47:35, Log Training Request, Delete, TRA20140717090615
+admin, 2015-03-03, 15:47:35, Log Training Request, Delete, TRA20140717085641
+admin, 2015-03-03, 15:47:35, Log Training Request, Delete, TRA20140717084611
+admin, 2015-03-03, 15:47:35, Log Training Request, Delete, TRA20140717083820

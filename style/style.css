@@ -1,0 +1,74 @@
+body,td,th {
+	color:#00F;
+	font-family: Arial, Arial, Verdana;
+	font-size:11px;
+	margin-top: 0;
+	margin-bottom: 0;
+	margin-left: auto;
+	margin-right: auto;
+	padding-left: 10px;
+	padding-right: 10px;
+	margin-top:15px;
+	margin-left:5px;
+	margin-right:35px;
+}
+input {
+	font-family: Arial, Arial, Verdana;
+	font-size:10px; 	
+}
+
+select{
+	font-family: Arial, Arial, Verdana;
+	font-size:10px; 
+	height:15px;
+}
+
+Button{
+	background:transparent no-repeat scroll 0 0;
+	font-size:8px; 	
+	font-weight:bold;
+	border:none;	
+	color:#03F;	
+}
+
+.asaa {
+	text-align: left;
+}
+
+.asADS {
+	text-align: left;
+}
+
+.bold {
+	font-weight: bold;
+}
+    
+.organization {
+	font-weight: bold;
+	color: #900;
+}
+
+#filter{
+	font-weight:700;
+	color:#09F;
+	height:25px;	
+}
+
+.transparent {
+	filter:alpha(opacity=50);
+	-moz-opacity:0.5;
+	-khtml-opacity: 0.5;
+	opacity: 0.5;
+}
+#container table tr td strong {
+	font-size: 11px;
+}
+#container table tr td strong {
+	font-weight: bold;
+}
+#container table tr td strong {
+
+}
+#container table tr .ui-widget-header h1 strong {
+	font-size: 12px;
+}

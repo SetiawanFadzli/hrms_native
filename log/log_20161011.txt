@@ -1,0 +1,5 @@
+admin, 2016-10-11, 10:54:49, Attendance Leave Permit, Delete, 201607110841291
+admin, 2016-10-11, 10:55:53, Attendance Leave Permit, Delete, 201604061330264
+admin, 2016-10-11, 10:55:53, Attendance Leave Permit, Delete, 201511170754011
+bon, 2016-10-11, 11:26:26, Master Employee, Update, 9008
+bon, 2016-10-11, 11:27:02, Master Employee, Update, 9008

@@ -1,0 +1,45 @@
+bon, 2015-02-16, 09:27:06, Payroll Year Of Service Allowance, Update, Service | 2000-04-21
+bon, 2015-02-16, 09:27:23, Payroll Year Of Service Allowance, Update, Employee | 2012-01-01
+bon, 2015-02-16, 09:27:24, Payroll Year Of Service Allowance, Update, Employee | 2012-01-01
+bon, 2015-02-16, 09:27:31, Payroll Year Of Service Allowance, Update, Employee | 2012-01-01
+bon, 2015-02-16, 09:32:47, Table Cutt OFF, Delete, 001,PT. Hastings Mitratama
+admin, 2015-02-16, 10:23:50, Table Cutt OFF, Delete, 001,PT. Hastings Mitratama
+admin, 2015-02-16, 11:00:29, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 11:02:37, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 11:05:02, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 11:05:38, Log Salary Employee, Update, 1204040
+bon, 2015-02-16, 11:51:25, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 11:52:38, Log Salary Employee, Update, 1204040
+bon, 2015-02-16, 11:53:38, Log Salary Employee, Update, 1204040
+bon, 2015-02-16, 11:53:51, Log Salary Employee, Update, 1204040
+bon, 2015-02-16, 11:54:05, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 11:56:00, Log Salary Employee, Update, 1204040
+bon, 2015-02-16, 11:56:09, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 11:56:12, Log Salary Employee, Update, 1204040
+bon, 2015-02-16, 11:58:44, Log Salary Employee, Update, 1204040
+bon, 2015-02-16, 12:44:24, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 13:02:03, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 13:22:39, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 13:46:13, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 15:03:35, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 15:04:40, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 15:07:09, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 15:11:12, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 15:23:25, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 15:33:49, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 15:37:38, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 15:40:41, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 15:45:13, Log Salary Employee, Update, 02080375
+admin, 2015-02-16, 15:57:04, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 16:00:15, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 16:00:36, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 16:01:42, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 16:01:49, Log Salary Employee, Update, 1204040
+bon, 2015-02-16, 16:02:11, Log Salary Employee, Update, 1204040
+bon, 2015-02-16, 16:02:34, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 16:02:39, Log Salary Employee, Update, 1204040
+bon, 2015-02-16, 16:11:19, Log Salary Employee, Update, 1204040
+bon, 2015-02-16, 16:14:07, Log Salary Employee, Update, 1204040
+bon, 2015-02-16, 16:14:16, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 16:14:48, Log Salary Employee, Update, 1204040
+admin, 2015-02-16, 16:15:23, Log Salary Employee, Update, 1204040

@@ -1,0 +1,4 @@
+Admin, 2015-06-05, 09:02:07, Log Training Attendee, Add, TRA20150421131706 | 07001
+bon, 2015-06-05, 15:45:19, Log Salary Employee, Update, DIR012
+bon, 2015-06-05, 15:46:31, Log Salary Employee, Update, DIR012
+bon, 2015-06-05, 15:46:40, Log Salary Employee, Update, DIR012

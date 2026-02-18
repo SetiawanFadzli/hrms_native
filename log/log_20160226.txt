@@ -1,0 +1,6 @@
+admin, 2016-02-26, 09:41:40, Log Salary Employee, Update, DIR012
+bon, 2016-02-26, 10:58:36, Master Employee, Update, 05012
+bon, 2016-02-26, 11:43:05, Master Employee, Update, 05012
+admin, 2016-02-26, 15:33:18, Master Employee, Update, 12006
+admin, 2016-02-26, 15:33:42, Master Employee, Update, 12006
+admin, 2016-02-26, 15:34:37, Master Employee, Update, 12006

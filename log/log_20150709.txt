@@ -1,0 +1,19 @@
+bon, 2015-07-09, 08:54:25, Attendance Other Leave, Add, 07032
+bon, 2015-07-09, 08:54:52, Attendance Leave Permit, Delete, 201507090854256
+bon, 2015-07-09, 08:55:07, Attendance Other Leave, Add, 07032
+bon, 2015-07-09, 08:55:18, Attendance Other Leave, Update, 07032 | 2015-07-09
+bon, 2015-07-09, 08:56:40, Attendance Other Leave, Update, 201507090855076
+bon, 2015-07-09, 09:18:49, Attendance Other Leave, Update, 07032 | 2015-06-01
+bon, 2015-07-09, 09:47:43, Log Employee Transfer, Delete, 20150707175208002
+irma, 2015-07-09, 10:14:03, Master Employee, Add, 01
+irma, 2015-07-09, 10:14:18, Master Employee, Update, 01
+irma, 2015-07-09, 10:26:36, Table Email Host, Delete, irma.karmila@gmail.com
+irma, 2015-07-09, 10:43:10, Master Employee, Update, 01
+irma, 2015-07-09, 10:49:54, Table Email Host, Delete, irma.karmila10@gmail.com
+bon, 2015-07-09, 10:58:11, Table Email Host, Delete, arfian107@gmail.com
+irma, 2015-07-09, 11:21:54, Master Employee, Update, 01
+irma, 2015-07-09, 14:59:34, Master Employee, Update, 01
+irma, 2015-07-09, 15:00:43, Master Employee, Update, 01
+irma, 2015-07-09, 15:01:41, Table Email Host, Delete, emipersero.hrms@gmail.com
+irma, 2015-07-09, 15:19:41, Master Employee, Update, 01
+irma, 2015-07-09, 15:28:19, Table Email Host, Delete, irma.karmila10@gmail.com

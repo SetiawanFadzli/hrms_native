@@ -1,0 +1,8 @@
+admin, 2019-10-08, 10:11:05, Attendance Overtime Letter, Add, 13007
+admin, 2019-10-08, 10:13:10, Attendance Overtime Letter, Add, 10024
+admin, 2019-10-08, 10:13:45, Attendance Overtime Letter, Add, DIR015
+admin, 2019-10-08, 10:14:35, Attendance Overtime Letter, Add, DIR015
+admin, 2019-10-08, 10:15:24, Attendance Overtime Letter, Add, 10024
+admin, 2019-10-08, 10:15:52, Attendance Overtime Letter, Add, DIR015
+admin, 2019-10-08, 11:04:14, Master Employee, Update, 15011
+admin, 2019-10-08, 11:05:57, Attendance Leave Permit, Add, 15011

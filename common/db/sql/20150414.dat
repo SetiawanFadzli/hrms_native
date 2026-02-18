@@ -1,0 +1,2 @@
+DROP TABLE [dbo].[tbapptype]
+CREATE TABLE [dbo].[tbaprtypea] ([type_id] VARCHAR(20) NULL type_id PRIMARY KEY, [type_name] VARCHAR(100) NULL type_id PRIMARY KEY, [username] VARCHAR(200) NULL type_id PRIMARY KEY, [updated] DATE NULL type_id PRIMARY KEY)

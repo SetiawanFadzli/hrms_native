@@ -1,0 +1,1 @@
+<img  src="image/companyPolicy/Peraturan Perusahaan Tahun 2020-61.jpg" width="900"/>

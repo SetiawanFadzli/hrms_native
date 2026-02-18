@@ -1,0 +1,20 @@
+admin, 2015-01-27, 09:35:34, Attendance Leave Permit, Add,  
+admin, 2015-01-27, 09:36:45, Attendance Leave Permit, Add,  
+admin, 2015-01-27, 09:41:34, Attendance Leave Permit, Add,  
+admin, 2015-01-27, 09:49:49, Attendance Leave Permit, Add, 1204040
+admin, 2015-01-27, 09:51:55, Attendance Leave Permit, Add, 1204040
+admin, 2015-01-27, 10:00:21, Attendance Leave Permit, Add, 1204040
+admin, 2015-01-27, 10:01:31, Attendance Leave Permit, Add, 1204040
+admin, 2015-01-27, 10:02:44, Master Employee, Update, 05050403
+everyone, 2015-01-27, 10:11:26, Attendance Leave Permit, Add, 05050403
+bon, 2015-01-27, 10:30:01, Table Standard Working, Add, 001,PT. Hastings Mitratama - 2015
+bon, 2015-01-27, 10:35:00, Table Late Fines, Add, 2015LT01-27 10:34:04
+admin, 2015-01-27, 10:43:38, Attendance Leave Permit, Update, 20150127101126
+everyone, 2015-01-27, 10:47:57, Attendance Leave Permit, Add, 05050403
+Faizal, 2015-01-27, 10:54:49, Attendance Leave Permit, Update, 20150127104757
+admin, 2015-01-27, 10:57:50, Attendance Leave Permit, Add, 05050403
+admin, 2015-01-27, 10:58:37, Attendance Leave Permit, Add, 05050403
+admin, 2015-01-27, 11:11:20, Attendance Leave Permit, Add, 05050403
+admin, 2015-01-27, 11:31:20, Table Late Fines, Add, 2015LT01-27 11:31:10
+admin, 2015-01-27, 11:31:26, Table Late Fines, Delete, 2015LT01-27 11:31:10     
+admin, 2015-01-27, 15:00:09, Payroll Overtime, Update, staff | holiday |  

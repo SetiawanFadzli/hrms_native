@@ -1,0 +1,18 @@
+admin, 2018-04-02, 09:57:29, Table Currency, Add, --
+admin, 2018-04-02, 10:01:26, Position Allowance, Payroll, admin
+admin, 2018-04-02, 10:02:01, Position Allowance, Payroll, admin
+admin, 2018-04-02, 10:04:07, Position Allowance, Payroll, admin
+admin, 2018-04-02, 10:04:40, Position Allowance, Payroll, admin
+admin, 2018-04-02, 10:05:40, Position Allowance, Payroll, admin
+admin, 2018-04-02, 10:06:11, Position Allowance, Payroll, admin
+admin, 2018-04-02, 10:07:41, Position Allowance, Payroll, admin
+bon, 2018-04-02, 10:09:07, Log Salary Employee, Update, 12006
+admin, 2018-04-02, 10:09:22, Position Allowance, Payroll, admin
+admin, 2018-04-02, 10:09:59, Position Allowance, Payroll, admin
+admin, 2018-04-02, 10:10:58, Position Allowance, Payroll, admin
+bon, 2018-04-02, 10:12:23, Log Salary Employee, Update, 12006
+admin, 2018-04-02, 10:12:47, Position Allowance, Payroll, admin
+admin, 2018-04-02, 10:13:22, Position Allowance, Payroll, admin
+admin, 2018-04-02, 10:13:50, Position Allowance, Payroll, admin
+admin, 2018-04-02, 10:15:31, Position Allowance, Payroll, admin
+admin, 2018-04-02, 10:15:55, Log Salary Employee, Update, 12006

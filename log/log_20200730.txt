@@ -1,0 +1,9 @@
+admin, 2020-07-30, 08:53:09, Attendance Other Leave, Delete, 4
+admin, 2020-07-30, 08:53:36, Attendance Other Leave, Add, 10024
+admin, 2020-07-30, 08:54:24, Master Employee, Update, 15010
+everyone, 2020-07-30, 09:15:30, Attendance Other Leave, Add, 15010
+everyone, 2020-07-30, 09:15:59, Attendance Other Leave, Add, 15010
+admin, 2020-07-30, 09:47:42, Attendance Other Leave, Update, 6
+admin, 2020-07-30, 09:51:55, Master Employee, Update, 11008
+everyone, 2020-07-30, 09:52:38, Attendance Other Leave, Update, 6
+admin, 2020-07-30, 10:12:54, Attendance Other Leave, Add, 11008

@@ -1,0 +1,124 @@
+bon, 2015-03-11, 08:50:40, , Add, 20150311085040
+admin, 2015-03-11, 08:51:09, Payroll Loan List, Update, 20150311085040
+bon, 2015-03-11, 08:52:05, , Add, 20150311085205
+admin, 2015-03-11, 08:52:13, Payroll Loan List, Update, 20150311085205
+bon, 2015-03-11, 09:06:21, Payroll Reimburse, Add, 201503110906211426039581
+admin, 2015-03-11, 09:07:27, Reimburse Request Claim, Update, 201503110906211426039581
+bon, 2015-03-11, 09:09:11, Payroll Reimburse, Add, 201503110909111426039751
+admin, 2015-03-11, 09:09:21, Reimburse Request Claim, Update, 201503110909111426039751
+bon, 2015-03-11, 10:05:08, Payroll Meal, Add, Staff
+bon, 2015-03-11, 10:05:47, Payroll Meal, Add, Staff-2
+bon, 2015-03-11, 10:19:59, Payroll Transport Deduction, Add, Jakarta-1
+bon, 2015-03-11, 10:20:57, Payroll Transport Deduction, Add, Jakarta-2
+bon, 2015-03-11, 10:21:27, Payroll Transport Deduction, Add, Bekasi-1
+bon, 2015-03-11, 10:21:34, Payroll Transport Deduction, Add, Bekasi-1
+bon, 2015-03-11, 10:21:46, Payroll Transport Deduction, Add, Jakarta-2
+bon, 2015-03-11, 10:21:54, Payroll Transport Deduction, Add, Bekasi-1
+bon, 2015-03-11, 10:22:01, Payroll Transport Deduction, Add, Bekasi-2
+bon, 2015-03-11, 10:22:20, Payroll Transport Deduction, Add, Bekasi-3
+bon, 2015-03-11, 10:22:25, Payroll Transport Deduction, Update, Bekasi-3
+bon, 2015-03-11, 10:23:38, Log Salary Employee, Update, 1204040
+guest, 2015-03-11, 10:28:22, Log Emeregency Applicant, Add, 201503111023589021
+guest, 2015-03-11, 11:01:08, Log Family Employee, Add, 201503111023589021
+guest, 2015-03-11, 11:01:35, Log Education Applicant, Add, 201503111023589021
+guest, 2015-03-11, 11:02:19, Log Courses/Training/Seminar Employee, Add, 201503111023589021
+guest, 2015-03-11, 11:02:50, Log Certificate Applicant, Add, 201503111023589021
+guest, 2015-03-11, 11:03:09, Log Language Employee, Add, 201503111023589021
+guest, 2015-03-11, 11:03:37, Log Skill Employee, Add, 201503111023589021
+guest, 2015-03-11, 11:04:10, Log Work Experience Employee, Add, 201503111023589021
+guest, 2015-03-11, 11:04:41, Log Sick Employee, Add, 201503111023589021
+guest, 2015-03-11, 11:05:08, Log Test Result Employee, Add, 201503111023589021
+guest, 2015-03-11, 11:05:25, Log Others Employee, Add, 201503111023589021
+guest, 2015-03-11, 11:05:39, Applicant Form, Add, 201503111023589021
+bon, 2015-03-11, 11:46:13, Master Employee, Update, 1204040
+bon, 2015-03-11, 11:48:25, Master Employee, Update, 1204040
+bon, 2015-03-11, 11:49:01, Master Employee, Update, 1204040
+bon, 2015-03-11, 11:49:30, Master Employee, Update, 1204040
+bon, 2015-03-11, 11:50:20, Master Employee, Update, 95120056
+bon, 2015-03-11, 11:50:55, Master Employee, Update, 95120056
+admin, 2015-03-11, 11:53:07, Master Employee, Update, 1204040
+admin, 2015-03-11, 11:53:54, Master Employee, Update, 1204040
+admin, 2015-03-11, 11:54:08, Master Employee, Update, 02080375
+admin, 2015-03-11, 11:54:17, Master Employee, Update, 02080375
+admin, 2015-03-11, 11:54:39, Master Employee, Update, 1204040
+bon, 2015-03-11, 11:56:06, Payroll Reimburse, Add, 201503111156061426049766
+bon, 2015-03-11, 11:56:13, Reimburse Request Claim, Delete, 201503111156061426049766
+bon, 2015-03-11, 11:56:24, Payroll Reimburse, Add, 201503111156241426049784
+admin, 2015-03-11, 11:56:35, Master Employee, Update, 11100468
+admin, 2015-03-11, 11:56:43, Master Employee, Update, 11100468
+bon, 2015-03-11, 11:56:47, Payroll Reimburse, Add, 201503111156471426049807
+bon, 2015-03-11, 11:57:06, Payroll Reimburse, Add, 201503111157061426049826
+bon, 2015-03-11, 11:57:22, Payroll Reimburse, Add, 201503111156241426049784
+admin, 2015-03-11, 11:57:34, Reimburse Request Claim, Update, 201503111157061426049826
+admin, 2015-03-11, 11:57:34, Reimburse Request Claim, Update, 201503111156471426049807
+admin, 2015-03-11, 11:57:34, Reimburse Request Claim, Update, 201503111156241426049784
+bon, 2015-03-11, 12:39:56, Payroll Reimburse, Add, 201503111239561426052396
+bon, 2015-03-11, 12:40:12, Payroll Reimburse, Add, 201503111240121426052412
+bon, 2015-03-11, 12:41:10, Payroll Reimburse, Add, 201503111241101426052470
+bon, 2015-03-11, 12:41:37, Payroll Reimburse, Add, 201503111241371426052497
+bon, 2015-03-11, 12:41:49, Reimburse Request Claim, Delete, 201503111241101426052470
+bon, 2015-03-11, 12:42:03, Payroll Reimburse, Add, 201503111242031426052523
+admin, 2015-03-11, 12:42:15, Reimburse Request Claim, Update, 201503111242031426052523
+admin, 2015-03-11, 12:42:15, Reimburse Request Claim, Update, 201503111241371426052497
+admin, 2015-03-11, 12:42:15, Reimburse Request Claim, Update, 201503111240121426052412
+admin, 2015-03-11, 12:42:15, Reimburse Request Claim, Update, 201503111239561426052396
+bon, 2015-03-11, 12:46:45, Payroll Reimburse, Add, 201503111246451426052805
+bon, 2015-03-11, 12:46:50, Reimburse Request Claim, Delete, 201503111246451426052805
+bon, 2015-03-11, 12:47:04, Payroll Reimburse, Add, 201503111247041426052824
+bon, 2015-03-11, 12:47:21, Payroll Reimburse, Add, 201503111247211426052841
+bon, 2015-03-11, 12:47:26, Reimburse Request Claim, Delete, 201503111247211426052841
+bon, 2015-03-11, 12:47:40, Payroll Reimburse, Add, 201503111247401426052860
+bon, 2015-03-11, 12:47:57, Payroll Reimburse, Add, 201503111247571426052877
+bon, 2015-03-11, 12:48:20, Payroll Reimburse, Add, 201503111248201426052900
+bon, 2015-03-11, 12:48:34, Payroll Reimburse, Add, 201503111248341426052914
+bon, 2015-03-11, 12:48:42, Payroll Reimburse, Add, 201503111248341426052914
+bon, 2015-03-11, 12:48:50, Payroll Reimburse, Add, 201503111247571426052877
+bon, 2015-03-11, 12:49:05, Payroll Reimburse, Add, 201503111248201426052900
+bon, 2015-03-11, 12:49:17, Payroll Reimburse, Add, 201503111249171426052957
+bon, 2015-03-11, 12:49:36, Payroll Reimburse, Add, 201503111249361426052976
+bon, 2015-03-11, 12:49:43, Reimburse Request Claim, Delete, 201503111249171426052957
+toto, 2015-03-11, 12:50:05, Reimburse Request Claim, Update, 201503111249361426052976
+toto, 2015-03-11, 12:50:05, Reimburse Request Claim, Update, 201503111248341426052914
+toto, 2015-03-11, 12:50:05, Reimburse Request Claim, Update, 201503111248201426052900
+toto, 2015-03-11, 12:50:05, Reimburse Request Claim, Update, 201503111247571426052877
+toto, 2015-03-11, 12:50:05, Reimburse Request Claim, Update, 201503111247401426052860
+toto, 2015-03-11, 12:50:05, Reimburse Request Claim, Update, 201503111247041426052824
+bon, 2015-03-11, 12:52:50, , Add, 20150311125250
+bon, 2015-03-11, 12:53:21, , Add, 20150311125321
+toto, 2015-03-11, 12:53:40, Payroll Loan List, Update, 20150311125321
+toto, 2015-03-11, 12:53:40, Payroll Loan List, Update, 20150311125250
+admin, 2015-03-11, 13:00:25, Master Employee, Update, 01010206
+admin, 2015-03-11, 13:01:32, Master Employee, Update, 01110319
+admin, 2015-03-11, 13:02:05, Master Employee, Update, 05050403
+admin, 2015-03-11, 13:04:28, Master Employee, Update, 95090006
+admin, 2015-03-11, 13:04:59, Master Employee, Update, 95090023
+admin, 2015-03-11, 13:05:27, Master Employee, Update, 96040103
+admin, 2015-03-11, 13:06:10, Master Employee, Update, 95120045
+admin, 2015-03-11, 13:06:58, Master Employee, Update, 09080447
+admin, 2015-03-11, 13:07:19, Master Employee, Update, 1202006
+admin, 2015-03-11, 13:08:02, Master Employee, Update, 13030498
+admin, 2015-03-11, 13:08:34, Master Employee, Update, 1307118
+admin, 2015-03-11, 13:09:42, Master Employee, Update, 1203010
+admin, 2015-03-11, 13:10:18, Master Employee, Update, 02100388
+admin, 2015-03-11, 13:11:33, Master Employee, Update, 05050406
+admin, 2015-03-11, 13:11:57, Master Employee, Update, 09030440
+admin, 2015-03-11, 13:12:47, Master Employee, Update, 12110491
+admin, 2015-03-11, 13:13:35, Master Employee, Update, 1306099
+admin, 2015-03-11, 13:15:32, Master Employee, Update, 02060354
+admin, 2015-03-11, 13:16:14, Master Employee, Update, 96090116
+admin, 2015-03-11, 13:17:33, Master Employee, Update, 1306100
+admin, 2015-03-11, 13:18:02, Master Employee, Update, 02090385
+admin, 2015-03-11, 13:18:49, Master Employee, Update, 1305083
+admin, 2015-03-11, 13:19:53, Master Employee, Update, 1307117
+irma, 2015-03-11, 15:05:52, , Add, 96120126
+irma, 2015-03-11, 15:05:59, Log Employee Transfer, Approve, 20150311150539
+bon, 2015-03-11, 16:17:23, Payroll THR, Update, THRStaff | 2014-06-10
+bon, 2015-03-11, 16:17:36, Payroll THR, Delete, THRStaff | 2013-07-22
+bon, 2015-03-11, 16:19:57, Payroll THR, Add, IdulFitri
+admin, 2015-03-11, 16:20:57, Log Interview Applicant, Add, 20150311162011
+bon, 2015-03-11, 16:23:23, Payroll THR, Delete, THRStaff | 2014-06-10
+bon, 2015-03-11, 16:23:35, Payroll THR, Add, Idul Fitri
+bon, 2015-03-11, 16:23:42, Payroll THR, Delete, IdulFitri | 2014-07-14
+bon, 2015-03-11, 16:24:24, Payroll THR, Add, Natal
+bon, 2015-03-11, 16:27:10, Log Salary Employee, Update, 1204040
+bon, 2015-03-11, 16:27:17, Log Salary Employee, Update, 02080375

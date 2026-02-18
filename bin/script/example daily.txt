@@ -1,0 +1,63 @@
+Pada suatu hari ada seorang bos meminta karyawannya untuk mengambil data dari tanggal
+2012-07-01 hingga 2014-06-30, pada saat proses tanggal saat ini yaitu 2014-08-03. maka 
+akan diketahui alur kerja system yang akan mengambil 2 table history dan 1 table progress 
+daily. untuk menyelesaikan masalah ini maka harus dilakukan cara berikut :
+
+Pecah terlebih dahulu tanggal untuk diambil tahunnya.
+$dt1="2012-07-01"; // Tanggal mulai proses
+$dt2="2014-06-30"; // Tanggal akhir proses
+$dt3="2014-08_03"; // Tanggal saat ini
+
+list($a1, $b1, $c1)=explode("-", $dt1);
+list($a2, $b2, $c2)=explode("-", $dt2);
+list($a3, $b3, $c3)=explode("-", $dt3);
+
+Buat algoritma permasalahan
+Apabila tahun tanggal akhir proses sama dengan tahun saat ini maka pengulangan dikurang 
+satu dan dibuat bulan dan hari menjadi akhir pada tahun tersebut
+$loop=$a2 - $a1 + 1; // Parameter pengulangan
+$d_start=$c1; // Parameter hari awal proses
+$m_start=$b1; // Parameter bulan awal proses
+$d_end=$c2; // Parameter hari akhir proses
+$m_end=$b2; // Parameter bulan akhir proses
+
+if($a2 == $a3){
+	$loop--; // Parameter pengulangan dikurang satu	
+	$d_end=="31"; // Parameter hari akhir proses di jadikan fix 31
+	$m_end="12"; // Parameter bulan akhir proses di jadikan fix 12
+}
+
+Lakukan proses pengulangan untuk mengakses database dan membuat sebuah query untuk dieksekusi
+$query="";
+for($i=1; $i <= $loop; $i++){
+	if($i == 1){
+		$date1=$i . "-" . $m_start . "-" . $d_start;
+		$date2=$i . "-12-31";
+	} else if($i == $loop){
+		$date1=$i . "-01-01";
+		$date2=$i . "-" . $m_end . "-" . $d_end;
+	} else {
+		$date1=$i . "-01-01";
+		$date2=$i . "-12-31";
+	}
+
+	if($query != "") $query.=" UNION ";
+
+	$query.="SELECT * FROM `hr_hist`.`dailytsta_" . $i . " WHERE `datem` BETWEEN 
+		'$date1' AND '$date2'";
+}
+
+Menggabungkan query pada satu bundle
+$query="SELECT * FROM (" . $query . ") tbl_hist";
+
+
+
+
+//insert into [hr_rpt].[dbo].[rpt_dailytsa] ([username],[empid]) (
+select '', [empid] from (
+SELECT * FROM [hr_hist].[dbo].[dailytsa_2012] where [datem] between '2012-01-01' and '2012-12-31'
+UNION
+SELECT * FROM [hr_hist].[dbo].[dailytsa_2013] where [datem] between '2013-01-01' and '2013-12-31'
+UNION
+SELECT * FROM [hr_hist].[dbo].[dailytsa_2014] where [datem] between '2014-01-01' and '2014-12-31'
+) [tb_hist])

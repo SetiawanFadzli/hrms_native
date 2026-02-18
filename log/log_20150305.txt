@@ -1,0 +1,20 @@
+admin, 2015-03-05, 08:57:35, , Add, MTR20150305085726
+admin, 2015-03-05, 09:00:38, Training Mentor List, Delete, MTR20150305085726
+admin, 2015-03-05, 09:10:40, Table Training, Add, 
+bon, 2015-03-05, 09:22:23, Table Cutt OFF, Delete, 001,PT. Hastings Mitratama
+bon, 2015-03-05, 09:22:23, Table Cutt OFF, Delete, 001,PT. Hastings Mitratama
+bon, 2015-03-05, 09:22:23, Table Cutt OFF, Delete, 001,PT. Hastings Mitratama
+admin, 2015-03-05, 09:24:19, Training Category, Add, 123141
+admin, 2015-03-05, 09:24:24, Training Category, Delete, 123141
+admin, 2015-03-05, 09:28:20, Training List, Delete, TRA-20150305092742
+admin, 2015-03-05, 09:36:19, Table Holiday, Add, 20150305093614
+admin, 2015-03-05, 09:36:25, Table Holiday, Delete, 20150305093614 => 
+bon, 2015-03-05, 10:03:47, Payroll Year Of Service Allowance, Add, Staff
+bon, 2015-03-05, 10:03:55, Payroll Year Of Service Allowance, Delete, Service
+bon, 2015-03-05, 10:04:02, Payroll Year Of Service Allowance, Delete, Employee
+admin, 2015-03-05, 10:58:34, Log Employee Request For Job Request, Delete, 20150305105829
+admin, 2015-03-05, 11:04:12, Log Employee Request For Job Request, Delete, 20150305110403
+admin, 2015-03-05, 11:05:20, Log Employee Request For Job Request, Delete, 20150305110516
+admin, 2015-03-05, 11:12:13, Log Employee Request For Job Request, Delete, 20150305111207
+guest, 2015-03-05, 13:06:21, Applicant Form, Add, 201503051304502465
+guest, 2015-03-05, 15:23:10, Applicant Form, Add, 201503051521597096

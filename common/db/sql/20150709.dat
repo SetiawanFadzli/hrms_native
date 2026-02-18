@@ -1,0 +1,1 @@
+ALTER TABLE [dbo].[tbnotihosta] ALTER COLUMN [company] VARCHAR(100)

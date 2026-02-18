@@ -1,0 +1,16 @@
+admin, 2019-09-02, 09:52:01, Master Employee, Update, 19003
+everyone, 2019-09-02, 09:57:10, Attendance Manual Input, Add, 19003
+admin, 2019-09-02, 09:58:50, Attendance Manual Input, Update, 19003
+everyone, 2019-09-02, 10:24:33, Attendance Manual Input, Add, 19003
+admin, 2019-09-02, 10:24:57, Attendance Manual Input, Update, 19003
+everyone, 2019-09-02, 10:32:11, Attendance Manual Input, Add, 19003
+admin, 2019-09-02, 10:32:54, Attendance Manual Input, Update, 19003
+everyone, 2019-09-02, 11:12:51, Attendance Manual Input, Add, 9021
+everyone, 2019-09-02, 11:15:18, Attendance Manual Input, Add, 9021
+everyone, 2019-09-02, 11:16:20, Attendance Manual Input, Add, 9021
+everyone, 2019-09-02, 11:17:07, Attendance Manual Input, Add, 9021
+everyone, 2019-09-02, 11:17:34, Attendance Manual Input, Add, 9021
+everyone, 2019-09-02, 11:17:51, Attendance Manual Input, Add, 9021
+everyone, 2019-09-02, 11:19:02, Attendance Manual Input, Add, 9021
+everyone, 2019-09-02, 11:22:46, Attendance Manual Input, Add, 9021
+everyone, 2019-09-02, 11:26:00, Attendance Manual Input, Add, 9021

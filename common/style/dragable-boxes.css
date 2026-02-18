@@ -1,0 +1,223 @@
+	body{
+		background-color: #FFF;
+		background-image: url(images/BckMain.jpg);
+		background-repeat: no-repeat;		
+		font-size:0.7em;
+		margin:0px;
+		padding:0px;
+		height:100%;
+		width:100%;
+		text-align:center;
+		
+	}
+	input{
+		font-size:10px;
+	}
+	#mainContainer{
+		width:100%;
+		margin:0 auto;
+		text-align:left;
+		height:100%;		
+		padding-bottom:30px;
+	}	
+	
+	#header img{
+		float:left;
+	}
+	
+	
+	.dragableBox{	/* The RSS box */
+		
+		background-color:#FFF;
+		margin:5px;
+		border-right:2px solid #AAA;	/* "Shadow "*/
+		border-bottom:2px solid #AAA;	/* "Shadow " */
+	}
+	/* A div inside the rss box - with a blue border */
+	.dragableBoxInner{
+		border:1px solid #317082;
+	}
+	.dragableBoxHeader{	/* Header inside RSS box */
+		background-color:#E2EBED;
+		height:20px;
+		font-weight:bold;
+		color: #317082;
+	}
+	.dragableBoxHeader span{	/* Text inside header of RSS box */
+		line-heigth:20px;
+	}
+	.dragableBoxHeader img,.dragableBoxHeader span{	/* Text and reload image inside RSS box */
+		float:left;
+	}
+	.boxItemHeader{	/* Title of items inside dragable boxes */
+		font-weight:bold;
+		margin:0px;
+		color:#000;
+		text-decoration:none;
+		overflow:hidden;
+	}	
+	.boxItemHeader:hover{	/* Title of items inside dragable boxes - mouseover*/
+		font-weight:bold;
+		margin:0px;
+		color:#F00;
+		text-decoration:underline;
+	}
+	.dragableBoxHeader input{	/* text inputs that gets visible when you click on the "edit" link at the top of a rss box */
+		font-size:10px;	
+	}
+	
+	.rssNumberOfItems{	/* Number of RSS items in header - the one inside parantheses */
+		color:#F00;
+	}
+	.dragableBoxContent{	/* DIV holding data inside dragable boxes */
+		padding:3px;
+		clear:both;
+	}
+	#rectangleDiv{	/* Dotted rectangle indicating where objects will be dropped */
+		border:1px dotted red;
+		margin:5px;
+	}
+	
+	.closeButton{	/* Close button */
+		padding:2px;
+		border:1px solid #317082;
+		line-height:9px;
+		height:9px;
+		margin:2px;
+		color:#317082;
+		padding:2px;
+		padding-bottom:3px;
+	}
+	.closeButton_over{	/* Close button - mouse over */
+		padding:2px;
+		border:1px solid #317082;
+		line-height:9px;
+		padding:2px;
+		padding-bottom:3px;
+		margin:2px;	
+		background-color:#317082;
+		color:#FFF;
+	}
+	.dragableBoxStatusBar{	/* Status bar at the bottom of rss boxes */
+		border-top:3px double #317082;
+		height:14px;
+		background-color:#E2EBED;
+		padding:2px;
+	}
+	
+	.dragableBoxEditLink{	/* Edit link on top of a box */
+		color:#317082;
+		text-decoration:none;
+		padding-top:1px;
+	}
+	.dragableBoxEditLink:hover{	/* Edit link - mouse over */
+		color:red;
+		text-decoration:underline;
+	}
+	form{	/* No borders in forms */
+		display:inline;
+	}
+	#addNewFeed{	/* The white box at the top right corner where you can add a new RSS feed */
+		float:right;
+		width:300px;
+		background-color:#FFF;
+		border:2px solid #317082;
+		padding:2px;
+		margin-right:2px;
+		margin-top:2px;
+	}
+	
+	img{
+		border:0px;
+		}
+		
+		
+	.Arial {
+	font-family: "Arial Black", Gadget, sans-serif;
+}
+.arial {
+	font-family: "Arial Black", Gadget, sans-serif;
+}
+.small {
+	font-size: 12px;
+}
+.arial {
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-size: 14px;
+	color: #00F;
+}
+.courier {
+	font-family: "Courier New", Courier, monospace;
+}
+.red {
+	color: #F00;
+}
+.arial {
+	font-family: Arial, Helvetica, sans-serif;
+	color: #F00;
+	font-weight: normal;
+	font-size: 12px;
+}
+.arial {
+	color: #00F;
+	font-weight: bold;
+}
+
+#notification{
+	font-family: Tahoma, "Trebuchet MS", Arial;
+	font-size:12px;
+	line-height:23px;
+}
+
+a:link,a:visited{
+	text-decoration:none;
+	color:#F00;
+}
+	
+a:hover{
+	color:#900;
+}
+	
+.aview a:link,.aview a:visited{
+	text-decoration:underline;
+	font-weight:bold;
+	color:#00F;
+}
+	
+.aview a:hover{
+	text-decoration:none;
+	font-weight:bold;
+	color:#009;
+}
+.arial1 {	font-family: "Arial Black", Gadget, sans-serif;
+}
+.arial1 {	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	font-size: 14px;
+	color: #00F;
+}
+.arial1 {	font-family: Arial, Helvetica, sans-serif;
+	color: #F00;
+	font-weight: normal;
+	font-size: 12px;
+}
+.arial1 {	color: #00F;
+	font-weight: bold;
+}
+
+.transparent {
+	background:#FFF;
+	filter:alpha(opacity=75);
+	-moz-opacity:0.75;
+	-khtml-opacity: 0.75;
+	opacity: 0.75;    
+	z-index: 99;
+}
+
+#controlFrm .font {
+	text-align:left; 
+	line-height:20px;
+ 	font-size:11px; 
+	font-family:Tahoma, Arial, 'Trebuchet MS';
+}

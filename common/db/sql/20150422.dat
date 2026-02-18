@@ -1,0 +1,4 @@
+CREATE TABLE [dbo].[tbaprempstata] ([empid] VARCHAR(30) NULL type_id PRIMARY KEY, [dateapr] DATE NULL type_id PRIMARY KEY, [username] VARCHAR(200) NULL type_id PRIMARY KEY, [updated] DATE NULL type_id PRIMARY KEY)
+CREATE TABLE [dbo].[tbaprempstata] ([empid] VARCHAR(30) NULL , [dateapr] DATE NULL , [username] VARCHAR(200) NULL , [updated] DATE NULL )
+ALTER TABLE [dbo].[tbaprempstata] ADD [aprid] VARCHAR(50)
+ALTER TABLE [dbo].[tbempinfa] ADD [statapr] DATE

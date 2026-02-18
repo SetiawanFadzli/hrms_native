@@ -1,0 +1,42 @@
+toto, 2015-04-10, 08:22:52, Attendance Manual Input, Add, 12006
+toto, 2015-04-10, 08:22:52, Attendance Manual Input, Add, 12006
+toto, 2015-04-10, 08:24:41, Attendance Overtime Letter, Add, 12006
+toto, 2015-04-10, 08:24:48, Attendance Overtime Letter, Delete, 201504100824419
+toto, 2015-04-10, 08:25:07, Attendance Overtime Letter, Add, 12006
+toto, 2015-04-10, 08:33:46, Log Training Attendance, Update, 
+everyone, 2015-04-10, 08:42:31, Attendance Overtime Letter, Update, 201504100825079
+admin, 2015-04-10, 08:42:55, Attendance Overtime Letter, Update, 201504100825079
+admin, 2015-04-10, 08:44:57, Attendance Manual Input, Add, 12006
+admin, 2015-04-10, 08:44:57, Attendance Manual Input, Add, 12006
+everyone, 2015-04-10, 09:14:19, Log Training Attendee, Add, TRA20150409101335 | 11008
+admin, 2015-04-10, 09:20:10, Master Employee, Update, 11011
+Azzli, 2015-04-10, 09:23:23, Log Training Attendance, Update, 
+Azzli, 2015-04-10, 09:26:56, Log Training Attendance, Update, 
+everyone, 2015-04-10, 09:29:24, Attendance Leave Permit, Update, 201504091018419
+Azzli, 2015-04-10, 09:39:22, Log Training Attendance, Update, 
+Azzli, 2015-04-10, 09:41:04, Log Training Attendance, Update, 
+Azzli, 2015-04-10, 09:41:51, Log Training Attendance, Update, 
+Azzli, 2015-04-10, 09:42:26, Log Training Attendance, Update, 
+Azzli, 2015-04-10, 09:46:10, Log Training Attendance, Update, 
+Azzli, 2015-04-10, 09:46:16, Log Training Attendance, Update, 
+Azzli, 2015-04-10, 09:47:02, Log Training Attendance, Update, 
+everyone, 2015-04-10, 10:32:42, Log Training Request, Add, TRA20150410103206
+everyone, 2015-04-10, 10:33:28, Log Training Request, Update, TRA20150410103206
+everyone, 2015-04-10, 10:36:07, Log Training Request, Update, TRA20150410103206
+everyone, 2015-04-10, 10:41:57, Attendance Overtime Letter, Add, 15004
+irma, 2015-04-10, 10:59:53, Attendance Overtime Letter, Add, 12006
+admin, 2015-04-10, 11:04:48, Attendance Overtime Letter, Update, 201504101041577
+everyone, 2015-04-10, 11:07:18, Attendance Overtime Letter, Update, 201504101059538
+Azzli, 2015-04-10, 11:24:05, Table Skill, Add, 
+admin, 2015-04-10, 11:28:20, Attendance Leave Permit, Update, 201504081333134
+admin, 2015-04-10, 11:28:28, Attendance Leave Permit, Update, 201504081333134
+admin, 2015-04-10, 11:28:34, Attendance Leave Permit, Update, 201504081333134
+bon, 2015-04-10, 13:23:08, Attendance Leave Permit, Add, 12008
+rahim, 2015-04-10, 13:29:40, Attendance Leave Permit, Update, 201504101323086
+irma, 2015-04-10, 13:30:32, Attendance Leave Permit, Add, 12006
+everyone, 2015-04-10, 13:30:55, Attendance Leave Permit, Update, 201504101330327
+Azzli, 2015-04-10, 13:32:07, Table Skill, Add, 
+Azzli, 2015-04-10, 13:32:19, Table Skill, Add, 
+Azzli, 2015-04-10, 13:32:41, Table Skill, Add, 
+everyone, 2015-04-10, 13:47:37, Attendance Late Permit, Add, 12006
+rahim, 2015-04-10, 14:42:15, Table Standard Working, Add, EMI,PT. Energy Management Indonesia - 2015

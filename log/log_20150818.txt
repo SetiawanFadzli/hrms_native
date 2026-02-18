@@ -1,0 +1,26 @@
+admin, 2015-08-18, 08:41:24, Attendance Early Out Permit, Add, 10024
+admin, 2015-08-18, 08:43:09, Attendance Early Out Permit, Add, 10024
+admin, 2015-08-18, 08:44:26, Attendance Early Out Permit, Add, 10024
+admin, 2015-08-18, 08:48:13, Attendance Late Permit, Add, 11008
+admin, 2015-08-18, 08:48:22, Attendance Late Permit, Add, 11008
+admin, 2015-08-18, 08:48:41, Attendance Late Permit, Delete, 201508180848222
+admin, 2015-08-18, 08:48:41, Attendance Late Permit, Delete, 201508180848132
+admin, 2015-08-18, 08:49:39, Attendance Leave Permit, Add, 11008
+admin, 2015-08-18, 08:50:46, Attendance ReEntry Permit, Add, 9008
+admin, 2015-08-18, 09:53:21, Log Training Request, Add, TRA20150818095123
+admin, 2015-08-18, 09:56:18, Master Employee, Update, 11008
+admin, 2015-08-18, 09:57:46, Master Employee, Update, 05019
+admin, 2015-08-18, 09:58:15, Master Employee, Update, 05019
+everyone, 2015-08-18, 09:58:46, Log Training Request, Update, TRA20150818095123
+admin, 2015-08-18, 10:04:16, Log Training Request, Add, TRA20150818100210
+everyone, 2015-08-18, 10:06:35, Log Training Request, Update, TRA20150818100210
+admin, 2015-08-18, 10:09:28, Log Training Request, Add, TRA20150818100739
+everyone, 2015-08-18, 10:11:38, Log Training Request, Update, TRA20150818100739
+admin, 2015-08-18, 10:14:58, Log Training Request, Add, TRA20150818101315
+everyone, 2015-08-18, 10:16:50, Log Training Request, Update, TRA20150818101315
+admin, 2015-08-18, 10:21:43, Log Training Request, Add, TRA20150818102015
+everyone, 2015-08-18, 10:23:41, Log Training Request, Update, TRA20150818102015
+admin, 2015-08-18, 10:28:06, Log Training Request, Add, TRA20150818102629
+everyone, 2015-08-18, 10:28:33, Log Training Request, Update, TRA20150818102629
+admin, 2015-08-18, 10:33:13, Log Training Request, Add, TRA20150818103110
+everyone, 2015-08-18, 10:34:23, Log Training Request, Update, TRA20150818103110

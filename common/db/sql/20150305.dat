@@ -1,0 +1,2 @@
+CREATE TABLE [dbo].[tbrctmanpowerplanninga] ([mpp_id] VARCHAR(20) NULL , [mpp_name] VARCHAR(35) NULL , [mpp_month_fr] VARCHAR(35) NULL , [mpp_month_tl] VARCHAR(35) NULL , [mpp_year_fr] VARCHAR(35) NULL , [mpp_companyid] VARCHAR(35) NULL , [mpp_divisionid] VARCHAR(35) NULL , [mpp_deptid] VARCHAR(35) NULL , [mpp_titleid] VARCHAR(35) NULL , [username] VARCHAR(35) NULL , [updated] DATE NULL , [status] VARCHAR(35) NULL )
+ALTER TABLE [dbo].[tbrctmanpowerplanninga] ADD [mpp_year_tl] CHAR(20)

@@ -1,0 +1,1 @@
+ALTER TABLE [dbo].[tbemptraininga] ADD [idtraining] VARCHAR(20)

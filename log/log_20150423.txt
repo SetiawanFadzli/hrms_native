@@ -1,0 +1,14 @@
+everyone, 2015-04-23, 10:35:46, Log Training Request, Add, TRA20150423103445
+admin, 2015-04-23, 10:36:16, Log Training Request, Update, TRA20150423103445
+everyone, 2015-04-23, 10:37:42, Log Training Request, Update, TRA20150423103445
+everyone, 2015-04-23, 10:52:00, Log Training Attendance, Add, 
+everyone, 2015-04-23, 11:02:17, Log Training Request, Add, TRA20150423110117
+admin, 2015-04-23, 11:03:30, Log Training Request, Update, TRA20150423110117
+admin, 2015-04-23, 11:03:30, Log Training Request, Update, TRA20150421145917
+everyone, 2015-04-23, 11:03:57, Log Training Request, Update, TRA20150423110117
+everyone, 2015-04-23, 11:03:57, Log Training Request, Update, TRA20150421145917
+everyone, 2015-04-23, 11:04:36, Log Training Attendance, Add, 
+everyone, 2015-04-23, 11:05:42, Log Training Attendance, Add, 
+everyone, 2015-04-23, 11:06:31, Log Courses/Training/Seminar Employee, Update, 06009
+everyone, 2015-04-23, 11:08:37, Log Training Attendee, Add, TRA20150421131706 | 06009
+everyone, 2015-04-23, 11:12:00, Log Training Attendee, Add, TRA20150423110117 | 06009

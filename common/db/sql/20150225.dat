@@ -1,0 +1,4 @@
+ALTER TABLE [dbo].[tbrctjobsvacancya] ADD [request_name] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctjobsvacancya] ADD [title_rq] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctinterviewa] ADD [interview_step] VARCHAR(50)
+ALTER TABLE [dbo].[tbrctinterviewa] ADD [status] VARCHAR(50)

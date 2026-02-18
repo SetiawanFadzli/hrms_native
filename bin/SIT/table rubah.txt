@@ -1,0 +1,148 @@
+tbrctexprhista
+tbrcteducationa
+tbrctpersinfa
+tbrctcertificatea
+
+=======================================================================================================================================================================================================================================================================================================================================
+tbrctexprhista : 
+
+CREATE TABLE IF NOT EXISTS `tbrctexprhista` (
+  `empid` varchar(20) NOT NULL,
+  `company` char(35) NOT NULL,
+  `address` char(64) NOT NULL,
+  `datefr` date NOT NULL,
+  `datetl` date NOT NULL,
+  `lastposition` char(32) NOT NULL,
+  `lastsalary` varchar(15) NOT NULL,
+  `reason` char(255) NOT NULL,
+  `descr` char(255) NOT NULL,
+  `weighting` int(1) NOT NULL,
+  `updated` date NOT NULL,
+  `username` char(16) NOT NULL,
+  `responsibility` char(255) NOT NULL,
+  `jabatanTerakhir` varchar(50) NOT NULL,
+  `uraianPekerjaan` text NOT NULL,
+  `namaAtasan` varchar(50) NOT NULL,
+  `jabatan` varchar(50) NOT NULL,
+  `jumlahBawahan` varchar(5) NOT NULL,
+  `gajiMasuk` varchar(20) NOT NULL,
+  `firstposition` varchar(30) DEFAULT NULL
+) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+
+
+=======================================================================================================================================================================================================================================================================================================================================
+tbrcteducationa : 
+
+CREATE TABLE IF NOT EXISTS `tbrcteducationa` (
+  `empid` varchar(20) NOT NULL,
+  `eduid` char(35) NOT NULL,
+  `datefr` date NOT NULL,
+  `datetl` date NOT NULL,
+  `placee` char(32) NOT NULL,
+  `schooln` char(100) NOT NULL,
+  `certificate` char(1) NOT NULL,
+  `course` char(32) NOT NULL,
+  `descr` char(255) NOT NULL,
+  `weighting` int(1) NOT NULL,
+  `updated` date NOT NULL,
+  `username` char(16) NOT NULL,
+  `fakultas` varchar(100) NOT NULL,
+  `jurusan` varchar(100) NOT NULL
+) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+
+=======================================================================================================================================================================================================================================================================================================================================
+tbrctpersinfa :
+
+CREATE TABLE IF NOT EXISTS `tbrctpersinfa` (
+  `empid` varchar(20) DEFAULT NULL,
+  `firstname` varchar(16) DEFAULT NULL,
+  `midname` varchar(16) DEFAULT NULL,
+  `lastname` varchar(16) DEFAULT NULL,
+  `birthday` date DEFAULT NULL,
+  `hometown` varchar(16) DEFAULT NULL,
+  `relid` varchar(10) DEFAULT NULL,
+  `genderid` varchar(10) DEFAULT NULL,
+  `address1` varchar(255) DEFAULT NULL,
+  `city1` varchar(25) DEFAULT NULL,
+  `province1` varchar(25) DEFAULT NULL,
+  `postcode1` varchar(10) DEFAULT NULL,
+  `address2` varchar(255) DEFAULT NULL,
+  `city2` varchar(25) DEFAULT NULL,
+  `province2` varchar(25) DEFAULT NULL,
+  `postcode2` varchar(10) DEFAULT NULL,
+  `imagedir` varchar(255) DEFAULT NULL,
+  `maritalid` varchar(35) DEFAULT NULL,
+  `numofchild` varchar(12) DEFAULT NULL,
+  `burdofchild` varchar(12) DEFAULT NULL,
+  `email` varchar(75) DEFAULT NULL,
+  `hometelp` varchar(32) DEFAULT NULL,
+  `homehp` varchar(32) DEFAULT NULL,
+  `homefax` varchar(32) DEFAULT NULL,
+  `age` int(11) DEFAULT NULL,
+  `weight` int(11) DEFAULT NULL,
+  `height` int(11) DEFAULT NULL,
+  `blood` varchar(5) DEFAULT NULL,
+  `nationality` varchar(16) DEFAULT NULL,
+  `ethnic` varchar(16) DEFAULT NULL,
+  `drvlicenseid` varchar(24) DEFAULT NULL,
+  `citizenid` varchar(24) DEFAULT NULL,
+  `blindcolor` varchar(1) DEFAULT NULL,
+  `flags` varchar(1) DEFAULT NULL,
+  `requestid` varchar(15) DEFAULT NULL,
+  `company_dest` varchar(50) DEFAULT NULL,
+  `positionid` varchar(55) DEFAULT NULL,
+  `titleid` varchar(75) DEFAULT NULL,
+  `salary` bigint(20) DEFAULT NULL,
+  `status1` varchar(15) DEFAULT NULL,
+  `status2` varchar(15) DEFAULT NULL,
+  `reference_by` varchar(100) DEFAULT NULL,
+  `emp_ref` varchar(100) DEFAULT NULL,
+  `ref_numb` varchar(100) DEFAULT NULL,
+  `emp_relation` varchar(100) DEFAULT NULL,
+  `subdeptid` varchar(100) DEFAULT NULL,
+  `empstsid` varchar(100) DEFAULT NULL,
+  `empcatid` varchar(100) DEFAULT NULL,
+  `reason_descr` varchar(500) DEFAULT NULL,
+  `EmployeeID` varchar(100) DEFAULT NULL,
+  `date_rc` date DEFAULT NULL,
+  `Status` varchar(20) DEFAULT NULL,
+  `interview_step` varchar(20) DEFAULT NULL,
+  `npwp` varchar(100) NOT NULL,
+  `alternateEmail` varchar(75) NOT NULL,
+  `panggilan` varchar(100) NOT NULL,
+  `firstTitle` varchar(50) DEFAULT NULL,
+  `lastTitle` varchar(50) DEFAULT NULL,
+  `homeHp2` varchar(50) DEFAULT NULL,
+  `education_Q1` text,
+  `education_Q2` text,
+  `add_Q1` varchar(50) DEFAULT NULL,
+  `add_Q2` varchar(50) DEFAULT NULL,
+  `add_Q3` text,
+  `add_Q4` text,
+  `add_Q5` text,
+  `add_Q6` text,
+  `add_Q7` text,
+  `add_Q8` text,
+  `add_Q9` text,
+  `add_Q10` text,
+  `add_Q11` text,
+  `citizenAddress` text,
+  `citizenHomeHp` text,
+  `citizenFax` text,
+  `allowance` varchar(30) DEFAULT NULL,
+  `maritalDate` date DEFAULT NULL
+) ENGINE=MyISAM DEFAULT CHARSET=latin1;
+
+=======================================================================================================================================================================================================================================================================================================================================
+tbrctexprhista :
+
+CREATE TABLE IF NOT EXISTS `tbrctcertificatea` (
+  `empid` varchar(20) NOT NULL,
+  `certificate` char(50) NOT NULL,
+  `yearfr` char(4) NOT NULL,
+  `descr` char(255) NOT NULL,
+  `updated` date NOT NULL,
+  `username` char(16) NOT NULL,
+  `lembagaSertifikasi` varchar(100) NOT NULL,
+  `bidang` varchar(100) NOT NULL
+) ENGINE=MyISAM DEFAULT CHARSET=latin1;

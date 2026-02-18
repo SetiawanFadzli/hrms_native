@@ -1,0 +1,33 @@
+<?php
+	/* ======================================================================================================
+	---------------------------------------------------------------------------------------------------------
+	Author 	: Rahim Pulungan
+	Code	: PHP 5
+	Title	: Alter Table
+	---------------------------------------------------------------------------------------------------------
+	
+	Formula Alter Table:
+	1. Menambahkan kolom (field) baru kedalam table
+		alter_table_add_column($tableName, $columnName, $dataType, $dbName);
+		CONTOH:
+			alter_table_add_column('tbempinfa', 'infoLeave', 'CHAR(20)', 'hr_emp');
+			
+	2. Merubah kolom (field) yang sudah terdaftar dalam table
+		alter_table_change_column($tableName, $oldColumnName, $newColumnName, $dataType, $dbName);
+		CONTOH:
+			alter_table_change_column('tbempinfa', 'infoLeave', 'countLeave', 'CHAR(20)', 'hr_emp');
+			
+	3. Merubah Data Type kolom (field) yang sudah terdaftar dalam table
+		alter_table_change_type($tableName, $columnName, $dataType, $dbName);
+		CONTOH:
+			alter_table_change_type('tbempinfa', 'infoLeave', 'VARCHAR(20)', 'hr_emp');
+			
+	4. Menghapus kolom (field) yang sudah terdaftar dalam table
+		alter_table_drop_column($tableName, $columnName, $dbName);
+		CONTOH:
+			alter_table_drop_column('tbempinfa', 'infoLeave', 'hr_emp');
+	====================================================================================================== */
+	
+	$SCRIPTSQL=""; // Harus ada dan ditaruh paling atas diantara script script lainnya
+	
+	// Masukan script
